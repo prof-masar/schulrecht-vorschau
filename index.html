@@ -189,7 +189,7 @@ a.kapverweis::after{content:"";position:absolute;left:0;right:0;top:50%;height:4
 button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
 .baumergebnis{margin:.6rem 0;padding:.6rem .8rem;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc}
 /* Länderunterschiede */
-.laenderbox{margin:1rem 0;padding:.6rem .9rem;border:1px solid #94a3b8;border-radius:8px;background:#f8fafc}
+.laenderbox{margin:1rem 0;padding:.6rem .9rem;border:2px solid #475569;border-left-width:6px;border-radius:8px;background:#f1f5f9}
 .laenderbox h2{margin-top:.2rem;font-size:1.15rem}
 
 </style>
@@ -2422,7 +2422,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
  },
  {
   "id": "k4",
-  "quelle": "Kap4_Fernbleiben_2026-12-12_final_app.json",
+  "quelle": "Kap4_Fernbleiben_2026-12-12_layout_final_app.json",
   "daten": {
    "kapitel": "Fernbleiben vom Unterricht",
    "kapitel_nr": 4,
@@ -2911,7 +2911,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "abgrenzung_rechtsberatung": [
     "Dieses Kapitel gibt allgemeine Information über Normen und Entscheidungen zum Rechtsstand 12.12.2026. Es beurteilt keinen konkreten Fall.",
     "Im Einzelfall entscheiden Schulleitung, Schulbehörde oder Strafbehörde; maßgeblich sind die konkreten Umstände und die dann geltende Fassung.",
-    "Schulpsychologie bietet psychologische Beratung, keine Rechtsberatung."
+    "Schulpsychologie: Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
    ],
    "disclaimer_allgemein": "Dieses Kapitel ist allgemeine Information zum Rechtsstand 12.12.2026. Es ersetzt keine Rechtsberatung im Einzelfall.",
    "beratungsstellen": [
@@ -2923,7 +2923,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     },
     {
      "name": "Schulpsychologie",
-     "beschreibung": "Psychologische Beratung für Schülerinnen, Schüler, Eltern und Lehrkräfte. Keine Rechtsberatung.",
+     "beschreibung": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung.",
      "link": "https://www.schulpsychologie.at/",
      "geprueft_am": "12.12.2026"
     },
@@ -3069,11 +3069,36 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "zielgruppe_schueler": "Schülerinnen und Schüler ab 14 sowie Eltern; Fachsprache wo nötig erklärt",
    "version_schueler": "final_app (Basis: Kapitel 4 final; alle Fälle F1–F6 mit kernaussage_einfach)",
    "dateien": {
-    "docx": "Kap4_Fernbleiben_2026-12-12_final.docx",
-    "pdf": "Kap4_Fernbleiben_2026-12-12_final.pdf",
-    "json": "Kap4_Fernbleiben_2026-12-12_final.json"
+    "docx": "Kap4_Fernbleiben_2026-12-12_layout_final.docx",
+    "pdf": "Kap4_Fernbleiben_2026-12-12_layout_final.pdf",
+    "json": "Kap4_Fernbleiben_2026-12-12_layout_final.json"
    },
-   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht."
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "laenderkasten": [
+    {
+     "titel": "Länderunterschiede · Beispiel Wien",
+     "text": [
+      "Semesterferien: Sie beginnen in Wien und Niederösterreich am ersten Montag im Februar, in Burgenland, Kärnten, Salzburg, Tirol und Vorarlberg am zweiten, in Oberösterreich und der Steiermark am dritten Montag im Februar (§ 2 SchZG). [B]",
+      "Hauptferien: In Burgenland, Niederösterreich und Wien beginnen sie an dem Samstag, der frühestens auf den 28. Juni und spätestens auf den 4. Juli fällt (§ 2 SchZG). In den übrigen Ländern später. [B]",
+      "Strafverfahren: In Wien verhängt der Magistrat als Bezirksverwaltungsbehörde Strafen nach § 24 Abs 4 SchPflG; über Beschwerden entscheidet das Verwaltungsgericht Wien (Fälle 3 und 4). [B]"
+     ],
+     "quellen": [
+      {
+       "t": "§ 2 SchZG (RIS, Fassung 12.12.2026)",
+       "u": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=2&FassungVom=2026-12-12"
+      },
+      {
+       "t": "VGW-001/102/11289/2022",
+       "u": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20221107_VGW_001_102_11289_2022_00"
+      },
+      {
+       "t": "VGW-001/076/11480/2025",
+       "u": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20260105_VGW_001_076_11480_2025_00"
+      }
+     ]
+    }
+   ],
+   "version_layout": "layout_final (12.12.2026): neues Layout; Schulpsychologie-Wortlaut vereinheitlicht; Länderkasten Wien"
   }
  },
  {
@@ -4662,7 +4687,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
  },
  {
   "id": "k7",
-  "quelle": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final_v2_app.json",
+  "quelle": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_layout_final_app.json",
   "daten": {
    "kapitel": "Rechte und Pflichten der Lehrkraft",
    "kapitel_nr": 7,
@@ -5269,16 +5294,34 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "zielgruppe": "Lehrkräfte und Direktion",
    "version_app": "final_v2 (Basis: Kapitel 7 final; Zielgruppe Lehrkräfte und Direktion; ohne Schüler-Checkliste und ohne Schüler-Glossar)",
    "dateien": {
-    "docx": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.docx",
-    "pdf": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.pdf",
-    "json": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.json"
+    "docx": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_layout_final.docx",
+    "pdf": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_layout_final.pdf",
+    "json": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_layout_final.json"
    },
-   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht."
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "laenderkasten": [
+    {
+     "titel": "Länderunterschiede · Beispiel Wien",
+     "text": [
+      "Landeslehrpersonen an öffentlichen Pflichtschulen unterstehen der Diensthoheit des jeweiligen Landes. In Wien übt sie grundsätzlich die Bildungsdirektion für Wien aus (§ 1 Wiener Landeslehrer- und Landeslehrerinnen-Diensthoheitsgesetz 1978). [B]",
+      "Ernennungen, Auszeichnungen und die Verleihung von Schulleitungsstellen: Wiener Landesregierung auf Vorschlag der Bildungsdirektion (§ 2 Abs 2 leg. cit.). [B]",
+      "Die Auszahlung der Bezüge führt der Magistrat der Stadt Wien durch (§ 3 Abs 1 leg. cit.). [B]",
+      "Regelungen der anderen Bundesländer: nicht geprüft (nicht belegt)."
+     ],
+     "quellen": [
+      {
+       "t": "Wiener Landeslehrer- und Landeslehrerinnen-Diensthoheitsgesetz 1978 (RIS Landesrecht Wien, Fassung 12.12.2026)",
+       "u": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000106&FassungVom=2026-12-12"
+      }
+     ]
+    }
+   ],
+   "version_layout": "layout_final (12.12.2026): neues Layout; Länderkasten Wien"
   }
  },
  {
   "id": "k8",
-  "quelle": "Kap8_Aufsicht_Haftung_2026-12-12_final_v2_app.json",
+  "quelle": "Kap8_Aufsicht_Haftung_2026-12-12_layout_final_app.json",
   "daten": {
    "kapitel": "Aufsicht und Haftung",
    "kapitel_nr": 8,
@@ -6219,16 +6262,34 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "zielgruppe_schueler": "Schülerinnen und Schüler ab 14 sowie Eltern; Fachsprache wo nötig erklärt",
    "version_schueler": "final_app (Basis: Kapitel 8 final_v2; alle Fälle F1–F8 mit kernaussage_einfach)",
    "dateien": {
-    "docx": "Kap8_Aufsicht_Haftung_2026-12-12_final_v2.docx",
-    "pdf": "Kap8_Aufsicht_Haftung_2026-12-12_final_v2.pdf"
+    "docx": "Kap8_Aufsicht_Haftung_2026-12-12_layout_final.docx",
+    "pdf": "Kap8_Aufsicht_Haftung_2026-12-12_layout_final.pdf",
+    "json": "Kap8_Aufsicht_Haftung_2026-12-12_layout_final.json"
    },
    "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
-   "aenderung_final_v2": "12.12.2026: Beratungsstellen ohne Telefonnummern und E-Mail-Adressen; Schulpsychologie mit Hinweis „Keine Rechtsberatung“. Sonst unverändert."
+   "aenderung_final_v2": "12.12.2026: Beratungsstellen ohne Telefonnummern und E-Mail-Adressen; Schulpsychologie mit Hinweis „Keine Rechtsberatung“. Sonst unverändert.",
+   "laenderkasten": [
+    {
+     "titel": "Länderunterschiede · Beispiel Wien",
+     "text": [
+      "Für öffentliche Pflichtschulen regelt jedes Land die Erhaltung selbst. In Wien gilt das Wiener Schulgesetz (§ 1). [B]",
+      "Zur Erhaltung gehören in Wien u. a. die Bereitstellung und Instandhaltung des Gebäudes und, an ganztägigen Schulformen, die Beistellung des Personals für die Tagesbetreuung (§ 3 Abs 2 Wiener Schulgesetz). [B]",
+      "Für die Praxis (Fall 6, Nachmittagsbetreuung): Wer das Betreuungspersonal stellt, richtet sich nach Landesrecht. Welche Folgen das im Einzelfall für die Haftung hat, ist nicht geprüft (nicht belegt). [E]"
+     ],
+     "quellen": [
+      {
+       "t": "Wiener Schulgesetz §§ 1, 3 (RIS Landesrecht Wien, Fassung 12.12.2026)",
+       "u": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000197&FassungVom=2026-12-12"
+      }
+     ]
+    }
+   ],
+   "version_layout": "layout_final (12.12.2026): neues Layout; Länderkasten Wien"
   }
  },
  {
   "id": "k10",
-  "quelle": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_final_v2_app.json",
+  "quelle": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_layout_final_app.json",
   "daten": {
    "kapitel": "Erziehungsmittel, Suspendierung und Ausschluss",
    "kapitel_nr": 10,
@@ -6795,7 +6856,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "abgrenzung_rechtsberatung": [
     "Dieses Kapitel gibt allgemeine Information über Normen und Entscheidungen zum Rechtsstand 12.12.2026. Es beurteilt keinen konkreten Vorfall.",
     "Im Einzelfall entscheidet die Schulbehörde; maßgeblich sind die konkreten Umstände und die dann geltende Fassung.",
-    "Schulpsychologie bietet psychologische Beratung, keine Rechtsberatung."
+    "Schulpsychologie: Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
    ],
    "disclaimer_allgemein": "Dieses Kapitel ist allgemeine Information zum Rechtsstand 12.12.2026. Es ersetzt keine Rechtsberatung im Einzelfall.",
    "beratungsstellen": [
@@ -6807,7 +6868,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     },
     {
      "name": "Schulpsychologie",
-     "beschreibung": "Psychologische Beratung für Schülerinnen, Schüler, Eltern und Lehrkräfte. Keine Rechtsberatung.",
+     "beschreibung": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung.",
      "link": "https://www.schulpsychologie.at/",
      "geprueft_am": "12.12.2026"
     },
@@ -6955,11 +7016,12 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "aenderung_final_v2": "12.12.2026: F7 Hinweis zu „§ 44 Abs. 5 bis 9“ richtiggestellt; § 82 Abs 29 SchUG (Inkrafttreten BGBl. I Nr. 117/2025) eingearbeitet.",
    "version_schueler": "final_app (Basis: Kapitel 10 final_v2; alle Fälle F1–F7 mit kernaussage_einfach)",
    "dateien": {
-    "docx": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_final_v2.docx",
-    "pdf": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_final_v2.pdf",
-    "json": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_final_v2.json"
+    "docx": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_layout_final.docx",
+    "pdf": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_layout_final.pdf",
+    "json": "Kap10_Erziehungsmittel_Suspendierung_2026-12-12_layout_final.json"
    },
-   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht."
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "version_layout": "layout_final (12.12.2026): neues Layout; Schulpsychologie-Wortlaut vereinheitlicht"
   }
  },
  {
@@ -7581,8 +7643,15 @@ function zeigeBaum(){
 }
 function laenderKasten(){
   var L=K.laenderkasten;if(!L)return null;
-  return el('section',{'class':'laenderbox','aria-labelledby':'lk'},el('h2',{id:'lk',text:'Länderunterschiede: Wien'}),
-    (Array.isArray(L.text)?L.text:[L.text]).map(function(x){return pK(x)}));
+  var kaesten=Array.isArray(L)?L:[L];
+  return kaesten.map(function(k,i){
+    /* Kap. 11: Titel laut Auftrag „Länderunterschiede: Wien“; sonst der Titel aus dem JSON. */
+    var titel=Array.isArray(L)?(k.titel||'Länderunterschiede · Beispiel Wien'):'Länderunterschiede: Wien';
+    var id='lk'+i;
+    var kinder=[el('h2',{id:id,text:titel})].concat((Array.isArray(k.text)?k.text:[k.text]).map(function(x){return pK(x)}));
+    if(k.quellen&&k.quellen.length)kinder.push(el('ul',{'class':'linkliste'},k.quellen.map(function(q){return el('li',null,ext(q.u,q.t))})));
+    return el('section',{'class':'laenderbox','aria-labelledby':id},kinder);
+  });
 }
 
 /* Kap. 11: Merksätze, Rollen, Fallbeispiel und Datenschutz-Beratungsstellen auf der Kapitelseite */
@@ -7900,7 +7969,7 @@ function ueberSeite(){
     el('h2',{text:'Stand der Kapitel'}),
     listeSortiert().map(function(L){var C=L.daten;var o=[el('h3',{text:kapLabel(L.id,C.kapitel)}),
       el('ul',{'class':'paragraphen'},[
-      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),C.version_schueler?el('li',null,'Version der Schülerfassung: '+C.version_schueler):null,C.version_app?el('li',null,'Version der App-Fassung: '+C.version_app):null,el('li',null,'Zielgruppe'+(C.zielgruppe||anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe||C.zielgruppe_schueler)),C.autor?el('li',null,'Autor: '+C.autor):null,el('li',null,'Rechtsstand: '+C.rechtsstand_datum),C.status?el('li',null,el('b',{text:'Status: '}),txt(C.status)):null].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,typeof C.kennzeichnung==='string'?'Kennzeichnung: '+C.kennzeichnung:'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
+      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),C.version_schueler?el('li',null,'Version der Schülerfassung: '+C.version_schueler):null,C.version_app?el('li',null,'Version der App-Fassung: '+C.version_app):null,C.version_layout?el('li',null,'Version des Layouts: '+C.version_layout):null,el('li',null,'Zielgruppe'+(C.zielgruppe||anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe||C.zielgruppe_schueler)),C.autor?el('li',null,'Autor: '+C.autor):null,el('li',null,'Rechtsstand: '+C.rechtsstand_datum),C.status?el('li',null,el('b',{text:'Status: '}),txt(C.status)):null].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,typeof C.kennzeichnung==='string'?'Kennzeichnung: '+C.kennzeichnung:'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
       if(C.offene_punkte){o.push(el('details',{'class':'ausg fach'},el('summary',{text:'Offene Punkte: '+(kapNr(L.id)?'Kapitel '+kapNr(L.id):'')}),el('ul',{'class':'paragraphen'},C.offene_punkte.map(function(x){return el('li',null,txt(x))}))))}
       return o}),
     el('h2',{text:'Was diese Seite nicht macht'}),
