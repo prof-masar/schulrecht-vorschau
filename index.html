@@ -191,6 +191,7 @@ button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
 /* Länderunterschiede */
 .laenderbox{margin:1rem 0;padding:.6rem .9rem;border:2px solid #475569;border-left-width:6px;border-radius:8px;background:#f1f5f9}
 .laenderbox h2{margin-top:.2rem;font-size:1.15rem}
+.baumfall .chip{margin-left:.4rem}
 
 </style>
 </head>
@@ -7601,52 +7602,74 @@ function querKarte(f){
 function fallEintrag(f){return quer(f.id)?querKarte(f):fallKarte(f)}
 
 /* Entscheidungsbaum (Kap. 11): einfacher Klickablauf, Zustand nur im Speicher, keine Speicherung, keine Eingabe. */
-var BAUM={i:0,fertig:false,ergebnisse:[]};
+var BAUM={i:0,ergebnisse:[]};
+/* Überschreibung Kap. 11, Entscheidungsbaum: Fragen 2 und 3 samt Antworten von Recht (12.12.2026). Die JSON bleibt unverändert. Entfällt, sobald Recht die Texte in die nächste JSON einbaut. */
+var BAUM_UEBERSCHREIBUNG={k11:{1:{frage:'Geht es um ein Programm, das die Schule einsetzt (z. B. Microsoft 365)?',
+    ja:'Verantwortlich ist grundsätzlich die Schulleitung, je nach Vorgabe auch das Ministerium, nicht die Bildungsdirektion. Eine Beschwerde gegen die falsche Stelle kann scheitern.',jaFaelle:['F2','F7'],
+    nein:'Dann geht es um das Handeln der Schule selbst. Bei Fotos auf Schulveranstaltungen reicht eine Einwilligung allein nicht, Videoüberwachung während des Schulbetriebs ist unzulässig.',neinFaelle:['F1','F4']},
+  2:{frage:'Willst du, dass die Schule Daten löscht oder Auskunft darüber gibt?',
+    ja:'Daten, die für ihren Zweck nicht mehr nötig sind, muss die Schule löschen. Solange eine gesetzliche Pflicht zur Aufbewahrung besteht, muss sie nicht löschen.',jaFaelle:['F3','F8'],
+    nein:'Dann geht es um Weitergabe oder Veröffentlichung. Die Meldung einer Schulpflichtverletzung an die Behörde ist zulässig, ebenso Name und Dienst-E-Mail einer Lehrkraft auf der Schulwebsite.',neinFaelle:['F5','F6']}}};
+function baumDaten(){
+  var B=(K.entscheidungsbaum||[]).map(function(f){return JSON.parse(JSON.stringify(f))});
+  var u=BAUM_UEBERSCHREIBUNG[KAP];
+  if(u)Object.keys(u).forEach(function(i){if(B[+i])Object.keys(u[i]).forEach(function(k){B[+i][k]=u[i][k]})});
+  return B;
+}
+function fallLink(id){
+  var f=fallPer(id);if(!f)return null;
+  return el('span',{'class':'baumfall'},el('a',{'class':'kapverweis',href:P('fall/'+id),text:id+': '+f.titel}),nichtRk(f)?chip('Nicht rechtskräftig','warn'):null);
+}
 function fallLinks(text){
   var teile=String(text).split(/\b(F\d+)\b/), out=[];
   teile.forEach(function(s){if(/^F\d+$/.test(s)&&fallPer(s)){out.push(el('a',{'class':'kapverweis',href:P('fall/'+s),text:s}))}else if(s){out=out.concat([].concat(txt(s)))}});
   return out;
 }
-function baumNeu(){BAUM={i:0,fertig:false,ergebnisse:[]}}
+function baumNeu(){BAUM={i:0,ergebnisse:[]}}
 function baumAntwort(a){
-  var B=K.entscheidungsbaum, f=B[BAUM.i], t=f[a]||'';
-  if(t)BAUM.ergebnisse.push({frage:f.frage,antwort:a,text:t});
-  if(BAUM.i+1<B.length)BAUM.i++; else BAUM.fertig=true;
+  var B=baumDaten(), f=B[BAUM.i], t=f[a]||'';
+  var faelle=f[a+'Faelle']||(String(t).match(/\bF\d+\b/g)||[]);
+  BAUM.ergebnisse.push({frage:f.frage,antwort:a,text:t,faelle:faelle.filter(function(id,n,arr){return arr.indexOf(id)===n})});
+  BAUM.i++;
   zeigeBaum();
 }
 function baumSeite(){
   baumNeu();
   var out=[zurueck(),el('h1',{text:'Entscheidungsbaum'}),
     el('p',{'class':'lead',text:'Beantworte die Fragen mit Ja oder Nein. Das Ergebnis ist eine allgemeine Information und sagt nicht, was in einem einzelnen Fall gilt.'})];
-  out.push(el('div',{id:'baum', 'aria-live':'polite'}));
+  out.push(el('div',{id:'baum','aria-live':'polite'}));
   out.push(fussblock());
   return out;
 }
 function zeigeBaum(){
   var z=document.getElementById('baum');if(!z)return;
-  var B=K.entscheidungsbaum;z.textContent='';
+  var B=baumDaten();z.textContent='';
   function knopf(text,fn,cls){var b=el('button',{'class':'lb-btn baumknopf'+(cls?' '+cls:''),type:'button'},text);b.addEventListener('click',fn);return b}
-  if(!BAUM.fertig){
+  BAUM.ergebnisse.forEach(function(e,n){
+    var letzte=n===BAUM.ergebnisse.length-1;
+    var box=el('div',{'class':'baumergebnis'},el('p',{'class':'klein'},'Frage '+(n+1)+': '+e.frage+' – '+(e.antwort==='ja'?'Ja':'Nein')),
+      letzte?el('h2',{text:'Ergebnis'}):null,
+      e.text?el('p',null,fallLinks(e.text)):el('p',{text:'Für diese Antwort enthält der Entscheidungsbaum kein eigenes Ergebnis.'}));
+    var imText=String(e.text).match(/\bF\d+\b/g)||[];
+    var extra=e.faelle.filter(function(id){return imText.indexOf(id)<0});
+    if(extra.length)box.appendChild(el('ul',{'class':'linkliste baumfaelle'},extra.map(function(id){return el('li',null,fallLink(id))})));
+    z.appendChild(box);
+  });
+  if(BAUM.i<B.length){
     var f=B[BAUM.i];
     z.appendChild(el('p',{'class':'klein'},'Frage '+(BAUM.i+1)+' von '+B.length));
     z.appendChild(el('h2',{text:f.frage}));
     z.appendChild(el('div',{'class':'knopfreihe'},[knopf('Ja',function(){baumAntwort('ja')}),knopf('Nein',function(){baumAntwort('nein')})]));
   } else {
-    z.appendChild(el('h2',{text:'Ergebnis'}));
-    if(!BAUM.ergebnisse.length)z.appendChild(el('p',{text:'Für diese Antworten enthält der Entscheidungsbaum kein eigenes Ergebnis.'}));
-    BAUM.ergebnisse.forEach(function(e){
-      z.appendChild(el('div',{'class':'baumergebnis'},el('p',{'class':'klein'},e.frage+' – '+(e.antwort==='ja'?'Ja':'Nein')),el('p',null,fallLinks(e.text))));
-    });
     z.appendChild(el('p',null,el('a',{'class':'lb-btn zweit',href:P('entscheidungen')},'Alle Entscheidungen zu diesem Kapitel')));
   }
-  if(BAUM.i>0||BAUM.fertig)z.appendChild(el('div',{'class':'knopfreihe'},knopf('Neu starten',function(){baumNeu();zeigeBaum()},'zweit')));
+  if(BAUM.i>0)z.appendChild(el('div',{'class':'knopfreihe'},knopf('Neu starten',function(){baumNeu();zeigeBaum()},'zweit')));
 }
 function laenderKasten(){
   var L=K.laenderkasten;if(!L)return null;
   var kaesten=Array.isArray(L)?L:[L];
   return kaesten.map(function(k,i){
-    /* Kap. 11: Titel laut Auftrag „Länderunterschiede: Wien“; sonst der Titel aus dem JSON. */
-    var titel=Array.isArray(L)?(k.titel||'Länderunterschiede · Beispiel Wien'):'Länderunterschiede: Wien';
+    var titel=k.titel||'Länderunterschiede · Beispiel Wien';
     var id='lk'+i;
     var kinder=[el('h2',{id:id,text:titel})].concat((Array.isArray(k.text)?k.text:[k.text]).map(function(x){return pK(x)}));
     if(k.quellen&&k.quellen.length)kinder.push(el('ul',{'class':'linkliste'},k.quellen.map(function(q){return el('li',null,ext(q.u,q.t))})));
