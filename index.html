@@ -176,6 +176,11 @@ details.fach>div,details.fach>p{margin-top:.6rem}
 .medienliste{list-style:none;padding:0;margin:.6rem 0}
 .medienliste .medien{border-left:6px solid #5b6b80;background:#f7f9fb}
 .medienliste .medien p{margin:.2rem 0}
+/* Kapitelverweise im Fließtext: Tippfläche mindestens 44 px hoch, ohne Änderung des Zeilenabstands */
+a.kapverweis{position:relative;display:inline-block;padding:0 .1em;margin:0 -.1em}
+a.kapverweis::after{content:"";position:absolute;left:0;right:0;top:50%;height:46px;transform:translateY(-50%)}
+/* Entwurfsband oben auf jeder Seite: schlicht, nicht wegklickbar */
+.entwurfband{margin:0;padding:.3rem .75rem;background:#fbeaea;color:#6b1d1d;border-bottom:2px solid #a33;font-size:.85rem;line-height:1.3;text-align:center;font-weight:600}
 
 </style>
 </head>
@@ -187,6 +192,7 @@ details.fach>div,details.fach>p{margin-top:.6rem}
 </header>
 <nav class="menue" aria-label="Hauptmenü"></nav>
 <a class="hinweisleiste" href="#ueber" id="hinweisleiste"><span aria-hidden="true">ℹ️</span> <span data-hinweis-kurz>Allgemeine Information, keine Rechtsberatung</span></a>
+<p class="entwurfband" role="note">Entwurf – juristische Endprüfung durch Stefan Masar ausständig. Keine Rechtsberatung.</p>
 <main id="app" tabindex="-1"></main>
 <footer class="fuss">
   <p><strong data-hinweis-kurz>Allgemeine Information, keine Rechtsberatung</strong></p>
@@ -1123,7 +1129,8 @@ window.SCHULRECHT = {
    "kurz": "Widerspruch gegen die Entscheidung und welche Noten mitzählen",
    "faelle": [
     "F2",
-    "F3"
+    "F3",
+    "F5"
    ],
    "weiter": [
     "schriftlich",
@@ -6353,7 +6360,7 @@ function verweise(p){
     var m=i%2?/^Kapitel (\d+(?:\.\d+)?)$/.exec(t):null;
     if(!m)return t;
     ziel=idMitNr(m[1]);
-    return ziel&&ziel!==KAP?el('a',{href:'#k/'+ziel,text:t}):t;
+    return ziel&&ziel!==KAP?el('a',{'class':'kapverweis',href:'#k/'+ziel,text:t}):t;
   });
 }
 function p(s,cls){return el('p',{'class':cls||null},txt(s))}
