@@ -192,6 +192,11 @@ button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
 .laenderbox{margin:1rem 0;padding:.6rem .9rem;border:2px solid #475569;border-left-width:6px;border-radius:8px;background:#f1f5f9}
 .laenderbox h2{margin-top:.2rem;font-size:1.15rem}
 .baumfall .chip{margin-left:.4rem}
+.tabwrap{overflow-x:auto;margin:.6rem 0}
+.gtab{border-collapse:collapse;width:100%;font-size:.98rem}
+.gtab th,.gtab td{border:1px solid #94a3b8;padding:.4rem .55rem;text-align:left;vertical-align:top}
+.gtab thead th{background:#e2e8f0}
+.gtab td p,.gtab th p{margin:0}
 
 </style>
 </head>
@@ -1063,6 +1068,10 @@ window.SCHULRECHT = {
  ],
  "beratungGeprueft": "Die Adressen wurden am 12.12.2026 geöffnet und führen auf die Startseite oder eine Beratungsseite der jeweiligen Stelle.",
  "kapitelListe": [
+  {"id": "k0", "icon": "📚", "titel": "Rechtsquellen und Behörden", "kurz": "Wer regelt was, wer entscheidet, und welche Fassung gilt?"},
+  {"id": "k1", "icon": "🏫", "titel": "Schulorganisationsgesetz (SchOG)", "kurz": "Aufgabe der Schule, Schularten, Zugang"},
+  {"id": "k2", "icon": "🧒", "titel": "Schulpflichtgesetz", "kurz": "Wer, ab wann, wie lange, wo; sonderpädagogischer Förderbedarf"},
+  {"id": "k3", "icon": "🗓️", "titel": "Schulzeitgesetz", "kurz": "Schuljahr, Ferien, schulfreie Tage"},
   {
    "id": "lb",
    "nr": "5.1",
@@ -1116,7 +1125,17 @@ window.SCHULRECHT = {
    "titel": "Datenschutz im Schulalltag",
    "kurz": "Fotos, Kameras, Programme, Löschen und Weitergeben von Daten",
    "fuer": "Für Lehrkräfte"
-  }
+  },
+  {
+   "id": "k13",
+   "icon": "🧭",
+   "titel": "Rechtsschutz im Schulrecht",
+   "kurz": "Widerspruch, Beschwerde, Revision: Wege, Fristen, typische Fehler",
+   "fuer": "Für Lehrkräfte"
+  },
+  {"id": "k16", "icon": "📵", "titel": "Handyverbot in der Schule", "kurz": "Rechtsgrundlage, Ausnahmen, Abnahme und Rückgabe"},
+  {"id": "k17", "icon": "🛡️", "titel": "Mobbing und Kinderschutzkonzept", "kurz": "Schulrechtliche Pflichten, Kinderschutzkonzept, Meldung und Dokumentation"},
+  {"id": "k18", "icon": "🤖", "titel": "KI bei Hausübungen und Leistungsfeststellungen", "kurz": "Hausübung, Mitarbeit, vorgetäuschte Leistung"}
  ],
  "themenK6": [
   {
@@ -1410,6 +1429,19 @@ window.SCHULRECHT = {
   {"id": "programme", "icon": "💻", "kachel": "Wer ist verantwortlich, wenn die Schule ein Programm einsetzt?", "kurz": "Verantwortliche Stelle bei Programmen und Beschwerden", "faelle": ["F2", "F7"], "weiter": ["fotos", "loeschen"]},
   {"id": "loeschen", "icon": "🗑️", "kachel": "Müssen Daten gelöscht werden, wenn Eltern das verlangen?", "kurz": "Löschung nach dem Ende der Schulpflicht oder nach der Abmeldung", "faelle": ["F3", "F8"], "weiter": ["weitergabe", "programme"]},
   {"id": "weitergabe", "icon": "📤", "kachel": "Darf die Schule Daten weitergeben oder veröffentlichen?", "kurz": "Meldung an die Behörde und Angaben auf der Schulwebsite", "faelle": ["F5", "F6"], "weiter": ["loeschen", "fotos"]}
+ ],
+ "themenK13": [
+  {"id": "widerspruch", "icon": "✉️", "kachel": "Was gilt, wenn der Widerspruch an die falsche Stelle geht oder später ankommt?", "kurz": "Einbringung des Widerspruchs und Postlauf", "faelle": ["F1", "F2"], "weiter": ["frist", "gericht"]},
+  {"id": "frist", "icon": "⏳", "kachel": "Was passiert, wenn die Beschwerde zu spät kommt?", "kurz": "Beschwerdefrist und Wiedereinsetzung", "faelle": ["F3"], "weiter": ["widerspruch", "gericht"]},
+  {"id": "gericht", "icon": "🏛️", "kachel": "Welches Gericht entscheidet über die Beschwerde?", "kurz": "Landesrecht in Wien und Verwaltungsgericht Wien", "faelle": ["F4", "F5"], "weiter": ["bescheid", "frist"]},
+  {"id": "bescheid", "icon": "📄", "kachel": "Worüber entscheidet das Gericht, wenn der Bescheid zurückweist und zugleich in der Sache entscheidet?", "kurz": "Zurückweisung und Sachentscheidung", "faelle": ["F6"], "weiter": ["gericht", "widerspruch"]}
+ ],
+ "themenK17": [
+  {"id": "note", "icon": "📝", "kachel": "Ändert Mobbing die Note?", "kurz": "Mobbing und Leistungsbeurteilung", "faelle": ["F1"], "weiter": ["ausschluss"]},
+  {"id": "ausschluss", "icon": "🚪", "kachel": "Was muss die Schule klären, bevor sie wegen Mobbing ausschließt?", "kurz": "Ausschluss wegen Mobbing und Ermittlungen", "faelle": ["F2"], "weiter": ["note"]}
+ ],
+ "themenK18": [
+  {"id": "taeuschung", "icon": "📄", "kachel": "Was gilt, wenn eine Arbeit fremde Texte ohne Zitat enthält?", "kurz": "Vorgetäuschte Leistung und Eigenständigkeit", "faelle": ["F1", "F2"], "weiter": []}
  ]
 };
 
@@ -7026,8 +7058,408 @@ window.SCHULRECHT_KAPITEL_LISTE = [
   }
  },
  {
+  "id": "k0",
+  "quelle": "Kap0_Rechtsquellen_Behoerden_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "0",
+   "datei": "Kap0_Rechtsquellen_Behoerden",
+   "titel": "Rechtsquellen, Behörden, Rechtsstand lesen",
+   "kurztitel": "Rechtsquellen und Behörden",
+   "untertitel": "Wer regelt was, wer entscheidet, und welche Fassung gilt?",
+   "kernnormen": "Art. 14, 18, 113 B-VG; §§ 2, 3 BD-EG; § 6 SchOG",
+   "querverweise": "Kap. 1 bis 3 (Grundgesetze), Kap. 7 (Dienstrecht), Kap. 13 (Rechtsschutz)",
+   "einleitung": [
+    "Schulrecht ist zum größten Teil Bundesrecht. Ausnahmen gibt es vor allem bei den Pflichtschulen: Dort regelt der Bund nur Grundsätze, die Länder erlassen Ausführungsgesetze und vollziehen sie (Art. 14 Abs. 3 B-VG). [B]",
+    "Die Verwaltung darf nur auf Grund der Gesetze handeln. Verordnungen, etwa Lehrpläne oder die Leistungsbeurteilungsverordnung, setzen ein Gesetz voraus (Art. 18 B-VG, § 6 SchOG). [B]",
+    "Rundschreiben und Erlässe des Ministeriums oder der Bildungsdirektion erklären und steuern den Vollzug. Ob ein einzelnes Rundschreiben rechtlich verbindlich ist, hängt von Inhalt und Form ab; im Zweifel zählt das Gesetz. [E]",
+    "Rechtsschutz und Instanzenzug werden hier nicht wiederholt: siehe Kap. 13. Dienstrecht der Lehrpersonen: siehe Kap. 7. [E]"
+   ],
+   "merksaetze": [
+    "Stufen: Verfassung, Gesetz, Verordnung, Einzelentscheidung (Bescheid). [E]",
+    "Ohne gesetzliche Grundlage keine Verwaltung (Art. 18 Abs. 1 B-VG). [B]",
+    "Lehrpläne sind Verordnungen des Bundesministers (§ 6 Abs. 1 SchOG). [B]",
+    "Die Bildungsdirektion ist eine gemeinsame Behörde von Bund und Land (Art. 113 Abs. 3 B-VG). [B]",
+    "Immer die Fassung zum maßgeblichen Datum prüfen: „Fassung vom“, „gültig ab“, „zuletzt geändert durch“. [E]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "Art. 14 Abs. 1 B-VG",
+     "kurz": "Schulwesen: Gesetzgebung und Vollziehung grundsätzlich Bundessache.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=14&FassungVom=2026-12-12",
+     "wortlaut": "Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiet des Schulwesens sowie auf dem Gebiet des Erziehungswesens in den Angelegenheiten der Schülerheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist.",
+     "quelle": "BVG_14_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "Art. 14 Abs. 3 lit. a B-VG",
+     "kurz": "Äußere Organisation der öffentlichen Pflichtschulen: Grundsatzgesetz Bund, Ausführung und Vollziehung Land.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=14&FassungVom=2026-12-12",
+     "wortlaut": "Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten: … äußere Organisation (Aufbau, Organisationsformen, Errichtung, Erhaltung, Auflassung, Sprengel, Klassenschülerzahlen und Unterrichtszeit) der öffentlichen Pflichtschulen;",
+     "quelle": "BVG_14_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "Art. 18 Abs. 1 und 2 B-VG",
+     "kurz": "Legalitätsprinzip; Verordnungen nur auf Grund der Gesetze.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=18&FassungVom=2026-12-12",
+     "wortlaut": "Die gesamte staatliche Verwaltung darf nur auf Grund der Gesetze ausgeübt werden. … Jede Verwaltungsbehörde kann auf Grund der Gesetze innerhalb ihres Wirkungsbereiches Verordnungen erlassen.",
+     "quelle": "BVG_18_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 6 Abs. 1 SchOG",
+     "kurz": "Lehrpläne durch Verordnung des zuständigen Bundesministers.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=6&FassungVom=2026-12-12",
+     "wortlaut": "Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich Deutschförderpläne für die 1. bis 4. Schulstufe und für die Sekundarstufe I sowie Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen.",
+     "quelle": "SchOG_6_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "Art. 113 Abs. 3 B-VG",
+     "kurz": "Für jedes Land eine Bildungsdirektion als gemeinsame Behörde von Bund und Land.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=113&FassungVom=2026-12-12",
+     "wortlaut": "Für jedes Land wird eine als Bildungsdirektion zu bezeichnende gemeinsame Behörde des Bundes und des Landes eingerichtet.",
+     "quelle": "BVG_113_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 2, § 3 Abs. 1 BD-EG",
+     "kurz": "Sitz der Bildungsdirektionen (in Wien am Sitz des Stadtsenats); sachliche Zuständigkeit.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009982&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "Die Bildungsdirektionen sind am Sitz der Landesregierung einzurichten, in Wien am Sitz des Stadtsenats. … Die Bildungsdirektion ist die sachlich zuständige Behörde in allen Vollzugsangelegenheiten gemäß § 1.",
+     "quelle": "BDEG_2|BDEG_3_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 1 Wiener LDHG 1978",
+     "kurz": "Diensthoheit über Wiener Landeslehrpersonen: Bildungsdirektion für Wien.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000106&Paragraf=1&FassungVom=2026-12-12",
+     "wortlaut": "Die Ausübung der Diensthoheit des Landes Wien über die Landeslehrer und Landeslehrerinnen obliegt der Bildungsdirektion für Wien, soweit sie nicht in den folgenden Bestimmungen anderen Behörden vorbehalten ist.",
+     "quelle": "LDHG_1_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Rechtsquellen im Schulalltag",
+   "tab_head": [
+    "Quelle",
+    "Beispiel",
+    "Wer erlässt sie?"
+   ],
+   "tab": [
+    [
+     "Verfassung",
+     "Art. 14, 18, 113 B-VG",
+     "Nationalrat und Bundesrat [B]"
+    ],
+    [
+     "Bundesgesetz",
+     "SchOG, SchUG, SchPflG, SchZG",
+     "Bund (Art. 14 Abs. 1 B-VG) [B]"
+    ],
+    [
+     "Landesgesetz",
+     "Wiener Schulgesetz (Pflichtschulen)",
+     "Land (Art. 14 Abs. 3 B-VG) [B]"
+    ],
+    [
+     "Verordnung",
+     "Lehrpläne, Leistungsbeurteilungsverordnung",
+     "Bundesminister (§ 6 Abs. 1 SchOG) [B]"
+    ],
+    [
+     "Rundschreiben, Erlass",
+     "Erläuterungen zum Vollzug",
+     "Ministerium oder Bildungsdirektion; Verbindlichkeit je nach Inhalt [E]"
+    ]
+   ],
+   "rechtsstand": "12.12.2026",
+   "laender": [
+    "Die Bildungsdirektion für Wien ist am Sitz des Stadtsenats eingerichtet (§ 2 Abs. 2 BD-EG). [B]",
+    "Die Diensthoheit des Landes Wien über die Landeslehrpersonen (Pflichtschulen) übt die Bildungsdirektion für Wien aus (§ 1 Wiener LDHG 1978); Ernennungen entscheidet die Landesregierung auf Vorschlag der Bildungsdirektion (§ 2 Abs. 2 Wiener LDHG 1978). [B] Details zum Dienstrecht: Kap. 7.",
+    "Für die Pflichtschulen gilt in Wien zusätzlich das Wiener Schulgesetz als Ausführungsgesetz (siehe Kap. 1 bis 3). [B]"
+   ],
+   "laender_quellen": [
+    [
+     "§ 2 BD-EG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009982&Paragraf=2&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 1 Wr. LDHG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000106&Paragraf=1&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 2 Wr. LDHG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000106&Paragraf=2&FassungVom=2026-12-12"
+    ]
+   ],
+   "praxis": [
+    "Bei jeder Norm Fassung und Datum notieren. [E]",
+    "Rundschreiben nicht mit dem Gesetz verwechseln; die Fundstelle im Gesetz suchen. [E]",
+    "Bundes- oder Landesrecht? Davon hängen Behörde und Gericht ab (Kap. 13). [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Der alte Ausdruck",
+    "text": [
+     "Prof. Kasimir L. hat im Lehrerzimmer einen ausgedruckten Gesetzestext von 2019 gefunden und will danach eine Frist berechnen.",
+     "Frage: Worauf muss er achten?"
+    ],
+    "loesung": "Er muss im RIS die Fassung zum maßgeblichen Datum öffnen; Paragrafen werden geändert, so gilt § 73 SchUG in der Fassung ab 01.09.2026. [B] Ein Ausdruck ohne Datum der Fassung ist keine verlässliche Grundlage. [E]"
+   },
+   "glossar": [
+    [
+     "Verordnung",
+     "Allgemeine Regel einer Behörde auf Grund eines Gesetzes (Art. 18 Abs. 2 B-VG)."
+    ],
+    [
+     "Bescheid",
+     "Verbindliche Einzelentscheidung einer Behörde."
+    ],
+    [
+     "Rundschreiben",
+     "Schreiben an Schulen oder Behörden zur Erläuterung; Verbindlichkeit je nach Inhalt [E]."
+    ],
+    [
+     "Fassung",
+     "Wortlaut einer Norm zu einem bestimmten Zeitpunkt."
+    ]
+   ],
+   "offen": [
+    "Rechtsnatur einzelner Rundschreiben nicht geprüft (allgemeine Einschätzung [E]).",
+    "Bundesministeriengesetz (Zuständigkeit des Ministeriums) nicht geöffnet.",
+    "Kapitelfarbe für Grundlagenkapitel im Konzept nicht festgelegt; vorläufig Grün-Grau."
+   ],
+   "kapitel": "0",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "faelle": [],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Rechtsnatur einzelner Rundschreiben nicht geprüft (allgemeine Einschätzung [E]).",
+    "Bundesministeriengesetz (Zuständigkeit des Ministeriums) nicht geöffnet.",
+    "Kapitelfarbe für Grundlagenkapitel im Konzept nicht festgelegt; vorläufig Grün-Grau."
+   ],
+   "dateien": {
+    "docx": "Kap0_Rechtsquellen_Behoerden_2026-12-12_final.docx",
+    "pdf": "Kap0_Rechtsquellen_Behoerden_2026-12-12_final.pdf",
+    "json": "Kap0_Rechtsquellen_Behoerden_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Geht es um eine Pflichtschule (Volksschule, Mittelschule, Sonderschule, Polytechnische Schule, Berufsschule)?",
+     "ja": "Neben Bundesrecht kann Landesrecht gelten (Art. 14 Abs. 3 B-VG); in Wien das Wiener Schulgesetz.",
+     "nein": "Mittlere und höhere Schulen: grundsätzlich Bundesrecht (Art. 14 Abs. 1 B-VG)."
+    },
+    {
+     "frage": "Steht die Regel in einem Rundschreiben?",
+     "ja": "Fundstelle in Gesetz oder Verordnung suchen; Verbindlichkeit hängt vom Inhalt ab.",
+     "nein": ""
+    },
+    {
+     "frage": "Ist das Datum der Fassung bekannt?",
+     "ja": "Fassung zu diesem Datum im RIS öffnen.",
+     "nein": "Zuerst klären, welcher Zeitpunkt maßgeblich ist."
+    }
+   ]
+  }
+ },
+ {
+  "id": "k1",
+  "quelle": "Kap1_SchOG_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "1",
+   "datei": "Kap1_SchOG",
+   "titel": "Schulorganisationsgesetz (SchOG)",
+   "kurztitel": "SchOG",
+   "untertitel": "Aufgabe der Schule, Schularten, Zugang",
+   "kernnormen": "§§ 1, 2, 3, 4, 65 SchOG; §§ 2, 41 Wiener Schulgesetz",
+   "querverweise": "Kap. 0 (Rechtsquellen, Lehrpläne), Kap. 2 (Schulpflicht, Sprengel)",
+   "einleitung": [
+    "Das SchOG regelt den Aufbau des österreichischen Schulwesens: welche Schularten es gibt, welche Aufgabe die Schule hat und wer aufgenommen werden muss. [B]",
+    "Es gilt für Pflichtschulen, mittlere und höhere Schulen, nicht für die land- und forstwirtschaftlichen Schulen (§ 1 Abs. 1 SchOG). [B]",
+    "Für HAK und HLW gilt: Sie sind berufsbildende höhere Schulen (§ 65 SchOG). [B] Lehrpläne: siehe Kap. 0."
+   ],
+   "merksaetze": [
+    "§ 2 SchOG beschreibt die Aufgabe der österreichischen Schule; sie ist Maßstab für Unterricht und Erziehung. [B]",
+    "Schulen gliedern sich nach Bildungsinhalt (allgemeinbildend, berufsbildend) und Bildungshöhe (Primar-, Sekundarschulen) (§ 3 Abs. 2 SchOG). [B]",
+    "Öffentliche Schulen sind allgemein zugänglich; Ablehnung nur aus den Gründen des § 4 Abs. 2 SchOG. [B]",
+    "BHS (HAK, HLW) vermitteln höhere allgemeine und fachliche Bildung und führen zur Universitätsreife (§ 65 SchOG). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 1 Abs. 1 SchOG",
+     "kurz": "Geltungsbereich.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=1&FassungVom=2026-12-12",
+     "wortlaut": "Dieses Bundesgesetz gilt für die allgemeinbildenden und berufsbildenden Pflichtschulen, mittleren Schulen und höheren Schulen. Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind die land- und forstwirtschaftlichen Schulen.",
+     "quelle": "SchOG_1_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 1 SchOG",
+     "kurz": "Aufgabe der österreichischen Schule (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "Sie hat die Jugend mit dem für das Leben und den künftigen Beruf erforderlichen Wissen und Können auszustatten und zum selbsttätigen Bildungserwerb zu erziehen.",
+     "quelle": "SchOG_2_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 3 Abs. 1 SchOG",
+     "kurz": "Einheit des Schulwesens; Übertritt; Beratung über den Bildungsweg.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=3&FassungVom=2026-12-12",
+     "wortlaut": "Das österreichische Schulwesen stellt in seinem Aufbau eine Einheit dar. … Schüler und Eltern sind über die Aufgaben und Voraussetzungen der verschiedenen Schularten zu informieren und insbesondere in der 4. und 8. Schulstufe sowie vor dem Abschluß einer Schulart über den nach den Interessen und Leistungen des Schülers empfehlenswerten weiteren Bildungsweg zu beraten.",
+     "quelle": "SchOG_3_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 2 SchOG",
+     "kurz": "Ablehnung der Aufnahme an öffentlichen Schulen nur aus drei Gründen.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Die Aufnahme eines Schülers in eine öffentliche Schule darf nur abgelehnt werden, … wenn der Schüler die schulrechtlichen Aufnahmsbedingungen nicht erfüllt; … wenn der Schüler dem für die Schule vorgesehenen Schulsprengel nicht angehört; … wenn für die Schule kein Schulsprengel vorgesehen ist, wegen Überfüllung der Schule.",
+     "quelle": "SchOG_4_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 65 SchOG",
+     "kurz": "Aufgabe der berufsbildenden höheren Schulen.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009265&Paragraf=65&FassungVom=2026-12-12",
+     "wortlaut": "Die berufsbildenden höheren Schulen haben die Aufgabe, den Schülerinnen und Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung eines gehobenen Berufes auf technischem, gewerblichem, kunstgewerblichem, kaufmännischem, pflegerischem, sozialbetreuerischem, hauswirtschaftlichem und sonstigem wirtschaftlichen oder elementar- und sozialpädagogischen Gebiet befähigt, und sie zugleich zur Universitätsreife zu führen.",
+     "quelle": "SchOG_65_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 41 Abs. 1 und 2 Wiener Schulgesetz",
+     "kurz": "Schulerhaltung der Wiener Pflichtschulen: Gemeinde Wien; Lehrpersonen: Land Wien.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=41&FassungVom=2026-12-12",
+     "wortlaut": "Gesetzliche Schulerhalterin und gesetzliche Heimerhalterin ist die Gemeinde Wien. Ihr obliegt die Errichtung, Erhaltung und Auflassung der Pflichtschulen sowie die Festlegung des äußeren Rahmens der Organisationsform der Tagesbetreuung. … Die Beistellung der erforderlichen Lehrerinnen und Lehrer obliegt dem Land Wien.",
+     "quelle": "WrSchG_41_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Schularten nach § 3 SchOG",
+   "tab_head": [
+    "Gliederung",
+    "Schularten",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "Primarschulen",
+     "Volksschule bis einschließlich 4. Schulstufe; entsprechende Stufen der Sonderschule",
+     "§ 3 Abs. 3 SchOG [B]"
+    ],
+    [
+     "Sekundarschulen",
+     "Oberstufe der Volksschule, Mittelschule, Polytechnische Schule, Sonderschule (entsprechende Stufen), Berufsschulen, mittlere Schulen, höhere Schulen",
+     "§ 3 Abs. 4 SchOG [B]"
+    ],
+    [
+     "Pflichtschulen",
+     "Volksschulen, Mittelschulen, Sonderschulen, Polytechnische Schulen; Berufsschulen",
+     "§ 3 Abs. 6 SchOG [B]"
+    ]
+   ],
+   "laender": [
+    "Gesetzliche Schulerhalterin der öffentlichen Pflichtschulen in Wien ist die Gemeinde Wien; sie errichtet, erhält und lässt Pflichtschulen auf (§ 41 Abs. 1 Wiener Schulgesetz). [B]",
+    "Die Lehrpersonen an Wiener Pflichtschulen stellt das Land Wien bei (§ 41 Abs. 2 Wiener Schulgesetz). [B]",
+    "Was „Erhaltung“ umfasst (Personal, Gebäude, Einrichtung, Lehrmittel, Sachaufwand), definiert § 3 Abs. 2 Wiener Schulgesetz. [B]",
+    "Grundlage: Äußere Organisation der Pflichtschulen ist Landessache in Ausführung und Vollziehung (Art. 14 Abs. 3 lit. a B-VG; Kap. 0). [B] Schulerhaltung bei HAK/HLW in Wien: nicht geprüft."
+   ],
+   "laender_quellen": [
+    [
+     "§ 41 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=41&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 3 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=3&FassungVom=2026-12-12"
+    ],
+    [
+     "Art. 14 B-VG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=14&FassungVom=2026-12-12"
+    ]
+   ],
+   "praxis": [
+    "Beratung über den weiteren Bildungsweg vor allem in der 4. und 8. Schulstufe und vor dem Abschluss (§ 3 Abs. 1 SchOG). [B]",
+    "Aufnahme nicht ohne einen der Gründe des § 4 Abs. 2 SchOG ablehnen. [B]",
+    "Bei Pflichtschulfragen in Wien das Wiener Schulgesetz mitlesen. [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Die volle Klasse",
+    "text": [
+     "Ein Vater möchte seinen Sohn Severin an einer öffentlichen Schule anmelden. Die Sekretärin sagt: „Wir nehmen nur Kinder aus unserem Bezirk.“",
+     "Frage: Wann darf eine öffentliche Schule die Aufnahme ablehnen?"
+    ],
+    "loesung": "Nur wenn die Aufnahmsbedingungen fehlen, das Kind nicht dem vorgesehenen Schulsprengel angehört oder, wenn kein Sprengel vorgesehen ist, wegen Überfüllung (§ 4 Abs. 2 SchOG). [B] In Wien gilt für Pflichtschulen derselben Schulart das ganze Gemeindegebiet als ein Sprengel (Kap. 2). [B]"
+   },
+   "glossar": [
+    [
+     "Schulart",
+     "Typ einer Schule nach dem SchOG, z. B. Mittelschule oder BHS."
+    ],
+    [
+     "Schulerhalter",
+     "Wer eine Schule errichtet, erhält und auflässt."
+    ],
+    [
+     "Schulsprengel",
+     "Gebiet, aus dem eine Schule ihre Schülerinnen und Schüler aufnimmt."
+    ],
+    [
+     "BHS",
+     "Berufsbildende höhere Schule, z. B. HAK oder HLW."
+    ]
+   ],
+   "offen": [
+    "Privatschulgesetz nicht behandelt.",
+    "Schulerhaltung der Bundesschulen (z. B. HAK/HLW) nicht geprüft.",
+    "Aufbau der einzelnen Schularten (§§ 9 ff. SchOG) nicht ausgearbeitet."
+   ],
+   "kapitel": "1",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "faelle": [],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Privatschulgesetz nicht behandelt.",
+    "Schulerhaltung der Bundesschulen (z. B. HAK/HLW) nicht geprüft.",
+    "Aufbau der einzelnen Schularten (§§ 9 ff. SchOG) nicht ausgearbeitet."
+   ],
+   "dateien": {
+    "docx": "Kap1_SchOG_2026-12-12_final.docx",
+    "pdf": "Kap1_SchOG_2026-12-12_final.pdf",
+    "json": "Kap1_SchOG_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Ist die Schule eine öffentliche Schule?",
+     "ja": "Allgemein zugänglich; Ablehnung nur nach § 4 Abs. 2 SchOG.",
+     "nein": "Privatschule: § 4 Abs. 3 SchOG und Privatschulrecht (hier nicht behandelt)."
+    },
+    {
+     "frage": "Ist es eine Pflichtschule in Wien?",
+     "ja": "Schulerhalterin ist die Gemeinde Wien (§ 41 Wiener Schulgesetz).",
+     "nein": ""
+    },
+    {
+     "frage": "Ist es eine HAK oder HLW?",
+     "ja": "Berufsbildende höhere Schule (§ 65 SchOG).",
+     "nein": ""
+    }
+   ]
+  }
+ },
+ {
   "id": "k11",
-  "quelle": "Kap11_Datenschutz_2026-12-12_final_v3_app.json",
+  "quelle": "Kap11_Datenschutz_2026-12-12_final_v5_app.json",
   "daten": {
    "kapitel": "11",
    "titel": "Datenschutz im Schulalltag",
@@ -7060,8 +7492,8 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "kurz": "Verantwortlicher; Grundsätze; Rechtmäßigkeit bei öffentlicher Aufgabe; Information, Auskunft, Löschung.",
      "link": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
      "wortlaut": "e) die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde;",
-     "quelle": "BVWGT_20260706_W254_2315674_1_00.txt",
-     "quelle_hinweis": "Wortlaut Art. 6 Abs. 1 lit. e DSGVO, wie im RIS-Entscheidungstext BVwG W254 2315674-1 wiedergegeben; Abruf bei EUR-Lex am 12.12.2026 lieferte nur Status 202 (nicht geprüft)."
+     "quelle": "eurlex_dsgvo_cellar_de.txt",
+     "quelle_hinweis": "Wortlaut am 12.12.2026 am amtlichen Text geprüft: ABl. L 119 vom 4.5.2016, deutsche Fassung über das Amt für Veröffentlichungen der EU (CELEX 32016R0679)."
     },
     {
      "fundstelle": "§ 4 Abs. 1 BilDokG 2020",
@@ -7395,33 +7827,1470 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     ]
    },
    "offene_punkte": [
-    "Wortlaut DSGVO bei EUR-Lex konnte nicht direkt abgerufen werden (Status 202); Art. 6 Abs. 1 lit. e nur aus dem RIS-Entscheidungstext übernommen.",
+    "DSGVO-Wortlaut nach der Originalfassung im ABl. L 119/2016 geprüft; spätere Berichtigungen nicht geprüft.",
     "F2 ist nicht rechtskräftig; Ausgang beim BVwG offen.",
-    "Kapitelfarbe laut Konzept (#9A5B13) noch nicht umgesetzt; Layout derzeit in der Grundfarbe des Musterkapitels.",
     "Keine Grafik in diesem Kapitel; Rollen als Tabelle."
    ],
-   "version": "final_v3",
+   "version": "final_v5",
    "dateien": {
-    "docx": "Kap11_Datenschutz_2026-12-12_final_v3.docx",
-    "pdf": "Kap11_Datenschutz_2026-12-12_final_v3.pdf",
-    "json": "Kap11_Datenschutz_2026-12-12_final_v3.json"
+    "docx": "Kap11_Datenschutz_2026-12-12_final_v4.docx",
+    "pdf": "Kap11_Datenschutz_2026-12-12_final_v4.pdf",
+    "json": "Kap11_Datenschutz_2026-12-12_final_v5.json"
    },
    "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
    "entscheidungsbaum": [
     {
-     "frage": "Handelt die Schule hoheitlich (Unterricht, Schulveranstaltung, Aufsicht)?",
-     "ja": "Gesetzliche Grundlage nötig (Art. 6 Abs. 1 lit. e DSGVO); Einwilligung genügt nicht (F1, F4).",
-     "nein": "Andere Rechtsgrundlagen prüfen lassen (z. B. Objektschutz außerhalb des Schulbetriebs, F4)."
+     "id": "Frage A",
+     "frage": "Geht es um ein Programm, das die Schule einsetzt (z. B. Microsoft 365)?",
+     "ja": "Verantwortlich ist grundsätzlich die Schulleitung (§ 4 Abs. 1 Z 1 BilDokG 2020). In F2 sah die Datenschutzbehörde Schulleitung und Ministerium als gemeinsam Verantwortliche; Rechte können gegenüber jedem von ihnen geltend gemacht werden. Die Beschwerde gegen die Bildungsdirektion wurde abgewiesen (F2, Bescheid nicht rechtskräftig). Wer in der Beschwerde gegen wen gerichtet ist, darf die Datenschutzbehörde nicht eigenmächtig umdeuten (F7). Die richtige Stelle zu nennen, ist daher wichtig.",
+     "ja_faelle": [
+      "F2",
+      "F7"
+     ],
+     "ja_hinweis": "F2 nicht rechtskräftig (Bescheidbeschwerde an das BVwG).",
+     "nein": "Dann geht es um das Handeln der Schule selbst. Fotos auf einer Schulveranstaltung gehören zum hoheitlichen Bereich und brauchen eine gesetzliche Grundlage; auf eine Zustimmungserklärung kam es in F1 nicht an. Videoüberwachung der Gänge während des Schulbetriebs war mangels gesetzlicher Grundlage unzulässig; außerhalb des Schulbetriebs kann Objektschutz in Betracht kommen (F4).",
+     "nein_faelle": [
+      "F1",
+      "F4"
+     ]
     },
     {
-     "frage": "Wer ist verantwortlich?",
-     "ja": "In der Regel die Schulleitung (§ 4 Abs. 1 Z 1 BilDokG 2020, F2, F7).",
+     "id": "Frage B",
+     "frage": "Willst du, dass die Schule Daten löscht oder Auskunft darüber gibt?",
+     "ja": "Fällt die gesetzliche Grundlage weg, sind die Daten zu löschen: in F3 die Evidenzen zum gleichwertigen Unterricht nach Ende der Schulpflicht; verantwortlich war dort die Bildungsdirektion, nicht die Schule. Solange eine rechtliche Verpflichtung die Verarbeitung erfordert, besteht kein Löschanspruch (F8: Abmeldung beendet die Schulpflicht nicht). Zur Auskunft siehe F2.",
+     "ja_faelle": [
+      "F3",
+      "F8"
+     ],
+     "nein": "Dann geht es um Weitergabe oder Veröffentlichung. Die Meldung einer Schulpflichtverletzung an die Bezirksverwaltungsbehörde war zulässig und geboten, ohne überschießende Daten (F5). Name und Dienst-E-Mail einer Lehrkraft auf der Schulwebsite waren zulässig; Erforderlichkeit und Datenminimierung sind zu prüfen (F6).",
+     "nein_faelle": [
+      "F5",
+      "F6"
+     ]
+    }
+   ],
+   "aenderung_v5": "Nur App-Entscheidungsbaum neu (Ja/Nein-Fragen A und B, gegen F1 bis F8 geprüft). Kapiteltext unverändert: docx/pdf = final_v4."
+  }
+ },
+ {
+  "id": "k13",
+  "quelle": "Kap13_Rechtsschutz_2026-12-12_final_v2_app.json",
+  "daten": {
+   "kapitel": "13",
+   "titel": "Rechtsschutz im Schulrecht",
+   "untertitel": "Widerspruch, Beschwerde, Revision: Wege, Fristen, typische Fehler",
+   "rechtsstand": "12.12.2026",
+   "zielgruppe": "Lehrkräfte und Direktion",
+   "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS geöffnet); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "einleitung": [
+    "Gegen viele Entscheidungen der Schule gibt es zuerst den Widerspruch an die Schulbehörde, danach die Beschwerde an ein Verwaltungsgericht und zuletzt die Revision an den VwGH. [B]",
+    "Die Fristen sind kurz. Viele Verfahren scheitern nicht am Inhalt, sondern an Frist oder Einbringungsstelle (Fälle 1 bis 3). [B]",
+    "Nicht wiederholt wird hier: Widerspruch gegen Beurteilungen und Nicht-Aufsteigen im Detail (siehe Kap. 5.1) sowie Strafverfahren bei Schulpflichtverletzung (siehe Kap. 4). [E]"
+   ],
+   "merksaetze": [
+    "Widerspruch: schriftlich, nicht per E-Mail, binnen fünf Tagen, bei der Schule (§ 71 Abs. 1 SchUG). [B]",
+    "Beschwerde an das Verwaltungsgericht: grundsätzlich vier Wochen; in bestimmten Fällen zwei Wochen oder fünf Tage (§ 73 Abs. 5 SchUG; Fall 3). [B]",
+    "Die Tage des Postlaufs werden nicht eingerechnet (§ 74 Abs. 5 SchUG). Laut BVwG gilt das, wenn die Sendung an die richtige Einbringungsstelle adressiert ist (Fall 2). [B]",
+    "Falsche Einbringungsstelle kann den Widerspruch kosten (Fall 1). [B]",
+    "Bundesrecht (z. B. SchUG): Bundesverwaltungsgericht. Landesrecht (z. B. Wiener Schulgesetz): Landesverwaltungsgericht (Art. 131 B-VG; Fälle 4, 5). [B]"
+   ],
+   "normen_ueberblick": [
+    {
+     "fundstelle": "§ 71 Abs. 1 SchUG",
+     "kurz": "Widerspruch an die zuständige Schulbehörde gegen Entscheidungen nach § 70 Abs. 1; schriftlich, nicht per E-Mail, fünf Tage, bei der Schule.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=71&FassungVom=2026-12-12",
+     "wortlaut": "Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.",
+     "quelle": "norm_schug71.txt"
+    },
+    {
+     "fundstelle": "§ 73 Abs. 5 SchUG",
+     "kurz": "Beschwerdefrist: vier Wochen; Ausnahmen zwei Wochen bzw. fünf Tage; Entscheidung des Gerichts binnen drei Monaten.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=73&FassungVom=2026-12-12",
+     "wortlaut": "Die Frist zur Erhebung der Beschwerde beim Verwaltungsgericht beträgt vier Wochen. In den Fällen des § 71 Abs. 2 lit. c und gegen das Ergebnis einer Externistenprüfung zum Nachweis des zureichenden Erfolges gemäß § 11 Abs. 4 des Schulpflichtgesetzes 1985 beträgt sie grundsätzlich zwei Wochen, in den Fällen der Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen (jeweils in Verbindung mit § 25) fünf Tage. Das Verwaltungsgericht hat über Beschwerden aufgrund dieses Bundesgesetzes ab Beschwerdevorlage binnen drei Monaten zu entscheiden.",
+     "quelle": "SchUG_73_20261212_clean.txt",
+     "quelle_hinweis": "Im RIS geöffnet, Fassung vom 12.12.2026 (§ 73 gültig ab 01.09.2026, BGBl. I Nr. 117/2025)."
+    },
+    {
+     "fundstelle": "§ 74 Abs. 5 SchUG",
+     "kurz": "Postlauf wird in die Frist nicht eingerechnet. Die Bedingung „richtige Einbringungsstelle“ stammt aus der Entscheidung in Fall 2, nicht aus dem Gesetzestext.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=74&FassungVom=2026-12-12",
+     "wortlaut": "Die Tage des Postlaufes werden in die Frist nicht eingerechnet.",
+     "quelle": "SchUG_74_20261212_clean.txt",
+     "quelle_hinweis": "Im RIS geöffnet, Fassung vom 12.12.2026 (§ 74 gültig ab 01.08.1992)."
+    },
+    {
+     "fundstelle": "Art. 131 Abs. 1 und 2 B-VG",
+     "kurz": "Grundsatz: Verwaltungsgerichte der Länder. Bundesverwaltungsgericht: Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt wird.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=131&FassungVom=2026-12-12",
+     "wortlaut": "Soweit sich aus Abs. 2 und 3 nicht anderes ergibt, erkennen über Beschwerden nach Art. 130 Abs. 1 die Verwaltungsgerichte der Länder. … Soweit sich aus Abs. 3 nicht anderes ergibt, erkennt das Verwaltungsgericht des Bundes über Beschwerden gemäß Art. 130 Abs. 1 in Rechtssachen in den Angelegenheiten der Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt werden.",
+     "quelle": "BVG_131_20261212_clean.txt",
+     "quelle_hinweis": "Im RIS geöffnet, Fassung vom 12.12.2026. Art. 130 Abs. 1 Z 1 B-VG: Beschwerde „gegen den Bescheid einer Verwaltungsbehörde wegen Rechtswidrigkeit“."
+    },
+    {
+     "fundstelle": "Art. 113 Abs. 3 und 4 B-VG",
+     "kurz": "Bildungsdirektion: gemeinsame Behörde von Bund und Land; je nach Materie dem Bundesminister oder der Landesregierung unterstellt.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=113&FassungVom=2026-12-12",
+     "wortlaut": "Für jedes Land wird eine als Bildungsdirektion zu bezeichnende gemeinsame Behörde des Bundes und des Landes eingerichtet. … In diesen Angelegenheiten ist die Bildungsdirektion dem Bundesminister unterstellt. … In den Angelegenheiten der Landesvollziehung ist die Bildungsdirektion der Landesregierung (oder einem einzelnen Mitglied derselben) unterstellt.",
+     "quelle": "BVG_113_20261212_clean.txt",
+     "quelle_hinweis": "Im RIS geöffnet, Fassung vom 12.12.2026. „In diesen Angelegenheiten“ meint die Angelegenheiten der Bundesvollziehung (Art. 113 Abs. 4)."
+    }
+   ],
+   "rollen": [
+    [
+     "1. Schule (Klassenkonferenz, Leitung, Prüfungskommission)",
+     "entscheidet; Widerspruch dort einbringen",
+     "§ 71 Abs. 1 SchUG [B]"
+    ],
+    [
+     "2. Schulbehörde (Bildungsdirektion)",
+     "entscheidet über den Widerspruch mit Bescheid",
+     "§ 71 Abs. 1 SchUG [B]"
+    ],
+    [
+     "3. Verwaltungsgericht",
+     "Beschwerde gegen den Bescheid; Bundesrecht: BVwG, Landesrecht: Landesverwaltungsgericht",
+     "Art. 131 B-VG; Fälle 3 bis 5 [B]"
+    ],
+    [
+     "4. VwGH / VfGH",
+     "Revision bzw. Erkenntnisbeschwerde, nur unter besonderen Voraussetzungen",
+     "Fall 6 [B]; Details nicht geprüft"
+    ]
+   ],
+   "rollen_titel": "Der Instanzenzug in Kürze",
+   "rollen_head": [
+    "Stufe",
+    "Was passiert",
+    "Quelle"
+   ],
+   "faelle": [
+    {
+     "id": "F1",
+     "titel": "Widerspruch bei der falschen Stelle",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20260814_W227_2348583_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "14.08.2026",
+     "gz": "W227 2348583-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Die Klassenkonferenz einer Volksschule spricht aus, dass ein Kind nicht aufsteigen darf. Die Mutter schickt den Widerspruch nicht an die Schule, sondern an die Bildungsdirektion.",
+     "rechtsfrage": "Ist der Widerspruch trotzdem rechtzeitig und zulässig?",
+     "ergebnis": "Beschwerde gegen die Zurückweisung des Widerspruchs abgewiesen.",
+     "kernaussage": "Der Widerspruch ist bei der Schule einzubringen. Wird er bei der Behörde eingebracht und erreicht die Schule nicht rechtzeitig, darf er zurückgewiesen werden; die Pflicht zur Weiterleitung (§ 6 AVG) ändert daran nichts. [B]",
+     "zitate": [
+      {
+       "text": "Die Missachtung der Weiterleitungspflicht nach § 6 AVG nimmt der belangten Behörde nach der oben zitierten Rechtsprechung des Verwaltungsgerichtshofes nicht die Kompetenz, den Antrag wegen Unzuständigkeit zurückzuweisen.",
+       "quelle": "BVwG 14.08.2026, W227 2348583-1"
+      }
+     ],
+     "praxis": "Rechtsmittelbelehrung klar formulieren; Eltern bei Nachfrage auf die richtige Stelle (Schule) hinweisen, ohne Rechtsberatung. [E]",
+     "kernaussage_einfach": "Der Widerspruch muss an die Schule gehen, sonst kann er verloren sein.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260814_W227_2348583_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F2",
+     "titel": "Postlauf zählt nicht – Grenzen der Beschwerdevorentscheidung (Wien)",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20260928_W277_2351268_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "28.09.2026",
+     "gz": "W277 2351268-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Ein Widerspruch gegen das Nicht-Aufsteigen wird rechtzeitig an die Schule zur Post gegeben, aber als verspätet zurückgewiesen. In der Beschwerdevorentscheidung erkennt die Bildungsdirektion für Wien die Rechtzeitigkeit und entscheidet zugleich in der Sache.",
+     "rechtsfrage": "War der Widerspruch rechtzeitig? Durfte die Behörde in der Beschwerdevorentscheidung erstmals über das Aufsteigen entscheiden?",
+     "ergebnis": "Beschwerde stattgegeben; Zurückweisungsbescheid und der erstmals getroffene Ausspruch über das Nicht-Aufsteigen ersatzlos behoben.",
+     "kernaussage": "Der Postlauf wird nicht eingerechnet, wenn die Sendung an die richtige Stelle adressiert ist. Die Beschwerdevorentscheidung bleibt an die Sache des Ausgangsbescheids (hier: Zurückweisung) gebunden. [B]",
+     "zitate": [
+      {
+       "text": "Nach § 74 Abs. 5 SchUG werden die Tage des Postlaufes in die Frist nicht eingerechnet, wenn die Sendung an die richtige Einbringungsstelle adressiert ist.",
+       "quelle": "BVwG 28.09.2026, W277 2351268-1"
+      }
+     ],
+     "praxis": "Eingangsdatum und Poststempel festhalten; im Zweifel nicht vorschnell „verspätet“ vermerken. [E]",
+     "kernaussage_einfach": "Wer rechtzeitig zur Post gibt, ist rechtzeitig, wenn die Adresse stimmt.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260928_W277_2351268_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F3",
+     "titel": "Beschwerde zu spät: vier Wochen ab Zustellung",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20261006_W129_2350991_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Beschluss",
+     "datum": "06.10.2026",
+     "gz": "W129 2350991-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Eine Schülerin schließt die 4. Klasse einer Mittelschule nicht erfolgreich ab. Gegen den Bescheid der Bildungsdirektion wird Beschwerde erhoben, nach den Feststellungen aber erst nach Ablauf der Frist; der Bescheid war elektronisch zugestellt worden.",
+     "rechtsfrage": "Ist die Beschwerde rechtzeitig? Kann das BVwG über eine Wiedereinsetzung entscheiden?",
+     "ergebnis": "Beschwerde als verspätet zurückgewiesen; Antrag auf Wiedereinsetzung wegen Unzuständigkeit des BVwG zurückgewiesen.",
+     "kernaussage": "Die Beschwerdefrist beträgt vier Wochen (§ 73 Abs. 5 SchUG). Bei wirksamer elektronischer Zustellung kommt bei Problemen im Bereich der Empfängerin allenfalls eine Wiedereinsetzung in Betracht. Den Antrag hatte die Vertretung vor der Vorlage der Beschwerde gestellt; darüber entscheidet laut BVwG die Behörde, hier die Bildungsdirektion für Oberösterreich, nicht das BVwG. [B]",
+     "zitate": [
+      {
+       "text": "Die Beschwerde wird als verspätet zurückgewiesen.",
+       "quelle": "BVwG 06.10.2026, W129 2350991-1"
+      },
+      {
+       "text": "Über diesen Antrag zu entscheiden wird Sache der belangten Behörde sein.",
+       "quelle": "BVwG 06.10.2026, W129 2350991-1, Pkt. 3.2.3"
+      }
+     ],
+     "praxis": "Zustellwege (elektronische Zustelladresse) kennen; Fristen ab Zustellung, nicht ab Lesen. Wiedereinsetzungsanträge vor Vorlage der Beschwerde bleiben bei der Behörde. [E]",
+     "kernaussage_einfach": "Nach vier Wochen ist die Beschwerdefrist vorbei.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20261006_W129_2350991_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F4",
+     "titel": "Schulplatzzuweisung durch die Bildungsdirektion für Wien",
+     "app": "Lvwg",
+     "ris_id": "LVWGT_WI_20241114_VGW_101_092_14999_2024_00",
+     "gericht": "Verwaltungsgericht Wien",
+     "art": "Erkenntnis",
+     "datum": "14.11.2024",
+     "gz": "VGW-101/092/14999/2024",
+     "rechtskraft": "ordentliche Revision unzulässig erklärt",
+     "sachverhalt_kurz": "Nach einem gescheiterten häuslichen Unterricht weist die Bildungsdirektion für Wien einer Schülerin einen Platz an einer Wiener Volksschule zu (§ 5 Abs. 1 SchPflG iVm § 46 Abs. 2 Wiener Schulgesetz).",
+     "rechtsfrage": "Wer entscheidet über die Beschwerde, und hält die Zuweisung?",
+     "ergebnis": "Spruchpunkt I (Schulplatzzuweisung) bestätigt.",
+     "kernaussage": "Über die Schulplatzzuweisung nach dem Wiener Schulgesetz entschied das Verwaltungsgericht Wien; über die Zurückweisung der Anzeige zum häuslichen Unterricht derselben Schülerin hatte zuvor das Bundesverwaltungsgericht entschieden. [B]",
+     "zitate": [
+      {
+       "text": "betreffend Schulplatzzuweisung nach § 46 Abs. 2 Wiener Schulgesetz (WrSchG)",
+       "quelle": "VGW 14.11.2024, VGW-101/092/14999/2024"
+      }
+     ],
+     "praxis": "Bei Pflichtschulthemen prüfen lassen, ob Landes- oder Bundesrecht betroffen ist; davon hängt das Gericht ab. [E]",
+     "kernaussage_einfach": "Für Wiener Landesrecht ist das Verwaltungsgericht Wien zuständig.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20241114_VGW_101_092_14999_2024_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F5",
+     "titel": "Schulkostenbeitrag für eine Wiener Pflichtschule",
+     "app": "Lvwg",
+     "ris_id": "LVWGT_WI_20230920_VGW_101_060_15502_2022_00",
+     "gericht": "Verwaltungsgericht Wien",
+     "art": "Erkenntnis",
+     "datum": "20.09.2023",
+     "gz": "VGW-101/060/15502/2022",
+     "rechtskraft": "ordentliche Revision unzulässig erklärt",
+     "sachverhalt_kurz": "Eine Schülerin mit Hauptwohnsitz in einer anderen Gemeinde besucht eine Wiener Pflichtschule. Der Magistrat der Stadt Wien (MA 56) schreibt der Wohnsitzgemeinde einen Schulkostenbeitrag vor.",
+     "rechtsfrage": "Muss die Wohnsitzgemeinde zahlen?",
+     "ergebnis": "Beschwerde der Gemeinde als unbegründet abgewiesen.",
+     "kernaussage": "Streitigkeiten über den Schulkostenbeitrag nach dem Wiener Schulgesetz führen vom Magistrat zum Verwaltungsgericht Wien. [B]",
+     "zitate": [
+      {
+       "text": "I. Die Beschwerde wird als unbegründet abgewiesen.",
+       "quelle": "VGW 20.09.2023, VGW-101/060/15502/2022"
+      }
+     ],
+     "praxis": "Für Lehrkräfte selten direkt relevant; zeigt aber den Landesrechtsweg bei Pflichtschulen. [E]",
+     "kernaussage_einfach": "Geldfragen zwischen Gemeinden und Wien entscheidet am Ende das Verwaltungsgericht Wien.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20230920_VGW_101_060_15502_2022_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F6",
+     "titel": "Zurückweisung und Sachentscheidung im selben Bescheid",
+     "app": "Vwgh",
+     "ris_id": "JWT_2023100014_20240613J00",
+     "gericht": "Verwaltungsgerichtshof",
+     "art": "Erkenntnis/Beschluss",
+     "datum": "13.06.2024",
+     "gz": "Ro 2023/10/0014",
+     "rechtskraft": "höchstgerichtliche Entscheidung",
+     "sachverhalt_kurz": "Eine Bildungsdirektion weist einen Widerspruch gegen eine Klassenkonferenz-Entscheidung (Übergangsstufe) als unzulässig zurück und spricht zugleich in der Sache aus, dass die Übergangsstufe nicht erfolgreich abgeschlossen wurde. Das BVwG hebt den Bescheid zur Gänze auf.",
+     "rechtsfrage": "Was ist „Sache“ des Beschwerdeverfahrens, wenn die Behörde zurückweist und zugleich in der Sache entscheidet?",
+     "ergebnis": "Amtsrevision zu Spruchpunkt 1 abgewiesen, im Übrigen zurückgewiesen.",
+     "kernaussage": "Entscheidet die Behörde neben der Zurückweisung auch in der Sache, ist das Beschwerdeverfahren nicht nur auf die Frage der Zurückweisung beschränkt. [B]",
+     "zitate": [
+      {
+       "text": "Die Ansicht des Verwaltungsgerichtes, Verfahrensgegenstand des Beschwerdeverfahrens sei ausschließlich die Frage, ob die Behörde den Widerspruch zu Recht als unzulässig zurückgewiesen habe oder nicht, trifft demnach mit Blick auf Spruchpunkt 2. des behördlichen Bescheides nicht zu.",
+       "quelle": "VwGH 13.06.2024, Ro 2023/10/0014, Rn. 26"
+      }
+     ],
+     "praxis": "Für die Direktion: Bescheidinhalte der Behörde genau lesen; was im Spruch steht, bestimmt den weiteren Rechtsweg. [E]",
+     "kernaussage_einfach": "Was im Bescheid entschieden wird, bestimmt, worüber das Gericht urteilt.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2023100014_20240613J00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    }
+   ],
+   "checkliste_pflicht": [
+    "Rechtsmittelbelehrung: Widerspruch schriftlich, nicht per E-Mail, fünf Tage, bei der Schule. [B] § 71 Abs. 1 SchUG",
+    "Eingangsdatum des Widerspruchs und Poststempel festhalten. [B] Fall 2 (§ 74 Abs. 5 SchUG)",
+    "Widerspruch samt Unterlagen der Schulbehörde vorlegen. [E]"
+   ],
+   "checkliste_empfehlung": [
+    "Eltern auf die richtige Einbringungsstelle hinweisen, keine Prognosen zum Ausgang. [E]",
+    "Zustellungen nachweisbar machen (Zustellnachweis, elektronische Zustellung). [E]",
+    "Bei Landesrecht (Pflichtschule, Sprengel, Schulplatz) an die Bildungsdirektion bzw. den Magistrat verweisen. [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Der Widerspruch per E-Mail",
+    "text": [
+     "Am Tag nach der Klassenkonferenz schreibt die Mutter von Ilvy T. eine E-Mail an den Klassenvorstand: „Ich erhebe Widerspruch.“ Der Klassenvorstand leitet sie an die Direktion weiter.",
+     "Fragen: Ist das ein gültiger Widerspruch? Was sollte die Schule tun?"
+    ],
+    "loesung": "§ 71 Abs. 1 SchUG schließt die Einbringung mit E-Mail aus. [B] Ob und wie die Schule die Mutter darauf hinweisen muss: nicht belegt. Praxis: Direktion informiert sachlich über die vorgesehene Form und Frist, ohne Rechtsberatung. [E]"
+   },
+   "rechtsschutz_kurz": [
+    "Siehe Kap. 5.1 (Widerspruch gegen Beurteilung und Nicht-Aufsteigen, Kommissionsprüfung) und Kap. 4 (Strafverfahren bei Schulpflichtverletzung). [E]"
+   ],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Entscheidet über Widersprüche. [B]"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "abgrenzung_rechtsberatung": "Dieses Kapitel erklärt allgemeine Wege und Fristen. Es ersetzt keine Prüfung im Einzelfall und keine Rechtsberatung.",
+   "glossar": [
+    [
+     "Widerspruch",
+     "Rechtsmittel gegen bestimmte Entscheidungen der Schule an die Schulbehörde (§ 71 SchUG)."
+    ],
+    [
+     "Beschwerdevorentscheidung",
+     "Entscheidung der Behörde über eine Beschwerde, bevor sie dem Verwaltungsgericht vorgelegt wird."
+    ],
+    [
+     "Wiedereinsetzung",
+     "Antrag, eine versäumte Frist nachholen zu dürfen. Vor Vorlage der Beschwerde gestellt: Entscheidung durch die Behörde (Fall 3)."
+    ],
+    [
+     "Revision",
+     "Rechtsmittel an den Verwaltungsgerichtshof."
+    ]
+   ],
+   "laenderkasten": {
+    "titel": "Länderunterschiede: Beispiel Wien",
+    "text": [
+     "Grundregel der Verfassung: Über Beschwerden gegen Bescheide entscheiden die Verwaltungsgerichte der Länder, das Bundesverwaltungsgericht dagegen in Angelegenheiten der Vollziehung des Bundes, die unmittelbar von Bundesbehörden besorgt werden (Art. 131 Abs. 1 und 2 B-VG). [B]",
+     "Die Bildungsdirektion für Wien ist eine gemeinsame Behörde von Bund und Land. In Bundesangelegenheiten ist sie dem Bundesminister unterstellt, in Landesangelegenheiten der Landesregierung (Art. 113 Abs. 3 und 4 B-VG). [B]",
+     "Bundesrecht (z. B. Widerspruch nach dem SchUG): Beschwerde an das Bundesverwaltungsgericht (Fall 2). [B]",
+     "Landesrecht (z. B. Schulplatzzuweisung nach § 46 Abs. 2 Wiener Schulgesetz, Schulkostenbeitrag): Beschwerde an das Verwaltungsgericht Wien (Fälle 4, 5). [B]",
+     "Dass die Bildungsdirektion in Bundesangelegenheiten als „unmittelbare Bundesbehörde“ im Sinn des Art. 131 Abs. 2 B-VG gilt, steht so nicht im Wortlaut; die Fälle 2 und 4 zeigen aber diese Aufteilung. [E]",
+     "Verwaltungsstrafen nach dem Schulpflichtgesetz in Wien: siehe Kap. 4. [B]",
+     "Formulare, Rundschreiben und interne Praxis der Bildungsdirektion für Wien zum Widerspruch: nicht belegt (nicht geprüft)."
+    ],
+    "quellen": [
+     [
+      "Art. 131 B-VG",
+      "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=131&FassungVom=2026-12-12"
+     ],
+     [
+      "Art. 113 B-VG",
+      "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000138&Artikel=113&FassungVom=2026-12-12"
+     ],
+     [
+      "W277 2351268-1",
+      "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260928_W277_2351268_1_00"
+     ],
+     [
+      "VGW-101/092/14999/2024",
+      "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20241114_VGW_101_092_14999_2024_00"
+     ],
+     [
+      "VGW-101/060/15502/2022",
+      "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20230920_VGW_101_060_15502_2022_00"
+     ]
+    ]
+   },
+   "offene_punkte": [
+    "§ 33 VwGVG (Wiedereinsetzung) nur in der Wiedergabe des BVwG (Fall 3) geprüft; Normtext nicht gesondert geöffnet.",
+    "Einordnung der Bildungsdirektion als „unmittelbare Bundesbehörde“ (Art. 131 Abs. 2 B-VG): nicht wörtlich belegt, aus Art. 113 B-VG und den Fällen abgeleitet [E].",
+    "Art. 81a B-VG: in den am 12.12.2026 geltenden B-VG-Bestimmungen im RIS nicht enthalten; nicht herangezogen.",
+    "Praxis der Bildungsdirektion für Wien (Formulare, Rundschreiben) nicht geprüft.",
+    "VfGH-Beschwerde nicht behandelt."
+   ],
+   "version": "final_v2",
+   "dateien": {
+    "docx": "Kap13_Rechtsschutz_2026-12-12_final_v2.docx",
+    "pdf": "Kap13_Rechtsschutz_2026-12-12_final_v2.pdf",
+    "json": "Kap13_Rechtsschutz_2026-12-12_final_v2.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Hat die Schule in einer Angelegenheit nach § 70 Abs. 1 SchUG entschieden?",
+     "ja": "Widerspruch: schriftlich, nicht per E-Mail, binnen fünf Tagen bei der Schule (§ 71 Abs. 1 SchUG; F1). Details zu Beurteilungen: Kap. 5.1.",
+     "nein": "Andere Rechtswege; im Einzelfall prüfen lassen."
+    },
+    {
+     "frage": "Hat die Bildungsdirektion mit Bescheid entschieden?",
+     "ja": "Beschwerde grundsätzlich binnen vier Wochen ab Zustellung, in bestimmten Fällen zwei Wochen oder fünf Tage (§ 73 Abs. 5 SchUG; F3).",
      "nein": ""
     },
     {
-     "frage": "Gibt es ein Auskunfts- oder Löschbegehren?",
-     "ja": "An die Direktion weiterleiten; sie prüft gesetzliche Pflichten (F3, F8).",
+     "frage": "Geht es um Landesrecht (z. B. Wiener Schulgesetz)?",
+     "ja": "Landesverwaltungsgericht, in Wien das Verwaltungsgericht Wien (Art. 131 Abs. 1 B-VG; F4, F5).",
+     "nein": "Bundesrecht (z. B. SchUG): Bundesverwaltungsgericht (Art. 131 Abs. 2 B-VG; F2, F3)."
+    }
+   ]
+  }
+ },
+ {
+  "id": "k16",
+  "quelle": "Kap16_Handyverbot_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "16",
+   "datei": "Kap16_Handyverbot",
+   "titel": "Handyverbot in der Schule",
+   "kurztitel": "Handyverbot",
+   "untertitel": "Rechtsgrundlage, Ausnahmen, Abnahme und Rückgabe (Stand 12.12.2026)",
+   "kernnormen": "§ 7 Abs. 6 bis 8, § 3 Abs. 4 Schulordnung 2024; §§ 43, 44 SchUG",
+   "querverweise": "Kap. 10 (Erziehungsmittel), Kap. 8 (Aufsicht), Kap. 11 (Datenschutz), Kap. 18 (Hilfsmittel bei Leistungsfeststellungen)",
+   "einleitung": [
+    "Seit 1. Mai 2025 ist Schülerinnen und Schülern bis einschließlich der 8. Schulstufe die Nutzung von Handys, Smartwatches und vergleichbaren Geräten in der Schule verboten (§ 7 Abs. 6 Schulordnung 2024, eingefügt durch BGBl. II Nr. 80/2025; § 18 Abs. 2). [B]",
+    "Grundlage ist die Verordnungsermächtigung in § 44 Abs. 1 SchUG; die Schülerinnen und Schüler müssen die Schulordnung bzw. die Hausordnung einhalten (§ 43 Abs. 1 SchUG). [B]",
+    "Ab der 9. Schulstufe, also in HAK und HLW, gilt das Verbot des § 7 Abs. 6 nicht. Regeln kann dort die Hausordnung; störende Gegenstände dürfen nicht mitgebracht werden und sind auf Verlangen zu übergeben (§ 3 Abs. 4 Schulordnung 2024). Ob ein Handy im Einzelfall „störend“ ist, hängt von der Situation ab. [E]",
+    "Erziehungsmittel bei Verstößen: siehe Kap. 10. Durchsicht von Handyinhalten regelt § 7 nicht (nicht belegt); Datenschutz: Kap. 11. [E]"
+   ],
+   "merksaetze": [
+    "Bis einschließlich 8. Schulstufe: Nutzungsverbot in der Schule, im dislozierten Unterricht und bei Schulveranstaltungen (§ 7 Abs. 6 Schulordnung 2024). [B]",
+    "Ausnahmen: Hausordnung, Erlaubnis der Lehrperson für Unterrichtszwecke, Lernzeit/Freizeit ganztägiger Schulformen, medizinische Gründe (§ 7 Abs. 6 Z 1 bis 4). [B]",
+    "Mehrtägige Schulveranstaltung mit Nächtigung: altersgerechte Nutzung ist jedenfalls zu ermöglichen (§ 7 Abs. 7). [B]",
+    "Ohne Regel in der Hausordnung: Gerät ausgeschaltet verwahren; bei Verstoß übergeben; Rückgabe nach Unterrichtsende oder Ausfolgung an Erziehungsberechtigte (§ 7 Abs. 8). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 44 Abs. 1 SchUG",
+     "kurz": "Verordnung über das Verhalten in der Schule; Hausordnung durch Schulforum bzw. SGA (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=44&FassungVom=2026-12-12",
+     "wortlaut": "Das Schulforum (§ 63a) bzw. der Schulgemeinschaftsausschuß (§ 64) kann darüber hinaus, soweit es die besonderen Verhältnisse erfordern, eine Hausordnung erlassen; sie ist der zuständigen Schulbehörde zur Kenntnis zu bringen und durch Anschlag in der Schule kundzumachen.",
+     "quelle": "SchUG_44_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 7 Abs. 6 Schulordnung 2024",
+     "kurz": "Nutzungsverbot bis einschließlich 8. Schulstufe und Ausnahmen.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=7&FassungVom=2026-12-12",
+     "wortlaut": "Schülerinnen und Schülern bis einschließlich der 8. Schulstufe ist die Nutzung von Mobiltelefonen, Smartwatches und vergleichbaren, der digitalen Kommunikation dienenden, Geräten in der Schule, im dislozierten Unterricht und bei Schulveranstaltungen verboten, außer wenn 1. die Hausordnung der Schule abweichende Regelungen trifft, 2. eine Lehrperson die Nutzung für mit dem Unterricht verbundene Zwecke gestattet, 3. eine mit der Durchführung der individuellen Lernzeit oder des Freizeitteils ganztägiger Schulformen sowie der Sommerschule betraute Person die Nutzung gestattet oder 4. die Nutzung aus medizinischen Gründen erforderlich ist.",
+     "quelle": "SchO2024_7_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 7 Abs. 8 Schulordnung 2024",
+     "kurz": "Verwahrung, Übergabe bei Verstoß, Rückgabe oder Ausfolgung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=7&FassungVom=2026-12-12",
+     "wortlaut": "Trifft die Hausordnung keine Regelungen über die Verwahrung der Geräte im Sinn des Abs. 6 so haben die Schülerinnen und Schüler die Geräte in ausgeschaltetem Zustand zu verwahren. Trifft die Hausordnung keine Regelungen über die Ahndung von Verstößen gegen das Nutzungsverbot, so ist bei Verstößen das Gerät zu übergeben. Sofern es die Erziehungssituation erfordert, hat die Lehrperson das Gerät einem Erziehungsberechtigen auszufolgen; andernfalls ist das Gerät der betreffenden Schülerin bzw. dem betreffenden Schüler nach Beendigung des Unterrichtes bzw. der Schulveranstaltung zurückzugeben.",
+     "quelle": "SchO2024_7_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 7 Abs. 7 Schulordnung 2024",
+     "kurz": "Mehrtägige Schulveranstaltungen mit Nächtigung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=7&FassungVom=2026-12-12",
+     "wortlaut": "Bei mehrtägigen Schulveranstaltungen, mit denen eine Nächtigung außerhalb des Wohnortes verbunden ist, ist den Schülerinnen und Schülern jedenfalls eine altersgerechte Nutzung der Geräte im Sinne des Abs. 6 zu ermöglichen.",
+     "quelle": "SchO2024_7_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 3 Abs. 4 Schulordnung 2024",
+     "kurz": "Störende Gegenstände: Übergabe auf Verlangen, Rückgabe nach dem Unterricht (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=3&FassungVom=2026-12-12",
+     "wortlaut": "Sicherheitsgefährdende Gegenstände und den Schulbetrieb störende Gegenstände dürfen nicht in die Schule, zu disloziertem Unterricht, zu Schulveranstaltungen oder schulbezogenen Veranstaltungen mitgebracht werden. Derartige Gegenstände sind der Lehrperson auf Verlangen zu übergeben. Abgenommene Gegenstände sind nach Beendigung des Unterrichtes bzw. der Schulveranstaltung oder der schulbezogenen Veranstaltung der Schülerin bzw. dem Schüler zurückzugeben, sofern es sich nicht um sicherheitsgefährdende Gegenstände gemäß Abs. 3 handelt.",
+     "quelle": "SchO2024_3_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 18 Abs. 2 Schulordnung 2024",
+     "kurz": "Inkrafttreten des Handyverbots.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=18&FassungVom=2026-12-12",
+     "wortlaut": "§ 7 Abs. 6 bis 8 in der Fassung der Verordnung BGBl. II Nr. 80/2025 tritt mit 1. Mai 2025 in Kraft.",
+     "quelle": "SchO2024_18_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Wer darf was?",
+   "tab_head": [
+    "Situation",
+    "Regel",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "1. bis 8. Schulstufe, Unterricht und Pause",
+     "Nutzung verboten, Ausnahmen nach Z 1 bis 4",
+     "§ 7 Abs. 6 SchO 2024 [B]"
+    ],
+    [
+     "Lehrperson erlaubt Nutzung für den Unterricht",
+     "zulässig",
+     "§ 7 Abs. 6 Z 2 SchO 2024 [B]"
+    ],
+    [
+     "Mehrtägige Schulveranstaltung mit Nächtigung",
+     "altersgerechte Nutzung ermöglichen",
+     "§ 7 Abs. 7 SchO 2024 [B]"
+    ],
+    [
+     "Verstoß, Hausordnung regelt nichts",
+     "Gerät übergeben; Rückgabe nach Unterrichtsende oder Ausfolgung an Erziehungsberechtigte",
+     "§ 7 Abs. 8 SchO 2024 [B]"
+    ],
+    [
+     "ab 9. Schulstufe (HAK, HLW)",
+     "kein Verbot aus § 7 Abs. 6; Hausordnung, störende Gegenstände nach § 3 Abs. 4",
+     "§ 44 Abs. 1 SchUG; § 3 Abs. 4 SchO 2024 [B]"
+    ]
+   ],
+   "faelle": [],
+   "faelle_hinweis": "Zum Handyverbot und zur Abnahme von Handys durch Lehrpersonen: noch keine Rechtsprechung gefunden (RIS-Suche 12.12.2026 (BVwG, VwGH, Landesverwaltungsgerichte, Justiz)).",
+   "laender": [],
+   "laender_hinweis": "Länderkasten Wien: entfällt; kein Wien-spezifischer Beleg gefunden (Wiener Hausordnungen nicht geprüft).",
+   "praxis": [
+    "Hausordnung prüfen: Gibt es eigene Regeln zu Verwahrung, Nutzung oder Ahndung? [E]",
+    "Abgenommenes Gerät sicher verwahren und nach Unterrichtsende zurückgeben, außer es wird den Erziehungsberechtigten ausgefolgt (§ 7 Abs. 8). [B]",
+    "Keine Durchsicht der Inhalte ohne gesicherte Rechtsgrundlage (nicht belegt; Kap. 11). [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Zwei Geschwister, zwei Regeln",
+    "text": [
+     "Ottilie (2. Klasse Mittelschule) und ihr Bruder Quirin (1. Jahrgang HAK, 9. Schulstufe) schreiben in der Pause Nachrichten. Beide Lehrpersonen verlangen die Handys.",
+     "Frage: Gilt für beide dasselbe?"
+    ],
+    "loesung": "Für Ottilie gilt das Verbot des § 7 Abs. 6 Schulordnung 2024; bei einem Verstoß ist das Gerät zu übergeben und nach Unterrichtsende zurückzugeben, sofern die Hausordnung nichts anderes regelt (§ 7 Abs. 8). [B] Für Quirin gilt § 7 Abs. 6 nicht; maßgeblich sind die Hausordnung und § 3 Abs. 4 (störende Gegenstände). [B] Ob das Schreiben in der Pause „störend“ ist: Einzelfall. [E]"
+   },
+   "glossar": [
+    [
+     "Hausordnung",
+     "Schuleigene Regeln, erlassen von Schulforum bzw. SGA (§ 44 Abs. 1 SchUG)."
+    ],
+    [
+     "Dislozierter Unterricht",
+     "Unterricht außerhalb der Schulliegenschaft."
+    ],
+    [
+     "Ausfolgen",
+     "Übergeben an die Erziehungsberechtigten."
+    ]
+   ],
+   "offen": [
+    "Keine Rechtsprechung zum Handyverbot gefunden.",
+    "Durchsicht von Handyinhalten durch die Schule: nicht belegt.",
+    "Begleitende Rundschreiben des Ministeriums zum Handyverbot nicht geprüft.",
+    "Wiener Hausordnungen/Vorgaben nicht geprüft; kein Länderkasten."
+   ],
+   "kapitel": "16",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Keine Rechtsprechung zum Handyverbot gefunden.",
+    "Durchsicht von Handyinhalten durch die Schule: nicht belegt.",
+    "Begleitende Rundschreiben des Ministeriums zum Handyverbot nicht geprüft.",
+    "Wiener Hausordnungen/Vorgaben nicht geprüft; kein Länderkasten."
+   ],
+   "dateien": {
+    "docx": "Kap16_Handyverbot_2026-12-12_final.docx",
+    "pdf": "Kap16_Handyverbot_2026-12-12_final.pdf",
+    "json": "Kap16_Handyverbot_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Besucht die Schülerin oder der Schüler die 8. Schulstufe oder darunter?",
+     "ja": "Nutzungsverbot nach § 7 Abs. 6 Schulordnung 2024, außer eine Ausnahme nach Z 1 bis 4 greift.",
+     "nein": "Kein Verbot aus § 7 Abs. 6; Hausordnung und § 3 Abs. 4 Schulordnung 2024 prüfen."
+    },
+    {
+     "frage": "Regelt die Hausordnung Verwahrung oder Verstöße?",
+     "ja": "Hausordnung anwenden.",
+     "nein": "Gerät ausgeschaltet verwahren; bei Verstoß übergeben; Rückgabe nach Unterrichtsende oder Ausfolgung an Erziehungsberechtigte (§ 7 Abs. 8)."
+    },
+    {
+     "frage": "Geht es um eine mehrtägige Schulveranstaltung mit Nächtigung?",
+     "ja": "Altersgerechte Nutzung ist jedenfalls zu ermöglichen (§ 7 Abs. 7).",
      "nein": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "k17",
+  "quelle": "Kap17_Mobbing_Kinderschutz_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "17",
+   "datei": "Kap17_Mobbing_Kinderschutz",
+   "titel": "Mobbing und Kinderschutzkonzept",
+   "kurztitel": "Mobbing und Kinderschutz",
+   "untertitel": "Schulrechtliche Pflichten, Kinderschutzkonzept, Meldung und Dokumentation",
+   "kernnormen": "§ 44 Abs. 3 und 4 SchUG; §§ 3, 4, 13, 14 Schulordnung 2024; § 107c StGB; §§ 1, 4 JGG",
+   "querverweise": "Kap. 10 (Erziehungsmittel, Suspendierung, Ausschluss), Kap. 5.1 (Leistungsbeurteilung), Kap. 11 (Datenschutz)",
+   "einleitung": [
+    "Jede Schule muss ein Kinderschutzkonzept haben. Das SchUG verlangt es seit 1. September 2026 ausdrücklich (§ 44 Abs. 3 Z 2 und Abs. 4 SchUG, BGBl. I Nr. 117/2025); die Einzelheiten regelt § 4 Schulordnung 2024. [B]",
+    "Einen eigenen Rechtsbegriff „Mobbing“ gibt es im Schulrecht nicht; § 4 Abs. 2 Z 4 Schulordnung 2024 nennt Mobbing als eine Form psychischer Gewalt, gegen die Verhaltensregeln festzulegen sind. [B]",
+    "Erziehungsmittel, Suspendierung und Ausschluss werden hier nicht wiederholt: siehe Kap. 10. [E]"
+   ],
+   "merksaetze": [
+    "Kinderschutzkonzept: Pflicht für jede Schule, partnerschaftlich erarbeitet (§ 4 Abs. 2 Schulordnung 2024). [B]",
+    "Inhalt u. a.: Schutzmaßnahmen, Risikoanalyse, Verhaltensregeln, Kinderschutzteam, Umgang mit Verdachtsfällen (§ 4 Abs. 2 Z 1 bis 6). [B]",
+    "Kinderschutzteam: mindestens zwei Personen außer der Schulleitung, für drei Jahre (§ 4 Abs. 5). [B]",
+    "Gefährdungen dürfen und sollen an das Kinderschutzteam herangetragen werden (§ 13 Abs. 2). [B]",
+    "Unmündige (unter 14) sind nicht strafbar (§ 1 Abs. 1 Z 1, § 4 Abs. 1 JGG). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 44 Abs. 3 Z 2 und Abs. 4 SchUG",
+     "kurz": "Verpflichtendes Kinderschutzkonzept; Mindestinhalt (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=44&FassungVom=2026-12-12",
+     "wortlaut": "ein verpflichtendes, in einem partnerschaftlichen Prozess zu erarbeitendes, Kinderschutzkonzept vorzusehen, … Das Kinderschutzkonzept gemäß Abs. 3 Z 2 muss jedenfalls … Maßnahmen zum Schutz der Schülerinnen und Schüler vor physischer, psychischer und sexualisierter Gewalt,",
+     "quelle": "SchUG_44_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 2 Schulordnung 2024",
+     "kurz": "Kinderschutzkonzept: Pflicht und Inhalt (erster Satz).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Jede Schule hat über ein in einem partnerschaftlichen Prozess zu erarbeitendes Kinderschutzkonzept zu verfügen.",
+     "quelle": "SchO2024_4_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 3 Schulordnung 2024",
+     "kurz": "Mitwirkung und Evaluierung (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Die Evaluierung des Kinderschutzkonzepts muss jeweils spätestens bis zum Ende des dritten Schuljahres seit Kundmachung oder der letzten Evaluierung erfolgen und deren Ergebnis dem Schulforum oder Schulgemeinschaftsausschuss zur Kenntnis gebracht werden.",
+     "quelle": "SchO2024_4_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 5 Schulordnung 2024",
+     "kurz": "Kinderschutzteam (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Ein wenn möglich geschlechterparitätisch besetztes Kinderschutzteam hat aus zumindest zwei, von der Schulleitung verschiedenen, Personen, die in einem unbefristeten Dienstverhältnis an der Schule tätig sind, zu bestehen. Die Mitglieder des Kinderschutzteams sind für drei Jahre zu bestellen.",
+     "quelle": "SchO2024_4_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 13 Abs. 2 Schulordnung 2024",
+     "kurz": "Meldung von Gefährdungen an Kinderschutzteam bzw. Schulleitung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=13&FassungVom=2026-12-12",
+     "wortlaut": "Schülerinnen und Schüler, Lehrpersonen, sonstige Bedienstete der Schule, Personen, die gemäß § 44a des Schulunterrichtsgesetzes mit der Beaufsichtigung betraut sind, und Erziehungsberechtigte dürfen und sollen Ereignisse oder Umstände, die für Schülerinnen und Schüler eine Gefährdung durch physische, psychische oder sexualisierte Gewalt sein können, sowohl an das Kinderschutzteam herantragen als auch allenfalls der Schulleitung melden.",
+     "quelle": "SchO2024_13_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 14 Abs. 1 Schulordnung 2024",
+     "kurz": "Aufzeichnungen und ihre Verwahrung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012587&Paragraf=14&FassungVom=2026-12-12",
+     "wortlaut": "Über Wahrnehmungen und Gespräche gemäß § 13 dürfen die klassenführende Lehrperson und die Klassenvorständin oder der Klassenvorstand, die Mitglieder des Kinderschutzteams und die Schulleitung Aufzeichnungen führen. Die Aufzeichnungen sind so zu verwahren, dass sie nur dem Aufzeichnenden, dem Kinderschutzteam und der Schulleitung zugänglich sind und ein Zugriff durch Dritte ausgeschlossen werden kann.",
+     "quelle": "SchO2024_14_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 107c Abs. 1 StGB",
+     "kurz": "Fortdauernde Belästigung im Wege einer Telekommunikation oder eines Computersystems (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002296&Paragraf=107c&FassungVom=2026-12-12",
+     "wortlaut": "Wer im Wege einer Telekommunikation oder unter Verwendung eines Computersystems in einer Weise, die geeignet ist, eine Person in ihrer Lebensführung unzumutbar zu beeinträchtigen, … ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.",
+     "quelle": "StGB_107c_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 1 JGG",
+     "kurz": "Unmündige sind nicht strafbar; Unmündiger: wer das 14. Lebensjahr noch nicht vollendet hat (§ 1 Abs. 1 Z 1 JGG).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002825&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Unmündige, die eine mit Strafe bedrohte Handlung begehen, sind nicht strafbar.",
+     "quelle": "JGG_4_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Wer macht was im Kinderschutz?",
+   "tab_head": [
+    "Wer",
+    "Aufgabe",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "Schule (partnerschaftlich)",
+     "Kinderschutzkonzept erarbeiten, zugänglich machen, spätestens alle drei Schuljahre evaluieren",
+     "§ 4 Abs. 2, 3, 7 SchO 2024 [B]"
+    ],
+    [
+     "Kinderschutzteam",
+     "Ansprechstelle; mindestens zwei Personen außer der Schulleitung",
+     "§ 4 Abs. 5 SchO 2024 [B]"
+    ],
+    [
+     "Alle an der Schule, auch Erziehungsberechtigte",
+     "Gefährdungen an Kinderschutzteam bzw. Schulleitung herantragen",
+     "§ 13 Abs. 2 SchO 2024 [B]"
+    ],
+    [
+     "Klassenvorstand, Kinderschutzteam, Schulleitung",
+     "Aufzeichnungen führen, vor Dritten geschützt verwahren",
+     "§ 14 Abs. 1 SchO 2024 [B]"
+    ],
+    [
+     "Schulbehörde",
+     "Suspendierung bei Gefahr im Verzug, Ausschluss",
+     "§ 44 Abs. 5 SchUG; Kap. 10 [B]"
+    ]
+   ],
+   "faelle_hinweis": "Fälle mit Bezug zu Mobbing im Schulverfahren (RIS-Suche 12.12.2026, BVwG).",
+   "faelle": [
+    {
+     "id": "F1",
+     "titel": "Mobbing und Leistungsbeurteilung",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20260826_W203_2349559_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "26.08.2026",
+     "gz": "W203 2349559-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Ein Schüler der 6. Schulstufe einer Mittelschule in Tirol darf nicht aufsteigen. Der Vater bringt vor, das Kind sei das ganze Jahr wiederholt gemobbt worden; das sei bei der Beurteilung nicht berücksichtigt worden.",
+     "rechtsfrage": "Ändert eine Belastung durch Mobbing die Leistungsbeurteilung?",
+     "ergebnis": "Beschwerde gegen den Bescheid der Bildungsdirektion für Tirol als unbegründet abgewiesen.",
+     "kernaussage": "Die Bildungsdirektion hielt das Mobbing-Vorbringen für nicht relevant, weil nur die erbrachten Leistungen beurteilt werden; das BVwG bestätigte den Bescheid. Mobbing ist daher über Kinderschutz und Erziehungsmittel anzugehen, nicht über die Note. [B] Zur Leistungsbeurteilung: Kap. 5.1. [E]",
+     "zitate": [
+      {
+       "text": "Gegenstand der Leistungsbeurteilung ausschließlich die vom Schüler erbrachten Leistungen wären",
+       "quelle": "BVwG 26.08.2026, W203 2349559-1 (Wiedergabe der Begründung der Bildungsdirektion)"
+      }
+     ],
+     "praxis": "Mobbing-Hinweise dokumentieren (§ 14 SchO 2024) und an das Kinderschutzteam weitergeben; Leistungsbeurteilung davon getrennt halten. [E]",
+     "kernaussage_einfach": "Mobbing ändert die Note nicht, aber die Schule muss handeln.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260826_W203_2349559_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F2",
+     "titel": "Ausschluss wegen Mobbing: Ermittlungen fehlten",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20250227_L511_2304534_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Beschluss",
+     "datum": "27.02.2025",
+     "gz": "L511 2304534-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Die Bildungsdirektion für Salzburg schließt einen Schüler aus; die Schulkonferenz wertet u. a. Mobbing, Einschüchterungen und ein heimlich gefilmtes Video als schwerwiegende Pflichtverletzungen.",
+     "rechtsfrage": "Reichen die Unterlagen der Behörde für den Ausschluss?",
+     "ergebnis": "Spruchpunkt 1 (Ausschluss) behoben, Angelegenheit zur Erlassung eines neuen Bescheides zurückverwiesen.",
+     "kernaussage": "Die Behörde hatte nur eine pädagogische Stellungnahme eingeholt; Einvernahmen des Schülers und der Beteiligten fehlten. Vorwürfe wie Mobbing müssen nachvollziehbar ermittelt und dokumentiert sein. [B] Zum Ausschlussverfahren: Kap. 10. [E]",
+     "zitate": [
+      {
+       "text": "Weitere Ermittlungsschritte, insbesondere Einvernahmen des Beschwerdeführers und an den Vorfällen beteiligten Personen, wurden nicht getätigt.",
+       "quelle": "BVwG 27.02.2025, L511 2304534-1"
+      }
+     ],
+     "praxis": "Vorfälle zeitnah, konkret und mit Datum festhalten; Beteiligte anhören. [E]",
+     "kernaussage_einfach": "Ohne gute Dokumentation hält ein Ausschluss nicht.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20250227_L511_2304534_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    }
+   ],
+   "laender": [],
+   "laender_hinweis": "Länderkasten Wien: entfällt; kein Wien-spezifischer Beleg (Kinderschutzvorgaben der Bildungsdirektion für Wien nicht geprüft).",
+   "praxis": [
+    "Kinderschutzkonzept und Kinderschutzteam der eigenen Schule kennen (§ 4 Abs. 7 SchO 2024). [B]",
+    "Hinweise auf Gewalt oder Mobbing an das Kinderschutzteam weitergeben (§ 13 Abs. 2). [B]",
+    "Aufzeichnungen sicher verwahren (§ 14 Abs. 1). [B]",
+    "Bei strafbarem Verhalten (z. B. § 107c StGB) Schulleitung einbinden; Alter beachten (JGG). [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Die Gruppe im Klassenchat",
+    "text": [
+     "Im Klassenchat einer 3. Klasse wird seit Wochen ein peinliches Foto von Leopoldine verbreitet und kommentiert. Leopoldine erzählt es ihrer Klassenvorständin.",
+     "Frage: Was ist schulrechtlich zu tun?"
+    ],
+    "loesung": "Die Klassenvorständin darf Aufzeichnungen führen (§ 14 Abs. 1 SchO 2024) und soll das Kinderschutzteam bzw. die Schulleitung informieren (§ 13 Abs. 2). [B] Strafrechtlich kommt § 107c StGB in Betracht; ob er erfüllt ist und ob die Beteiligten strafmündig sind (§ 4 Abs. 1 JGG), ist im Einzelfall zu prüfen. [E] Erziehungsmittel: Kap. 10."
+   },
+   "glossar": [
+    [
+     "Kinderschutzkonzept",
+     "Schuleigenes Konzept zum Schutz vor Gewalt (§ 4 SchO 2024)."
+    ],
+    [
+     "Kinderschutzteam",
+     "Ansprechpersonen an der Schule (§ 4 Abs. 5 SchO 2024)."
+    ],
+    [
+     "Unmündig",
+     "Wer das 14. Lebensjahr noch nicht vollendet hat (§ 1 Abs. 1 Z 1 JGG)."
+    ]
+   ],
+   "offen": [
+    "Anlage A (Verhaltenskodex) der Schulordnung 2024 nicht geöffnet.",
+    "Weitere StGB-Delikte (z. B. Körperverletzung, beharrliche Verfolgung) nicht ausgearbeitet.",
+    "Kinderschutzvorgaben und Rundschreiben des Ministeriums bzw. der Bildungsdirektion für Wien nicht geprüft.",
+    "Verhältnis § 4 SchO 2024 zur neuen Fassung des § 44 SchUG (ab 01.09.2026) nicht vertieft."
+   ],
+   "kapitel": "17",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Anlage A (Verhaltenskodex) der Schulordnung 2024 nicht geöffnet.",
+    "Weitere StGB-Delikte (z. B. Körperverletzung, beharrliche Verfolgung) nicht ausgearbeitet.",
+    "Kinderschutzvorgaben und Rundschreiben des Ministeriums bzw. der Bildungsdirektion für Wien nicht geprüft.",
+    "Verhältnis § 4 SchO 2024 zur neuen Fassung des § 44 SchUG (ab 01.09.2026) nicht vertieft."
+   ],
+   "dateien": {
+    "docx": "Kap17_Mobbing_Kinderschutz_2026-12-12_final.docx",
+    "pdf": "Kap17_Mobbing_Kinderschutz_2026-12-12_final.pdf",
+    "json": "Kap17_Mobbing_Kinderschutz_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Gibt es Hinweise auf Gewalt oder Mobbing gegen ein Kind?",
+     "ja": "An das Kinderschutzteam herantragen, allenfalls der Schulleitung melden (§ 13 Abs. 2 Schulordnung 2024).",
+     "nein": ""
+    },
+    {
+     "frage": "Hat die Schule ein Kinderschutzkonzept mit Kinderschutzteam?",
+     "ja": "Konzept anwenden; Evaluierung spätestens nach drei Schuljahren (§ 4 Abs. 3).",
+     "nein": "Pflicht nach § 44 Abs. 3 Z 2 SchUG und § 4 Abs. 2 Schulordnung 2024; Schulleitung informieren."
+    },
+    {
+     "frage": "Geht es um Folgen für den Täter oder die Täterin?",
+     "ja": "Erziehungsmittel, Suspendierung, Ausschluss: Kap. 10. Strafrecht: Alter beachten (§ 4 JGG).",
+     "nein": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "k18",
+  "quelle": "Kap18_KI_Leistungsfeststellung_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "18",
+   "datei": "Kap18_KI_Leistungsfeststellung",
+   "titel": "KI bei Hausübungen und Leistungsfeststellungen",
+   "kurztitel": "KI und Leistung",
+   "untertitel": "Hausübung, Mitarbeit, vorgetäuschte Leistung",
+   "kernnormen": "§ 17 Abs. 2 SchUG; §§ 3, 4, 11 LBVO",
+   "querverweise": "Kap. 5.1 (Leistungsbeurteilung, Widerspruch), Kap. 6 (Reife- und Diplomprüfung), Kap. 16 (Handyverbot), Kap. 11 (Datenschutz bei KI-Tools)",
+   "einleitung": [
+    "Für KI gibt es im Schulrecht keine eigene Bestimmung. Maßstab sind die allgemeinen Regeln: Hausübungen sollen ohne Hilfe anderer machbar sein (§ 17 Abs. 2 SchUG), sie zählen zur Mitarbeit (§ 4 Abs. 1 lit. b LBVO), und vorgetäuschte Leistungen sind nicht zu beurteilen (§ 11 Abs. 4 LBVO). [B]",
+    "Ob eine KI-Nutzung eine „vorgetäuschte Leistung“ ist, hängt davon ab, was erlaubt war und ob die Täuschung nachweisbar ist. [E] Zu KI selbst: noch keine Rechtsprechung gefunden (RIS-Suche 12.12.2026 (BVwG, VwGH, Landesverwaltungsgerichte, Justiz)).",
+    "Das Bildungsministerium empfiehlt auf seiner Website, vor jeder Aufgabe festzulegen, ob KI erlaubt ist, auch bei Hausübungen. Das ist eine amtliche Information, kein Erlass mit Geschäftszahl. [B]"
+   ],
+   "merksaetze": [
+    "Hausübungen: so vorbereiten, dass sie ohne Hilfe anderer machbar sind (§ 17 Abs. 2 SchUG). [B]",
+    "Hausübungen gehören zur Mitarbeit; einzelne Mitarbeitsleistungen werden nicht gesondert benotet (§ 4 Abs. 1 lit. b, Abs. 2 LBVO). [B]",
+    "Vorgetäuschte Leistungen sind nicht zu beurteilen; Schularbeiten dann wie versäumte behandeln (§ 11 Abs. 4 LBVO). [B]",
+    "Unerlaubte Hilfsmittel abnehmen und nach der Leistungsfeststellung zurückgeben (§ 11 Abs. 4 LBVO). [B]",
+    "Täuschung muss belegt sein (Fall 1: Gutachten). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 17 Abs. 2 SchUG",
+     "kurz": "Hausübungen (erster Satz).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=17&FassungVom=2026-12-12",
+     "wortlaut": "Zur Ergänzung der Unterrichtsarbeit können den Schülern auch Hausübungen aufgetragen werden, die jedoch so vorzubereiten sind, daß sie von den Schülern ohne Hilfe anderer durchgeführt werden können.",
+     "quelle": "SchUG_17_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 4 Abs. 1 lit. b und Abs. 2 LBVO",
+     "kurz": "Hausübungen als Teil der Mitarbeit; keine gesonderte Benotung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Leistungen im Zusammenhang mit der Sicherung des Unterrichtsertrages einschließlich der Bearbeitung von Hausübungen, … Einzelne Leistungen im Rahmen der Mitarbeit sind nicht gesondert zu benoten.",
+     "quelle": "LBVO_4_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 3 Abs. 3 LBVO",
+     "kurz": "Schriftliche Leistungsfeststellungen nie alleinige Grundlage.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375&Paragraf=3&FassungVom=2026-12-12",
+     "wortlaut": "Die unter Abs. 1 lit. c genannten Formen der Leistungsfeststellung dürfen nie für sich allein oder gemeinsam die alleinige Grundlage einer Semester- bzw. Jahresbeurteilung sein.",
+     "quelle": "LBVO_3_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 11 Abs. 4 LBVO",
+     "kurz": "Vorgetäuschte Leistungen; Prüfung; Schularbeiten; unerlaubte Hilfsmittel.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375&Paragraf=11&FassungVom=2026-12-12",
+     "wortlaut": "Vorgetäuschte Leistungen sind nicht zu beurteilen. Wenn infolge vorgetäuschter Leistungen die Beurteilung eines Schülers für ein Semester, in lehrgangsmäßigen und saisonmäßigen Berufsschulen für die gesamte Schulstufe in einem Unterrichtsgegenstand nicht möglich ist, hat der Lehrer eine Prüfung über den Lehrstoff dieses Semesters durchzuführen, von der der Schüler eine Woche vorher, in lehrgangsmäßigen und saisonmäßigen Berufsschulen spätestens zwei Unterrichtstage vorher, zu verständigen ist. Versäumt der Schüler eine solche Prüfung, gilt er als „nicht beurteilt“, sofern nicht § 20 Abs. 2 oder 3 des Schulunterrichtsgesetzes in Betracht kommt. Schularbeiten, die zufolge einer vorgetäuschten Leistung nicht beurteilt werden, sind wie versäumte Schularbeiten (§ 7 Abs. 9) zu behandeln. Unerlaubte Hilfsmittel, deren sich der Schüler bedienen könnte, sind ihm abzunehmen und nach durchgeführter Leistungsfeststellung zurückzugeben.",
+     "quelle": "LBVO_11_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 11 Abs. 5 LBVO",
+     "kurz": "Verhalten fließt nicht in die Note ein.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375&Paragraf=11&FassungVom=2026-12-12",
+     "wortlaut": "Das Verhalten des Schülers in der Schule und in der Öffentlichkeit darf in die Leistungsbeurteilung nicht einbezogen werden.",
+     "quelle": "LBVO_11_20261212_clean.txt"
+    }
+   ],
+   "amtlich": [
+    {
+     "titel": "BMB, „FAQ Pädagogischer Einsatz von KI“ (Website)",
+     "url": "https://www.bmb.gv.at/Themen/schule/zrp/ki/faq.html",
+     "stand": "abgerufen 12.12.2026; ohne Datum und GZ; kein Erlass, kein Rundschreiben",
+     "cache": "bmb_ki_faq_20261212.txt",
+     "text": "Legen Sie vor jeder Aufgabe fest, ob KI nicht, unterstützend oder für einzelne Arbeitsschritte erlaubt ist, und machen Sie diese Entscheidung gegenüber der Klasse transparent. Das gilt auch für Hausübungen."
+    }
+   ],
+   "amtlich_hinweis": "Erlass oder Rundschreiben des Ministeriums zu KI mit Datum und GZ: nicht belegt (Rundschreibendatenbank nicht durchsucht).",
+   "tab_titel": "KI-Nutzung und Folgen",
+   "tab_head": [
+    "Situation",
+    "Folge",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "KI bei der Hausübung, nicht verboten",
+     "Teil der Mitarbeit; keine eigene Note",
+     "§ 4 LBVO [B]; Erlaubnis vorab klären [E]"
+    ],
+    [
+     "KI trotz Verbot bei Schularbeit oder Test",
+     "vorgetäuschte Leistung: nicht beurteilen; Schularbeit wie versäumt",
+     "§ 11 Abs. 4 LBVO [B]"
+    ],
+    [
+     "Gerät/Tool als unerlaubtes Hilfsmittel",
+     "abnehmen, nach der Leistungsfeststellung zurückgeben",
+     "§ 11 Abs. 4 LBVO [B]"
+    ],
+    [
+     "Verdacht ohne Nachweis",
+     "nicht als vorgetäuscht werten; zusätzliche Leistungsfeststellung erwägen",
+     "Fälle 1, 2 [B]; Einschätzung [E]"
+    ]
+   ],
+   "faelle": [
+    {
+     "id": "F1",
+     "titel": "Vorwissenschaftliche Arbeit: fremde Texte ohne Zitat",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20181220_W128_2204164_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "20.12.2018",
+     "gz": "W128 2204164-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Eine vorwissenschaftliche Arbeit (Reifeprüfung) wird nicht beurteilt, weil Teile aus fremden Arbeiten übernommen und nicht als Zitat ausgewiesen wurden. Das BVwG holt ein Gutachten ein.",
+     "rechtsfrage": "Liegt eine vorgetäuschte Leistung vor?",
+     "ergebnis": "Beschwerde gegen den Bescheid des Landesschulrates für Salzburg als unbegründet abgewiesen.",
+     "kernaussage": "Laut Gutachten und BVwG täuschte der Schüler Leistungen vor, indem er fremdes geistiges Eigentum nicht dokumentiert übernahm. Entscheidend war eine inhaltliche Prüfung, nicht der Prozentwert eines Plagiatsprogramms. Rechtslage damals: § 18 Abs. 4 SchUG idF 2018; heute regelt § 11 Abs. 4 LBVO die vorgetäuschte Leistung. [B] Zur abschließenden Arbeit heute: Kap. 6. [E]",
+     "zitate": [
+      {
+       "text": "dass der Beschwerdeführer bei der Abfassung der VWA Leistungen vorgetäuscht hat, indem er fremdes geistiges Eigentum nicht dokumentiert übernommen hat.",
+       "quelle": "BVwG 20.12.2018, W128 2204164-1"
+      }
+     ],
+     "praxis": "Bei Verdacht (auch auf KI-Texte) Belege sammeln und inhaltlich begründen; Software-Ergebnisse allein genügen nicht. [E]",
+     "kernaussage_einfach": "Wer fremde Texte als eigene ausgibt, täuscht eine Leistung vor.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20181220_W128_2204164_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F2",
+     "titel": "Online-Abgaben ohne Nachweis der Eigenständigkeit",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20221212_W128_2262089_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "12.12.2022",
+     "gz": "W128 2262089-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Eine Schülerin der 7. Schulstufe gibt nur schriftliche Arbeitsaufträge über MS Teams ab und nimmt an keiner Leistungsfeststellung teil. Die Lehrkräfte bezweifeln die Eigenständigkeit der Abgaben.",
+     "rechtsfrage": "Reichen Online-Abgaben als Grundlage für eine Jahresbeurteilung?",
+     "ergebnis": "Beschwerde gegen den Bescheid des Bundesministers als unbegründet abgewiesen.",
+     "kernaussage": "Die Abgaben zählten als Mitarbeit; mangels Beweises wurden sie nicht als vorgetäuscht gewertet. Ohne weitere Leistungsfeststellung reichten sie aber nicht für eine Gesamtbeurteilung (laut Gutachten, dem das BVwG folgte). [B]",
+     "zitate": [
+      {
+       "text": "Allerdings reicht diese Form der Mitarbeit ohne jegliche Leistungsfeststellung nicht für eine gesamthafte Beurteilung im Jahreszeugnis aus.",
+       "quelle": "BVwG 12.12.2022, W128 2262089-1 (Wiedergabe des Gutachtens)"
+      }
+     ],
+     "praxis": "Bei zweifelhafter Eigenständigkeit (z. B. KI) zusätzliche Leistungsfeststellungen im Unterricht vorsehen. [E]",
+     "kernaussage_einfach": "Abgaben zählen als Mitarbeit, ersetzen aber keine Prüfung.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20221212_W128_2262089_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    }
+   ],
+   "faelle_hinweis": "Zu KI (künstliche Intelligenz, ChatGPT) bei Hausübungen oder Leistungsfeststellungen: noch keine Rechtsprechung gefunden (RIS-Suche 12.12.2026 (BVwG, VwGH, Landesverwaltungsgerichte, Justiz)). Die Fälle betreffen Täuschung und Eigenständigkeit allgemein.",
+   "laender": [],
+   "laender_hinweis": "Länderkasten Wien: entfällt; kein Wien-spezifischer Beleg.",
+   "praxis": [
+    "Vor jeder Aufgabe festlegen, ob KI erlaubt ist (BMB-FAQ). [B]",
+    "Bei Schularbeiten und Tests unerlaubte Hilfsmittel abnehmen und danach zurückgeben (§ 11 Abs. 4 LBVO). [B]",
+    "Täuschungsverdacht dokumentieren; ohne Nachweis nicht als vorgetäuscht werten (Fall 2). [E]",
+    "Hausübungen nicht gesondert benoten (§ 4 Abs. 2 LBVO). [B]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Der perfekte Aufsatz",
+    "text": [
+     "Prof. Kasimir L. erhält von Benedikta einen Hausübungsaufsatz, der deutlich besser klingt als ihre Schularbeiten. Er vermutet KI. Eine Regel zu KI hatte er nicht festgelegt.",
+     "Frage: Darf er den Aufsatz als vorgetäuschte Leistung werten und mit „Nicht genügend“ benoten?"
+    ],
+    "loesung": "Nein. Hausübungen sind Teil der Mitarbeit und werden nicht gesondert benotet (§ 4 LBVO). [B] Eine vorgetäuschte Leistung setzt einen Nachweis voraus; ohne festgelegte Regel und Beleg ist das nicht gesichert (vgl. Fall 2). [E] Er kann eine Leistungsfeststellung im Unterricht vorsehen und künftig KI-Regeln vorab festlegen. [E]"
+   },
+   "glossar": [
+    [
+     "Vorgetäuschte Leistung",
+     "Leistung, die nicht selbst erbracht wurde, aber als eigene ausgegeben wird (§ 11 Abs. 4 LBVO)."
+    ],
+    [
+     "Mitarbeit",
+     "Laufende Leistungen im Unterricht einschließlich Hausübungen (§ 4 LBVO)."
+    ],
+    [
+     "Unerlaubtes Hilfsmittel",
+     "Hilfsmittel, das bei einer Leistungsfeststellung nicht erlaubt ist."
+    ]
+   ],
+   "offen": [
+    "Keine Rechtsprechung zu KI gefunden.",
+    "Erlass/Rundschreiben zu KI mit GZ: nicht belegt (Rundschreibendatenbank nicht durchsucht).",
+    "Regeln zur abschließenden Arbeit (Reife- und Diplomprüfung) und KI nicht ausgearbeitet; Kap. 6."
+   ],
+   "kapitel": "18",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Keine Rechtsprechung zu KI gefunden.",
+    "Erlass/Rundschreiben zu KI mit GZ: nicht belegt (Rundschreibendatenbank nicht durchsucht).",
+    "Regeln zur abschließenden Arbeit (Reife- und Diplomprüfung) und KI nicht ausgearbeitet; Kap. 6."
+   ],
+   "dateien": {
+    "docx": "Kap18_KI_Leistungsfeststellung_2026-12-12_final.docx",
+    "pdf": "Kap18_KI_Leistungsfeststellung_2026-12-12_final.pdf",
+    "json": "Kap18_KI_Leistungsfeststellung_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Geht es um eine Hausübung?",
+     "ja": "Teil der Mitarbeit, keine gesonderte Note (§ 4 LBVO). Ob KI erlaubt ist, vorab festlegen.",
+     "nein": "Schularbeit, Test oder Prüfung: § 11 Abs. 4 LBVO beachten."
+    },
+    {
+     "frage": "War KI ausdrücklich nicht erlaubt und ist die Nutzung belegt?",
+     "ja": "Vorgetäuschte Leistung: nicht beurteilen; Schularbeit wie versäumt behandeln (§ 11 Abs. 4 LBVO).",
+     "nein": "Nicht als vorgetäuscht werten; allenfalls weitere Leistungsfeststellung (Fall 2)."
+    },
+    {
+     "frage": "Wird die Beurteilung angefochten?",
+     "ja": "Widerspruch und Rechtsweg: Kap. 5.1 und 13.",
+     "nein": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "k2",
+  "quelle": "Kap2_Schulpflichtgesetz_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "2",
+   "datei": "Kap2_Schulpflichtgesetz",
+   "titel": "Schulpflichtgesetz (SchPflG)",
+   "kurztitel": "Schulpflicht",
+   "untertitel": "Wer, ab wann, wie lange, wo; sonderpädagogischer Förderbedarf",
+   "kernnormen": "§§ 1, 2, 3, 5, 8 SchPflG; §§ 46, 47 Wiener Schulgesetz",
+   "querverweise": "Kap. 4 (Fernbleiben, Strafen), Kap. 5.2 (Nachteilsausgleich), Kap. 13 Fall 4 (Schulplatzzuweisung)",
+   "einleitung": [
+    "Für alle Kinder, die sich dauernd in Österreich aufhalten, besteht allgemeine Schulpflicht (§ 1 Abs. 1 SchPflG). Sie beginnt mit dem 1. September nach dem sechsten Geburtstag und dauert neun Schuljahre (§§ 2, 3 SchPflG). [B]",
+    "Erfüllt wird sie durch den Besuch allgemein bildender Pflichtschulen sowie mittlerer oder höherer Schulen (§ 5 Abs. 1 SchPflG). Das 9. Schuljahr kann also auch in einer HAK oder HLW absolviert werden. [B]",
+    "Nicht wiederholt werden hier: Fernbleiben vom Unterricht und Verwaltungsstrafen (Kap. 4), Nachteilsausgleich (Kap. 5.2), Schulplatzzuweisung nach häuslichem Unterricht (Kap. 13, Fall 4). [E]"
+   ],
+   "merksaetze": [
+    "Schulpflicht: dauernder Aufenthalt in Österreich genügt (§ 1 Abs. 1 SchPflG). [B]",
+    "Beginn: 1. September nach Vollendung des 6. Lebensjahres (§ 2 Abs. 1 SchPflG). [B]",
+    "Dauer: neun Schuljahre (§ 3 SchPflG). [B]",
+    "Sonderpädagogischer Förderbedarf: Bescheid der Bildungsdirektion (§ 8 Abs. 1 SchPflG). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 1 Abs. 1 SchPflG",
+     "kurz": "Personenkreis.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009576&Paragraf=1&FassungVom=2026-12-12",
+     "wortlaut": "Für alle Kinder, die sich in Österreich dauernd aufhalten, besteht allgemeine Schulpflicht nach Maßgabe dieses Abschnittes.",
+     "quelle": "SchPflG_1_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 1 SchPflG",
+     "kurz": "Beginn der allgemeinen Schulpflicht.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009576&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "Die allgemeine Schulpflicht beginnt mit dem auf die Vollendung des sechsten Lebensjahres folgenden 1. September.",
+     "quelle": "SchPflG_2_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 3 SchPflG",
+     "kurz": "Dauer.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009576&Paragraf=3&FassungVom=2026-12-12",
+     "wortlaut": "Die allgemeine Schulpflicht dauert neun Schuljahre.",
+     "quelle": "SchPflG_3_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 5 Abs. 1 SchPflG",
+     "kurz": "Womit die Schulpflicht erfüllt wird.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009576&Paragraf=5&FassungVom=2026-12-12",
+     "wortlaut": "Die allgemeine Schulpflicht ist durch den Besuch von allgemein bildenden Pflichtschulen sowie von mittleren oder höheren Schulen (einschließlich der land- und forstwirtschaftlichen Fachschulen und der höheren land- und forstwirtschaftlichen Lehranstalten) zu erfüllen.",
+     "quelle": "SchPflG_5_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 8 Abs. 1 SchPflG",
+     "kurz": "Feststellung des sonderpädagogischen Förderbedarfs (erster Satz).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009576&Paragraf=8&FassungVom=2026-12-12",
+     "wortlaut": "Auf Antrag oder von Amts wegen hat die Bildungsdirektion mit Bescheid den sonderpädagogischen Förderbedarf für ein Kind festzustellen, sofern dieses infolge einer Behinderung dem Unterricht in der Volksschule, Mittelschule oder Polytechnischen Schule ohne sonderpädagogische Förderung nicht zu folgen vermag.",
+     "quelle": "SchPflG_8_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 46 Abs. 1 und 2 Wiener Schulgesetz",
+     "kurz": "Wien: ein gemeinsamer Schulsprengel je Pflichtschulart; Aufteilung auf die Schulen.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=46&FassungVom=2026-12-12",
+     "wortlaut": "Die Festsetzung der Schulsprengel für die Pflichtschularten erfolgt durch die Bildungsdirektion, wobei das gesamte Gebiet der Gemeinde Wien für die Pflichtschulen derselben Schulart als gemeinsamer Schulsprengel gilt. … Die Bildungsdirektion hat im Einvernehmen mit der Gemeinde Wien die im Schulsprengel wohnhaften Schulpflichtigen insbesondere unter weitgehender Bedachtnahme auf den Schulweg der Schülerinnen und Schüler, die bereits die Schule besuchenden Geschwister, die räumlichen Kapazitäten und schulorganisatorischen Erfordernisse auf die einzelnen Schulen aufzuteilen.",
+     "quelle": "WrSchG_46_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Schulpflicht in Kürze",
+   "tab_head": [
+    "Frage",
+    "Antwort",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "Wer?",
+     "Kinder mit dauerndem Aufenthalt in Österreich",
+     "§ 1 Abs. 1 SchPflG [B]"
+    ],
+    [
+     "Ab wann?",
+     "1. September nach dem 6. Geburtstag",
+     "§ 2 Abs. 1 SchPflG [B]"
+    ],
+    [
+     "Wie lange?",
+     "neun Schuljahre",
+     "§ 3 SchPflG [B]"
+    ],
+    [
+     "Wo?",
+     "allgemein bildende Pflichtschulen, mittlere oder höhere Schulen",
+     "§ 5 Abs. 1 SchPflG [B]"
+    ],
+    [
+     "Förderbedarf?",
+     "Feststellung durch Bescheid der Bildungsdirektion",
+     "§ 8 Abs. 1 SchPflG [B]"
+    ]
+   ],
+   "laender": [
+    "In Wien gilt das gesamte Gemeindegebiet für die Pflichtschulen derselben Schulart als ein gemeinsamer Schulsprengel; die Bildungsdirektion legt ihn fest (§ 46 Abs. 1 Wiener Schulgesetz). [B]",
+    "Die Bildungsdirektion teilt die Schulpflichtigen im Einvernehmen mit der Gemeinde Wien auf die einzelnen Schulen auf (Schulweg, Geschwister, Kapazitäten) (§ 46 Abs. 2 Wiener Schulgesetz). [B]",
+    "Jede Schulpflichtige ist unter Bedachtnahme auf § 46 Abs. 2 in eine passende Schule ihres Sprengels aufzunehmen (§ 47 Abs. 2 Wiener Schulgesetz). [B]",
+    "Über eine Schulplatzzuweisung nach § 46 Abs. 2 Wiener Schulgesetz entschied das Verwaltungsgericht Wien (Kap. 13, Fall 4, VGW-101/092/14999/2024). [B]"
+   ],
+   "laender_quellen": [
+    [
+     "§ 46 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=46&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 47 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=47&FassungVom=2026-12-12"
+    ]
+   ],
+   "praxis": [
+    "Im 9. Schuljahr erfüllen HAK- und HLW-Schülerinnen ihre Schulpflicht in der höheren Schule (§ 5 Abs. 1 SchPflG). [B]",
+    "Fehlzeiten und Meldungen: nach Kap. 4 vorgehen. [E]",
+    "Bei Fragen zum Förderbedarf an die Bildungsdirektion verweisen; Schulpsychologie für Beratung. [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Philippa im 9. Schuljahr",
+    "text": [
+     "Philippa hat acht Schuljahre absolviert und besucht jetzt den 1. Jahrgang einer HLW. Ihre Mutter fragt, ob Philippa noch schulpflichtig ist."
+    ],
+    "loesung": "Ja. Die Schulpflicht dauert neun Schuljahre (§ 3 SchPflG); sie kann durch den Besuch einer höheren Schule erfüllt werden (§ 5 Abs. 1 SchPflG). [B] Was bei Fernbleiben gilt: Kap. 4. [E]"
+   },
+   "glossar": [
+    [
+     "Schulpflicht",
+     "Pflicht, neun Schuljahre eine Schule zu besuchen."
+    ],
+    [
+     "Sprengel",
+     "Gebiet, dem Schulpflichtige zugeordnet sind."
+    ],
+    [
+     "Sonderpädagogischer Förderbedarf",
+     "Mit Bescheid festgestellter Bedarf an besonderer Förderung (§ 8 SchPflG)."
+    ]
+   ],
+   "offen": [
+    "Häuslicher Unterricht und Privatschulbesuch (§ 11 SchPflG) nicht ausgearbeitet; Fall dazu in Kap. 13.",
+    "Berufsschulpflicht nicht behandelt.",
+    "Vorzeitige Aufnahme und Schulreife (§§ 6, 7 SchPflG) nicht geöffnet."
+   ],
+   "kapitel": "2",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "faelle": [],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Häuslicher Unterricht und Privatschulbesuch (§ 11 SchPflG) nicht ausgearbeitet; Fall dazu in Kap. 13.",
+    "Berufsschulpflicht nicht behandelt.",
+    "Vorzeitige Aufnahme und Schulreife (§§ 6, 7 SchPflG) nicht geöffnet."
+   ],
+   "dateien": {
+    "docx": "Kap2_Schulpflichtgesetz_2026-12-12_final.docx",
+    "pdf": "Kap2_Schulpflichtgesetz_2026-12-12_final.pdf",
+    "json": "Kap2_Schulpflichtgesetz_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Hält sich das Kind dauernd in Österreich auf?",
+     "ja": "Allgemeine Schulpflicht (§ 1 Abs. 1 SchPflG).",
+     "nein": "Keine allgemeine Schulpflicht nach § 1; Einzelfall prüfen lassen."
+    },
+    {
+     "frage": "Hat das Kind schon neun Schuljahre absolviert?",
+     "ja": "Allgemeine Schulpflicht erfüllt (§ 3 SchPflG).",
+     "nein": "Weiter schulpflichtig; auch in mittleren oder höheren Schulen (§ 5 Abs. 1)."
+    },
+    {
+     "frage": "Wohnt das Kind in Wien und geht es um eine Pflichtschule?",
+     "ja": "Ein Sprengel je Schulart, Aufteilung durch die Bildungsdirektion (§ 46 Wiener Schulgesetz).",
+     "nein": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "k3",
+  "quelle": "Kap3_Schulzeitgesetz_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "3",
+   "datei": "Kap3_Schulzeitgesetz",
+   "titel": "Schulzeitgesetz (SchZG 1985)",
+   "kurztitel": "Schulzeit",
+   "untertitel": "Schuljahr, Ferien, schulfreie Tage",
+   "kernnormen": "§§ 1, 2, 8, 13 SchZG; §§ 55, 56 Wiener Schulgesetz",
+   "querverweise": "Kap. 4 (Fernbleiben)",
+   "einleitung": [
+    "Das Schulzeitgesetz hat zwei Ebenen: Abschnitt I gilt unmittelbar für die mittleren und höheren Bundesschulen, also auch für HAK und HLW (§ 1 Abs. 1 SchZG). Für die Pflichtschulen enthält Abschnitt II nur Grundsätze; die Länder führen sie aus. [B]",
+    "Für HAK und HLW sind Samstage nicht automatisch schulfrei (§ 2 Abs. 4 Z 1 SchZG). [B]",
+    "Bis zu vier zusätzliche schulfreie Tage kann das Schulforum bzw. der Schulgemeinschaftsausschuss erklären; die genaue Zahl hängt vom Wochentag des 26. Oktober ab (§ 2 Abs. 5 SchZG). [B]"
+   ],
+   "merksaetze": [
+    "Wien: Schuljahr beginnt am ersten Montag im September (§ 2 Abs. 1 SchZG). [B]",
+    "Wien: Semesterferien ab dem ersten Montag im Februar, eine Woche (§ 2 Abs. 2 Z 1 lit. b SchZG). [B]",
+    "Samstage schulfrei, ausgenommen u. a. BMHS (§ 2 Abs. 4 Z 1 SchZG). [B]",
+    "Schulautonome Tage: Schulforum bzw. SGA, Schulleitung stimmt mit (§ 2 Abs. 5 SchZG). [B]",
+    "Religiöse Feiertage: Befreiung nach § 13 SchZG. [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 1 Abs. 1 SchZG",
+     "kurz": "Abschnitt I gilt für öffentliche mittlere und höhere Schulen (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=1&FassungVom=2026-12-12",
+     "wortlaut": "Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962 , geregelten öffentlichen mittleren Schulen und höheren Schulen,",
+     "quelle": "SchZG_1_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 1 SchZG",
+     "kurz": "Beginn des Schuljahres nach Bundesländern.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "Das Schuljahr beginnt in den Bundesländern Burgenland, Niederösterreich und Wien am ersten Montag, in den Bundesländern Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.",
+     "quelle": "SchZG_2_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 4 Z 1 SchZG",
+     "kurz": "Samstage schulfrei, ausgenommen AHS-Oberstufe und BMHS.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "die Samstage (ausgenommen in der Oberstufe der allgemein bildenden höheren Schule, in den berufsbildenden mittleren und höheren Schulen);",
+     "quelle": "SchZG_2_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 2 Abs. 5 SchZG",
+     "kurz": "Schulautonom freie Tage (erster Satzteil und zweiter Satz).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=2&FassungVom=2026-12-12",
+     "wortlaut": "Aus Anlässen des schulischen oder sonstigen öffentlichen Lebens kann das Schulforum bzw. der Schulgemeinschaftsausschuss in jedem Unterrichtsjahr, … Bei der Beschlussfassung in den genannten Gremien haben der Schulleiter oder die Schulleiterin Stimmrecht.",
+     "quelle": "SchZG_2_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 13 Abs. 1 SchZG",
+     "kurz": "Beispiel religiöse Befreiung.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=13&FassungVom=2026-12-12",
+     "wortlaut": "Schüler, die der evangelischen Kirche A. B. oder H. B. angehören, sind am 31. Oktober vom Schulbesuch befreit.",
+     "quelle": "SchZG_13_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 56 Abs. 1 Wiener Schulgesetz",
+     "kurz": "Wiener Pflichtschulen: Beginn des Schuljahres.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=56&FassungVom=2026-12-12",
+     "wortlaut": "Das Schuljahr beginnt am ersten Montag im September und dauert bis zum Beginn des nächsten Schuljahres.",
+     "quelle": "WrSchG_56_20261212_clean.txt"
+    },
+    {
+     "fundstelle": "§ 56 Abs. 4 Z 1 Wiener Schulgesetz",
+     "kurz": "Wiener Pflichtschulen: schulfreie Tage (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=56&FassungVom=2026-12-12",
+     "wortlaut": "die Samstage, die Sonntage und gesetzliche Feiertage, der Allerseelentag sowie der 15. November;",
+     "quelle": "WrSchG_56_20261212_clean.txt"
+    }
+   ],
+   "tab_titel": "Was gilt für welche Schule?",
+   "tab_head": [
+    "Schule",
+    "Rechtsgrundlage Schulzeit",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "HAK, HLW und andere mittlere/höhere Bundesschulen",
+     "Abschnitt I SchZG (unmittelbar)",
+     "§ 1 Abs. 1 SchZG [B]"
+    ],
+    [
+     "Pflichtschulen",
+     "Grundsätze im Abschnitt II SchZG; Ausführung durch Landesgesetz",
+     "§ 8 SchZG; Art. 14 Abs. 3 lit. a B-VG [B]"
+    ],
+    [
+     "Wiener allgemeinbildende Pflichtschulen",
+     "IV. Hauptstück Wiener Schulgesetz",
+     "§§ 55, 56 Wiener Schulgesetz [B]"
+    ]
+   ],
+   "laender": [
+    "Für die Bundesschulen in Wien (z. B. HAK, HLW) nennt das SchZG Wien ausdrücklich: Schulbeginn am ersten Montag im September, Semesterferien ab dem ersten Montag im Februar, Hauptferien ab dem Samstag zwischen 28. Juni und 4. Juli (§ 2 Abs. 1 und 2 SchZG). [B]",
+    "Für die öffentlichen allgemeinbildenden Pflichtschulen in Wien regelt das Wiener Schulgesetz die Schulzeit (§§ 55, 56 Wiener Schulgesetz). [B]",
+    "An Wiener Pflichtschulen ist der 15. November schulfrei (§ 56 Abs. 4 Z 1 Wiener Schulgesetz). [B] Ob der 15. November auch an Wiener Bundesschulen schulfrei ist (Landespatron nach § 2 Abs. 4 Z 2 SchZG), ist im SchZG nicht ausdrücklich geregelt: nicht belegt."
+   ],
+   "laender_quellen": [
+    [
+     "§ 2 SchZG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009575&Paragraf=2&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 55 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=55&FassungVom=2026-12-12"
+    ],
+    [
+     "§ 56 WrSchG",
+     "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=LrW&Gesetzesnummer=20000197&Paragraf=56&FassungVom=2026-12-12"
+    ]
+   ],
+   "praxis": [
+    "Schulautonome Tage rechtzeitig im Schulforum bzw. SGA beschließen. [E]",
+    "Für HAK/HLW die Samstagsregel beachten (§ 2 Abs. 4 Z 1 SchZG). [B]",
+    "Befreiungen aus religiösen Gründen kennen; Fernbleiben sonst nach Kap. 4. [E]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Zwei Schulen, ein Feiertag",
+    "text": [
+     "Ysolde besucht eine Wiener Mittelschule, ihr Bruder Kasimir eine Wiener HAK. Am 15. November hat Ysolde frei. Kasimir fragt, ob das auch für ihn gilt."
+    ],
+    "loesung": "Für Ysolde ja (§ 56 Abs. 4 Z 1 Wiener Schulgesetz). [B] Für die HAK gilt das Schulzeitgesetz des Bundes; ob der 15. November dort schulfrei ist, regelt das SchZG nicht ausdrücklich (nicht belegt). Die Schulleitung informiert über die Termine. [E]"
+   },
+   "glossar": [
+    [
+     "Unterrichtsjahr",
+     "Teil des Schuljahres ohne Hauptferien, mit zwei Semestern."
+    ],
+    [
+     "Schulautonome Tage",
+     "Vom Schulforum oder SGA zusätzlich schulfrei erklärte Tage."
+    ],
+    [
+     "SGA",
+     "Schulgemeinschaftsausschuss (an mittleren und höheren Schulen)."
+    ]
+   ],
+   "offen": [
+    "15. November an Wiener Bundesschulen: nicht belegt.",
+    "Unterrichtszeit, Stundenplan und Unterrichtsbeginn (§§ 3 bis 7 SchZG) nicht ausgearbeitet.",
+    "Berufsschulen (§§ 59 ff. Wiener Schulgesetz) nicht behandelt."
+   ],
+   "kapitel": "3",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "faelle": [],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "15. November an Wiener Bundesschulen: nicht belegt.",
+    "Unterrichtszeit, Stundenplan und Unterrichtsbeginn (§§ 3 bis 7 SchZG) nicht ausgearbeitet.",
+    "Berufsschulen (§§ 59 ff. Wiener Schulgesetz) nicht behandelt."
+   ],
+   "dateien": {
+    "docx": "Kap3_Schulzeitgesetz_2026-12-12_final.docx",
+    "pdf": "Kap3_Schulzeitgesetz_2026-12-12_final.pdf",
+    "json": "Kap3_Schulzeitgesetz_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Ist die Schule eine mittlere oder höhere Bundesschule (z. B. HAK, HLW)?",
+     "ja": "Schulzeitgesetz Abschnitt I gilt unmittelbar (§ 1 Abs. 1 SchZG).",
+     "nein": "Pflichtschule: Landesgesetz, in Wien das Wiener Schulgesetz (§§ 55, 56)."
+    },
+    {
+     "frage": "Geht es um einen zusätzlichen freien Tag?",
+     "ja": "Schulforum bzw. SGA entscheidet im Rahmen des § 2 Abs. 5 SchZG.",
+     "nein": ""
+    },
+    {
+     "frage": "Fehlt ein Kind wegen eines religiösen Feiertags?",
+     "ja": "Befreiung nach § 13 SchZG prüfen.",
+     "nein": "Fernbleiben: Kap. 4."
     }
    ]
   }
@@ -7453,6 +9322,12 @@ function normKapitel(d){
   if(Array.isArray(d.glossar)&&d.glossar.length&&Array.isArray(d.glossar[0]))n.glossar=d.glossar.map(function(x){return {begriff:x[0],erklaerung:x[1]}});
   ['checkliste_pflicht','checkliste_empfehlung'].forEach(function(k){if(Array.isArray(d[k])&&d[k].length&&typeof d[k][0]==='string')n[k]=[{bereich:'',punkte:d[k]}]});
   if(typeof d.abgrenzung_rechtsberatung==='string')n.abgrenzung_rechtsberatung=[d.abgrenzung_rechtsberatung];
+  if(!n.abgrenzung_rechtsberatung)n.abgrenzung_rechtsberatung=[];
+  if(!n.normen_ueberblick&&Array.isArray(d.normen))n.normen_ueberblick=d.normen;
+  if(!n.laenderkasten&&Array.isArray(d.laender))n.laenderkasten=[{titel:'Länderunterschiede · Beispiel Wien',text:d.laender,quellen:(d.laender_quellen||[]).map(function(q){return {t:q[0],u:q[1]}})}];
+  if(n.laenderkasten&&!Array.isArray(n.laenderkasten))n.laenderkasten=[n.laenderkasten];
+  n.laenderkasten=(n.laenderkasten||[]).map(function(k){var x=JSON.parse(JSON.stringify(k));if(Array.isArray(x.quellen))x.quellen=x.quellen.map(function(q){return Array.isArray(q)?{t:q[0],u:q[1]}:q});return x});
+  if(!n.laenderkasten.length)delete n.laenderkasten;
   if(Array.isArray(d.beratungsstellen))n.beratungsstellen=d.beratungsstellen.map(function(b){var x=JSON.parse(JSON.stringify(b));if(x.beschreibung==null&&x.text!=null)x.beschreibung=x.text;if(x.link==null)x.link='';return x});
   return n;
 }
@@ -7603,19 +9478,7 @@ function fallEintrag(f){return quer(f.id)?querKarte(f):fallKarte(f)}
 
 /* Entscheidungsbaum (Kap. 11): einfacher Klickablauf, Zustand nur im Speicher, keine Speicherung, keine Eingabe. */
 var BAUM={i:0,ergebnisse:[]};
-/* Überschreibung Kap. 11, Entscheidungsbaum: Fragen 2 und 3 samt Antworten von Recht (12.12.2026). Die JSON bleibt unverändert. Entfällt, sobald Recht die Texte in die nächste JSON einbaut. */
-var BAUM_UEBERSCHREIBUNG={k11:{1:{frage:'Geht es um ein Programm, das die Schule einsetzt (z. B. Microsoft 365)?',
-    ja:'Verantwortlich ist grundsätzlich die Schulleitung, je nach Vorgabe auch das Ministerium, nicht die Bildungsdirektion. Eine Beschwerde gegen die falsche Stelle kann scheitern.',jaFaelle:['F2','F7'],
-    nein:'Dann geht es um das Handeln der Schule selbst. Bei Fotos auf Schulveranstaltungen reicht eine Einwilligung allein nicht, Videoüberwachung während des Schulbetriebs ist unzulässig.',neinFaelle:['F1','F4']},
-  2:{frage:'Willst du, dass die Schule Daten löscht oder Auskunft darüber gibt?',
-    ja:'Daten, die für ihren Zweck nicht mehr nötig sind, muss die Schule löschen. Solange eine gesetzliche Pflicht zur Aufbewahrung besteht, muss sie nicht löschen.',jaFaelle:['F3','F8'],
-    nein:'Dann geht es um Weitergabe oder Veröffentlichung. Die Meldung einer Schulpflichtverletzung an die Behörde ist zulässig, ebenso Name und Dienst-E-Mail einer Lehrkraft auf der Schulwebsite.',neinFaelle:['F5','F6']}}};
-function baumDaten(){
-  var B=(K.entscheidungsbaum||[]).map(function(f){return JSON.parse(JSON.stringify(f))});
-  var u=BAUM_UEBERSCHREIBUNG[KAP];
-  if(u)Object.keys(u).forEach(function(i){if(B[+i])Object.keys(u[i]).forEach(function(k){B[+i][k]=u[i][k]})});
-  return B;
-}
+function baumDaten(){return (K.entscheidungsbaum||[]).map(function(f){return JSON.parse(JSON.stringify(f))})}
 function fallLink(id){
   var f=fallPer(id);if(!f)return null;
   return el('span',{'class':'baumfall'},el('a',{'class':'kapverweis',href:P('fall/'+id),text:id+': '+f.titel}),nichtRk(f)?chip('Nicht rechtskräftig','warn'):null);
@@ -7628,8 +9491,8 @@ function fallLinks(text){
 function baumNeu(){BAUM={i:0,ergebnisse:[]}}
 function baumAntwort(a){
   var B=baumDaten(), f=B[BAUM.i], t=f[a]||'';
-  var faelle=f[a+'Faelle']||(String(t).match(/\bF\d+\b/g)||[]);
-  BAUM.ergebnisse.push({frage:f.frage,antwort:a,text:t,faelle:faelle.filter(function(id,n,arr){return arr.indexOf(id)===n})});
+  var faelle=f[a+'_faelle']||f[a+'Faelle']||(String(t).match(/\bF\d+\b/g)||[]);
+  if(t)BAUM.ergebnisse.push({id:f.id,frage:f.frage,antwort:a,text:t,hinweis:f[a+'_hinweis']||'',faelle:faelle.filter(function(id,n,arr){return arr.indexOf(id)===n})});
   BAUM.i++;
   zeigeBaum();
 }
@@ -7647,9 +9510,10 @@ function zeigeBaum(){
   function knopf(text,fn,cls){var b=el('button',{'class':'lb-btn baumknopf'+(cls?' '+cls:''),type:'button'},text);b.addEventListener('click',fn);return b}
   BAUM.ergebnisse.forEach(function(e,n){
     var letzte=n===BAUM.ergebnisse.length-1;
-    var box=el('div',{'class':'baumergebnis'},el('p',{'class':'klein'},'Frage '+(n+1)+': '+e.frage+' – '+(e.antwort==='ja'?'Ja':'Nein')),
+    var box=el('div',{'class':'baumergebnis'},el('p',{'class':'klein'},(e.id||('Frage '+(n+1)))+': '+e.frage+' – '+(e.antwort==='ja'?'Ja':'Nein')),
       letzte?el('h2',{text:'Ergebnis'}):null,
-      e.text?el('p',null,fallLinks(e.text)):el('p',{text:'Für diese Antwort enthält der Entscheidungsbaum kein eigenes Ergebnis.'}));
+      e.text?el('p',null,fallLinks(e.text)):null,
+      e.hinweis?el('p',{'class':'rkwarn',role:'note'},txt(e.hinweis)):null);
     var imText=String(e.text).match(/\bF\d+\b/g)||[];
     var extra=e.faelle.filter(function(id){return imText.indexOf(id)<0});
     if(extra.length)box.appendChild(el('ul',{'class':'linkliste baumfaelle'},extra.map(function(id){return el('li',null,fallLink(id))})));
@@ -7657,7 +9521,7 @@ function zeigeBaum(){
   });
   if(BAUM.i<B.length){
     var f=B[BAUM.i];
-    z.appendChild(el('p',{'class':'klein'},'Frage '+(BAUM.i+1)+' von '+B.length));
+    z.appendChild(el('p',{'class':'klein'},((f.id)||('Frage '+(BAUM.i+1)))+' von '+B.length+' Fragen'));
     z.appendChild(el('h2',{text:f.frage}));
     z.appendChild(el('div',{'class':'knopfreihe'},[knopf('Ja',function(){baumAntwort('ja')}),knopf('Nein',function(){baumAntwort('nein')})]));
   } else {
@@ -7683,8 +9547,11 @@ function k11Zusatz(){
   var out=[];
   if(K.merksaetze){out.push(el('h2',{text:'Merksätze'}));out.push(el('ul',{'class':'paragraphen'},K.merksaetze.map(function(x){return liK(x)})))}
   if(K.rollen){
-    out.push(el('h2',{text:'Wer ist wofür verantwortlich?'}));
-    out.push(el('ul',{'class':'paragraphen'},K.rollen.map(function(r){return el('li',null,el('b',null,txt(r[0])),': ',pK(r[1]),el('p',{'class':'klein'},txt(r[2])))})));
+    out.push(el('h2',{text:K.rollen_titel||'Wer ist wofür verantwortlich?'}));
+    if(K.rollen_head){
+      out.push(el('div',{'class':'tabwrap'},el('table',{'class':'gtab'},el('thead',null,el('tr',null,K.rollen_head.map(function(h){return el('th',{scope:'col'},txt(h))}))),
+        el('tbody',null,K.rollen.map(function(r){return el('tr',null,el('th',{scope:'row'},pK(r[0])),el('td',null,pK(r[1])),el('td',null,pK(r[2])))})))));
+    } else     out.push(el('ul',{'class':'paragraphen'},K.rollen.map(function(r){return el('li',null,el('b',null,txt(r[0])),': ',pK(r[1]),(function(){var q=pK(r[2]);q.className='klein';return q})())})));
   }
   if(K.szene){
     out.push(el('details',{'class':'ausg fach'},el('summary',null,txt(K.szene.titel)),
@@ -7693,30 +9560,60 @@ function k11Zusatz(){
   return out;
 }
 function datenschutzBeratung(){
-  var bs=(K.beratungsstellen||[]).filter(function(b){return /Datenschutz/.test(b.name)});
+  var alle=(K.beratungsstellen||[]).filter(function(b){return !/Schulpsychologie/.test(b.name)});
+  var bs=alle.filter(function(b){return /Datenschutz/.test(b.name)});
+  if(!bs.length)bs=alle.filter(function(b){return /^Bildungsdirektion \(Schulbehörde\)/.test(b.name)});
   if(!bs.length)return null;
-  return el('section',{'aria-labelledby':'dsb'},el('h2',{id:'dsb',text:'Beratung zum Datenschutz'}),
+  return el('section',{'aria-labelledby':'dsb'},el('h2',{id:'dsb',text:/Datenschutz/.test(bs[0].name)?'Beratung zum Datenschutz':'Zuständige Stelle'}),
     el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''))})));
 }
+
+function grundlagenSeite(){return !(K.faelle&&K.faelle.length)}
+function grundlagenInhalt(){
+  var out=[];
+  if(grundlagenSeite()&&K.einleitung&&K.einleitung.text)K.einleitung.text.forEach(function(x){out.push(pK(x))});
+  if(K.kernnormen)out.push(el('p',{'class':'klein'},el('b',{text:'Wichtigste Regeln: '}),txt(K.kernnormen)));
+  if(K.tab&&K.tab.length){
+    out.push(el('h2',{text:K.tab_titel||'Überblick'}));
+    out.push(el('div',{'class':'tabwrap'},el('table',{'class':'gtab'},
+      K.tab_head?el('thead',null,el('tr',null,K.tab_head.map(function(h){return el('th',{scope:'col'},txt(h))}))):null,
+      el('tbody',null,K.tab.map(function(r){return el('tr',null,r.map(function(c,i){return i===0?el('th',{scope:'row'},pK(c)):el('td',null,pK(c))}))})))));
+  }
+  if(K.faelle_hinweis){out.push(el('h2',{text:'Entscheidungen von Gerichten'}));out.push(pK(K.faelle_hinweis))}
+  if(K.amtlich&&K.amtlich.length){
+    out.push(el('h2',{text:'Informationen des Ministeriums'}));
+    K.amtlich.forEach(function(a){out.push(el('div',{'class':'norm'},el('h3',null,txt(a.titel)),a.text?pK(a.text):null,a.stand?el('p',{'class':'klein'},txt(a.stand)):null,a.url?ext(a.url,'Zur Seite: '+a.titel):null))});
+    if(K.amtlich_hinweis)out.push(pK(K.amtlich_hinweis));
+  }
+  if(K.praxis&&K.praxis.length){out.push(el('h2',null,'Für die Praxis ',chip('Praxis-Lehre')));out.push(el('ul',{'class':'paragraphen'},K.praxis.map(function(x){return liK(x)})))}
+  if(K.querverweise)out.push(el('p',null,el('b',{text:'Siehe auch: '}),txt(K.querverweise)));
+  return out;
+}
 function kapitelSeite(){
-  var kl=[['entscheidungen','⚖️','Echte Entscheidungen von Gerichten']];
+  var gl=grundlagenSeite();
+  var kl=gl?[]:[['entscheidungen','⚖️','Echte Entscheidungen von Gerichten']];
   if(K.rechtsweg)kl.push(['weg','🧭','Der Weg bei einem Widerspruch']);
   if(KAP==='lb')kl.push(['fristen','📅','Alle Fristen auf einen Blick']);
   if(K.diskussion&&K.diskussion.length)kl.push(['medien','📰','Aktuelle Diskussion in den Medien']);
   if(K.entscheidungsbaum)kl.push(['baum','🌳','Entscheidungsbaum']);
-  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||K.zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
+  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt']);
+  if(K.checkliste_schueler||K.checkliste_pflicht||K.checkliste_empfehlung||K.checkliste)kl.push(['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||K.zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
   return [
     zurueck('#start','← Alle Kapitel'),
-    el('h1',{text:kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
+    el('h1',{text:gl?'Grundlagen':kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
     el('p',{'class':'lead'},el('b',{text:kapLabel(KAP,K.kapitel)})),
     kapInfo(KAP).fuer?el('p',{'class':'chips'},chip(kapInfo(KAP).fuer)):null,
-    kapInfo(KAP).direkt?el('p',{'class':'lead',text:'Hier stehen die Fälle und Inhalte dieses Kapitels.'}):    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
-    kapInfo(KAP).direkt?null:el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
+    gl?el('p',{'class':'lead',text:K.untertitel||''}):kapInfo(KAP).direkt?el('p',{'class':'lead',text:'Hier stehen die Fälle und Inhalte dieses Kapitels.'}):    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
+    gl?grundlagenInhalt():kapInfo(KAP).direkt?null:el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
       return el('li',null,el('a',{'class':'kachel',href:P('t/'+t.id)},
         el('span',{'class':'sym','aria-hidden':'true',text:t.icon}),
         el('span',null,el('b',{text:t.kachel}),el('span',{'class':'kurz',text:t.kurz}))));
     })),
+    (!gl&&(K.tab||K.praxis||K.kernnormen||K.faelle_hinweis))?grundlagenInhalt():null,
     laenderKasten(),
+    K.laender_hinweis?el('p',{'class':'klein'},txt(K.laender_hinweis)):null,
+    (false&&K.faelle_hinweis)?el('section',{'class':'box-hinweis'},el('h2',{text:'Entscheidungen von Gerichten'}),pK(K.faelle_hinweis)):null,
+    (!gl&&K.amtlich&&K.amtlich.length)?K.amtlich.map(function(a){return el('section',{'class':'norm'},el('h2',{text:'Informationen des Ministeriums'}),el('h3',null,txt(a.titel)),a.text?pK(a.text):null,a.stand?el('p',{'class':'klein'},txt(a.stand)):null,a.url?ext(a.url,'Zur Seite: '+a.titel):null,K.amtlich_hinweis?pK(K.amtlich_hinweis):null)}):null,
     k11Zusatz(),
     kapInfo(KAP).direkt?el('h2',null,eigeneFaelle().length+' Entscheidungen ',chip('Quelle: Entscheidung')):null,
     kapInfo(KAP).direkt?K.faelle.map(fallEintrag):null,
@@ -7992,8 +9889,8 @@ function ueberSeite(){
     el('h2',{text:'Stand der Kapitel'}),
     listeSortiert().map(function(L){var C=L.daten;var o=[el('h3',{text:kapLabel(L.id,C.kapitel)}),
       el('ul',{'class':'paragraphen'},[
-      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),C.version_schueler?el('li',null,'Version der Schülerfassung: '+C.version_schueler):null,C.version_app?el('li',null,'Version der App-Fassung: '+C.version_app):null,C.version_layout?el('li',null,'Version des Layouts: '+C.version_layout):null,el('li',null,'Zielgruppe'+(C.zielgruppe||anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe||C.zielgruppe_schueler)),C.autor?el('li',null,'Autor: '+C.autor):null,el('li',null,'Rechtsstand: '+C.rechtsstand_datum),C.status?el('li',null,el('b',{text:'Status: '}),txt(C.status)):null].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,typeof C.kennzeichnung==='string'?'Kennzeichnung: '+C.kennzeichnung:'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
-      if(C.offene_punkte){o.push(el('details',{'class':'ausg fach'},el('summary',{text:'Offene Punkte: '+(kapNr(L.id)?'Kapitel '+kapNr(L.id):'')}),el('ul',{'class':'paragraphen'},C.offene_punkte.map(function(x){return el('li',null,txt(x))}))))}
+      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),C.version_schueler?el('li',null,'Version der Schülerfassung: '+C.version_schueler):null,C.version_app?el('li',null,'Version der App-Fassung: '+C.version_app):null,C.version_layout?el('li',null,'Version des Layouts: '+C.version_layout):null,C.aenderung_v5?el('li',null,'Änderung: ',txt(C.aenderung_v5)):null,el('li',null,'Zielgruppe'+(C.zielgruppe||anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe||C.zielgruppe_schueler)),C.autor?el('li',null,'Autor: '+C.autor):null,el('li',null,'Rechtsstand: '+C.rechtsstand_datum),C.status?el('li',null,el('b',{text:'Status: '}),txt(C.status)):null].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,typeof C.kennzeichnung==='string'?'Kennzeichnung: '+C.kennzeichnung:'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
+      if(C.offene_punkte){o.push(el('details',{'class':'ausg fach'},el('summary',{text:'Offene Punkte: '+(kapNr(L.id)?'Kapitel '+kapNr(L.id):'')}),el('ul',{'class':'paragraphen'},C.offene_punkte.map(function(x){return liK(x)}))))}
       return o}),
     el('h2',{text:'Was diese Seite nicht macht'}),
     el('ul',{'class':'paragraphen'},[
