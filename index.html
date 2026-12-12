@@ -181,6 +181,8 @@ a.kapverweis{position:relative;display:inline-block;padding:0 .1em;margin:0 -.1e
 a.kapverweis::after{content:"";position:absolute;left:0;right:0;top:50%;height:46px;transform:translateY(-50%)}
 /* Entwurfsband oben auf jeder Seite: schlicht, nicht wegklickbar */
 .entwurfband{margin:0;padding:.3rem .75rem;background:#fbeaea;color:#6b1d1d;border-bottom:2px solid #a33;font-size:.85rem;line-height:1.3;text-align:center;font-weight:600}
+.querkarte{border-left:6px solid #5b6b80}
+.querkarte .lb-btn{display:inline-flex;align-items:center;min-height:44px;margin:.3rem 0}
 
 </style>
 </head>
@@ -1077,6 +1079,14 @@ window.SCHULRECHT = {
    "icon": "🎓",
    "titel": "Reife- und Diplomprüfung",
    "kurz": "Diplomarbeit, Klausuren, mündliche Prüfung und Widerspruch"
+  },
+  {
+   "id": "k7",
+   "icon": "👩‍🏫",
+   "titel": "Rechte und Pflichten der Lehrkraft",
+   "kurz": "Pflichten, Rechte und Schutz der Lehrkraft im Dienst",
+   "fuer": "Für Lehrkräfte",
+   "direkt": true
   },
   {
    "id": "k8",
@@ -4629,6 +4639,682 @@ window.SCHULRECHT_KAPITEL_LISTE = [
   }
  },
  {
+  "id": "k7",
+  "quelle": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final_app.json",
+  "daten": {
+   "kapitel": "Rechte und Pflichten der Lehrkraft",
+   "kapitel_nr": 7,
+   "version": "final",
+   "rechtsstand_datum": "12.12.2026",
+   "autor": "Stefan Masar",
+   "status": "Entwurf, intern, juristische Endprüfung durch den Autor ausstehend",
+   "einleitung": {
+    "titel": "Rechte und Pflichten der Lehrkraft",
+    "untertitel": "Kapitel 7 · Schulrecht praxisnah · Rechtsstand 12.12.2026 (RIS)",
+    "text": [
+     "Unterrichten, beurteilen, beaufsichtigen, an Konferenzen und Prüfungen mitwirken, sich fortbilden: Dieses Kapitel zeigt, welche Pflichten das Dienstrecht und das SchUG der Lehrkraft auferlegen, und welche Rechte und welcher Schutz ihr zustehen. Es bleibt beim Überblick, soweit er für den Schulalltag zählt.",
+     "Wer welches Gesetz anwendet [B]: Bundeslehrpersonen im öffentlich-rechtlichen Dienstverhältnis (z. B. an HAK, HLW, AHS) unterliegen dem BDG 1979, Landeslehrpersonen (z. B. Volks- und Mittelschulen) dem LDG 1984, Vertragslehrpersonen dem VBG; neue Vertragslehrpersonen sind im Entlohnungsschema pd (pädagogischer Dienst, § 38 VBG). Für Landesvertragslehrpersonen gilt ein eigenes Gesetz (LVG; hier nicht geprüft).",
+     "Wichtig [B]: Seit 01.09.2025 gibt es keine „Amtsverschwiegenheit“ im Art 20 B-VG mehr (BGBl. I Nr. 5/2024). Es gilt das Recht auf Zugang zu Informationen (Art 22a B-VG); die Geheimhaltungspflicht der Lehrkraft steht in § 46 BDG 1979 bzw. § 33 LDG 1984 (für Vertragslehrpersonen über § 5 Abs 1 VBG).",
+     "Kennzeichnung: [B] = Beleg (Gesetz oder Entscheidung mit Fundstelle); [E] = Einschätzung bzw. Empfehlung des Autors. „Nicht belegt“ bzw. „nicht geprüft“ heißt: dafür wurde keine Quelle geöffnet."
+    ]
+   },
+   "kennzeichnung": {
+    "B": "Beleg mit Fundstelle (RIS)",
+    "E": "Einschätzung bzw. Empfehlung des Autors"
+   },
+   "normen_ueberblick": [
+    {
+     "norm": "§ 17, § 51 SchUG",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=17",
+     "inhalt": "Unterrichts- und Erziehungsarbeit, Leistungsfeststellung (§ 17); Hauptaufgabe, sorgfältige Vorbereitung, Funktionen wie Klassenvorstand, Fort- und Weiterbildung (§ 51 Abs 2), Aufsicht (§ 51 Abs 3, siehe Kapitel 8).",
+     "fassung_stand": "§ 17 gültig 31.12.2022 bis 30.08.2028; § 51 gültig ab 08.01.2021 (BGBl. I Nr. 19/2021)"
+    },
+    {
+     "norm": "§§ 43, 211 BDG 1979",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+     "inhalt": "Allgemeine Dienstpflichten: treu, gewissenhaft, engagiert, unparteiisch; Vertrauen der Allgemeinheit; Interessenkonflikte vermeiden (§ 43); Lehrverpflichtung und lehramtliche Obliegenheiten (§ 211).",
+     "fassung_stand": "§ 43 gültig ab 10.10.2024 (BGBl. I Nr. 143/2024); § 211 ab 01.09.1997"
+    },
+    {
+     "norm": "§ 44 BDG 1979, Art 20 B-VG",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=44",
+     "inhalt": "Weisungen: Ablehnung bei unzuständigem Organ oder Strafrechtsverstoß; sonst Bedenken mitteilen (Remonstration), Vorgesetzte müssen schriftlich erteilen, sonst gilt die Weisung als zurückgezogen (§ 44 Abs 3).",
+     "fassung_stand": "§ 44 gültig ab 01.01.1999; Art 20 B-VG gültig ab 01.09.2025 (BGBl. I Nr. 5/2024)"
+    },
+    {
+     "norm": "§ 46 BDG 1979, § 33 LDG 1984, Art 22a B-VG",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=46",
+     "inhalt": "Geheimhaltung von Tatsachen aus der amtlichen Tätigkeit, soweit gesetzlich bestimmte Interessen das erfordern, auch nach Ende des Dienstverhältnisses; Informationsfreiheit nach Art 22a B-VG.",
+     "fassung_stand": "§ 46 BDG und § 33 LDG gültig ab 01.09.2025; Art 22a B-VG ab 01.09.2025 (BGBl. I Nr. 5/2024)"
+    },
+    {
+     "norm": "§ 56 BDG 1979, § 40 LDG 1984",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=56",
+     "inhalt": "Nebenbeschäftigung: keine, die Dienst behindert, Befangenheit vermuten lässt oder dienstliche Interessen gefährdet; erwerbsmäßige Nebenbeschäftigung unverzüglich melden.",
+     "fassung_stand": "§ 56 BDG und § 40 LDG gültig ab 01.01.2026 (BGBl. I Nr. 100/2025)"
+    },
+    {
+     "norm": "§ 5, § 38 VBG",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008115&Paragraf=5",
+     "inhalt": "§ 5 Abs 1 VBG erklärt u. a. §§ 43, 46 Abs 1 bis 4 und 6 und §§ 55 bis 59 BDG für Vertragsbedienstete anwendbar; § 38 VBG: Entlohnungsgruppe pd für Vertragslehrpersonen.",
+     "fassung_stand": "§ 5 gültig ab 01.01.2026 (BGBl. I Nr. 100/2025); § 38 gültig ab 30.12.2025"
+    },
+    {
+     "norm": "§§ 91, 92, 112 BDG 1979",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=91",
+     "inhalt": "Disziplinarrecht: schuldhafte Dienstpflichtverletzung (§ 91); Strafen Verweis, Geldbuße, Geldstrafe, Entlassung (§ 92); Suspendierung (§ 112).",
+     "fassung_stand": "§ 91 ab 09.07.2019; § 112 ab 24.12.2020; § 92 laut RIS-Abruf 12.12.2026"
+    },
+    {
+     "norm": "§ 29 LDG 1984",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008549&Paragraf=29",
+     "inhalt": "Allgemeine Dienstpflichten der Landeslehrpersonen, inhaltlich wie § 43 BDG.",
+     "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+    },
+    {
+     "norm": "§ 1, § 9 Abs 5 AHG",
+     "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000227&Paragraf=9",
+     "inhalt": "Amtshaftung: Rechtsträger haftet für Schäden aus hoheitlichem Handeln; die Lehrkraft kann nicht persönlich geklagt werden (§ 9 Abs 5).",
+     "fassung_stand": "§ 1 gültig ab 01.03.2013; § 9 ab 01.03.1993"
+    }
+   ],
+   "pruefpunkte": [
+    {
+     "schritt": "1 · Welches Dienstrecht?",
+     "inhalt": "Bund (BDG 1979), Land (LDG 1984), Vertrag (VBG, Entlohnungsschema pd nach § 38 VBG).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "2 · Unterricht",
+     "inhalt": "Eigenständige, verantwortliche Unterrichts- und Erziehungsarbeit, sorgfältige Vorbereitung (§ 17, § 51 Abs 1 SchUG; § 211 BDG).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "3 · Weitere Pflichten",
+     "inhalt": "Funktionen wie Klassenvorstand, Fort- und Weiterbildung, Mitwirkung an Konferenzen und Prüfungen, Aufsicht (§ 51 Abs 2, 3 SchUG; Kapitel 8).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "4 · Verhalten",
+     "inhalt": "Vertrauen der Allgemeinheit, Interessenkonflikte vermeiden, auch außer Dienst und in sozialen Medien (§ 43 Abs 2 BDG; F1–F4).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "5 · Weisungen",
+     "inhalt": "Befolgen; ablehnen nur bei Unzuständigkeit oder Strafrechtsverstoß; sonst Bedenken mitteilen, schriftliche Erteilung verlangen (§ 44 BDG, Art 20 B-VG).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "6 · Geheimhaltung und Datenschutz",
+     "inhalt": "Geheimhaltung nach § 46 BDG bzw. § 33 LDG; Datenschutz (DSGVO) siehe Kapitel 11.",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "7 · Nebenbeschäftigung",
+     "inhalt": "Melden, wenn erwerbsmäßig; unzulässig bei Befangenheit oder Gefährdung dienstlicher Interessen (§ 56 BDG; F4).",
+     "grundlage": "belegt"
+    },
+    {
+     "schritt": "8 · Schutz",
+     "inhalt": "Amtshaftung statt persönlicher Klage (§ 9 Abs 5 AHG; F7); Meinungsfreiheit mit Grenzen (Art 10 EMRK; F6).",
+     "grundlage": "belegt"
+    }
+   ],
+   "rechtsschutz_kurz": [
+    "[B] Wer schuldhaft Dienstpflichten verletzt, wird disziplinär verantwortlich (§ 91 BDG). Strafen: Verweis, Geldbuße bis zu einem Monatsbezug, Geldstrafe bis zu fünf Monatsbezügen, Entlassung (§ 92 BDG).",
+    "[B] Für Bundeslehrpersonen entscheidet die Bundesdisziplinarbehörde; dagegen Beschwerde an das BVwG (F1–F3), danach Revision an den VwGH nur unter den Voraussetzungen des Art 133 Abs 4 B-VG. Die Disziplinaranwältin bzw. der Disziplinaranwalt kann ebenfalls Beschwerde erheben (F1).",
+    "[B] Bei begründetem Verdacht einer schweren Dienstpflichtverletzung ist eine Suspendierung möglich (§ 112 BDG; F2). Sie ist keine Strafe.",
+    "[B] Für Landeslehrpersonen gilt das LDG 1984 mit eigenen Disziplinarbehörden; Verjährung und Zuständigkeit in Wien siehe F5 (Rechtsstand 2005). Heutige Zuständigkeit und Fristen: nicht geprüft."
+   ],
+   "erlaesse": [],
+   "vwgh_rechtssaetze": [],
+   "faelle": [
+    {
+     "id": "F1",
+     "titel": "Gangaufsicht: absichtliche Berührung einer Schülerin",
+     "sachverhalt_kurz": "Ein Lehrer an einem Gymnasium in Salzburg berührt im Oktober 2021 während der Gangaufsicht beim Vorbeigehen eine 13-jährige Schülerin absichtlich etwa eine Sekunde am Gesäß. Die Bundesdisziplinarbehörde spricht ihn frei; die Disziplinaranwältin bei der Bildungsdirektion Salzburg erhebt Beschwerde.",
+     "rechtsfrage": "Ist eine kurze, absichtliche Berührung einer Schülerin während der Aufsicht eine Dienstpflichtverletzung?",
+     "normen": [
+      {
+       "fundstelle": "§ 43 Abs 2 BDG 1979",
+       "wortlaut_auszug": "Die Beamtin oder der Beamte hat in ihrem oder seinem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      },
+      {
+       "fundstelle": "§ 17 Abs 1 SchUG",
+       "wortlaut_auszug": "Der Lehrer hat in eigenständiger und verantwortlicher Unterrichts- und Erziehungsarbeit die Aufgabe der österreichischen Schule (§ 2 des Schulorganisationsgesetzes) zu erfüllen.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=17",
+       "fassung_stand": "gültig 31.12.2022 bis 30.08.2028 (laut RIS-Abruf 12.12.2026)"
+      },
+      {
+       "fundstelle": "§ 91 BDG 1979",
+       "wortlaut_auszug": "Der Beamte, der schuldhaft seine Dienstpflichten verletzt, ist nach diesem Abschnitt zur Verantwortung zu ziehen.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=91",
+       "fassung_stand": "gültig ab 09.07.2019 (BGBl. I Nr. 58/2019)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Bundesverwaltungsgericht (BVwG)",
+      "art": "Erkenntnis",
+      "datum": "15.02.2024",
+      "gz": "W208 2271430-1",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20240215_W208_2271430_1_00",
+      "ergebnis": "Beschwerde der Disziplinaranwältin stattgegeben; Freispruch aufgehoben, Schuldspruch und Geldstrafe in Höhe eines Ruhebezuges.",
+      "kernaussage": "[B] Das BVwG sah eine schuldhafte Verletzung der Dienstpflichten nach § 43 Abs 1 und 2 iVm § 211 BDG iVm § 17 Abs 1 SchUG und § 2 SchOG. [B] Es lag auch eine Vertrauensschädigung bei Schülerin, Mitschülern, Eltern, Kollegium und Öffentlichkeit vor.",
+      "zitate": [
+       {
+        "text": "Darüber hinaus liegt auf der Hand, dass damit auch eine Vertrauensschädigung iSd § 43 Abs 2 BDG, insb bei der betroffenen Schülerin als auch bei allen anderen SchülerInnen, den Eltern, den Kolleginnen und Kollegen und in der Öffentlichkeit vorliegt.",
+        "quelle": "BVWGT_20240215_W208_2271430_1_00"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Die Pflichten aus § 17 SchUG (Unterrichts- und Erziehungsarbeit) sind über § 211 BDG Dienstpflichten der Lehrkraft.",
+      "[E] Körperkontakt mit Schülerinnen und Schülern nur, wenn er pädagogisch oder zur Hilfe nötig ist; im Zweifel ansprechen statt berühren.",
+      "[B] Aufsicht nach § 51 Abs 3 SchUG: Details in Kapitel 8."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zum BDG in der Fassung 2021–2024; § 43 BDG gilt seit 10.10.2024 neu (u. a. Interessenkonflikte, BGBl. I Nr. 143/2024). Der Kernsatz von Abs 2 (Vertrauen der Allgemeinheit) ist inhaltlich gleich geblieben [E].",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Auch eine kurze, absichtliche Berührung einer Schülerin ist eine schwere Pflichtverletzung."
+    },
+    {
+     "id": "F2",
+     "titel": "Instagram-Kommentare und Berührungen im Sportunterricht: Suspendierung",
+     "sachverhalt_kurz": "Schülerinnen berichten der Direktorin, ein Sportlehrer eines Gymnasiums berühre sie im Unterricht unangenehm, halte in der Kraftkammer keinen Abstand und kommentiere ihre Fotos auf Instagram mit Herzen und Flammen. Er rechtfertigt die Berührungen mit Anweisungen beim Volleyball und die Postings als freundschaftliche Gesten. Die Bundesdisziplinarbehörde suspendiert ihn.",
+     "rechtsfrage": "Reicht ein begründeter Verdacht für eine Suspendierung, oder muss die Dienstpflichtverletzung schon erwiesen sein?",
+     "normen": [
+      {
+       "fundstelle": "§ 43 Abs 2 BDG 1979",
+       "wortlaut_auszug": "Die Beamtin oder der Beamte hat in ihrem oder seinem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      },
+      {
+       "fundstelle": "§ 91 BDG 1979",
+       "wortlaut_auszug": "Der Beamte, der schuldhaft seine Dienstpflichten verletzt, ist nach diesem Abschnitt zur Verantwortung zu ziehen.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=91",
+       "fassung_stand": "gültig ab 09.07.2019 (BGBl. I Nr. 58/2019)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Bundesverwaltungsgericht (BVwG)",
+      "art": "Erkenntnis",
+      "datum": "24.10.2023",
+      "gz": "W208 2277981-1",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20231024_W208_2277981_1_00",
+      "ergebnis": "Beschwerde abgewiesen; Suspendierung bestätigt (§ 112 Abs 1 Z 3 BDG). Revision nicht zulässig.",
+      "kernaussage": "[B] Für die Suspendierung genügt ein begründeter Verdacht einer Dienstpflichtverletzung, die ihrer Art nach das Ansehen des Amtes oder wesentliche dienstliche Interessen gefährdet. [B] Ob die Vorwürfe zutreffen, klärt erst das Disziplinarverfahren.",
+      "zitate": [
+       {
+        "text": "Im Suspendierungsverfahren genügt es vielmehr zur Rechtfertigung des Ausspruchs einer Suspendierung, wenn gegen den Beschuldigten ein begründeter Verdacht einer Dienstpflichtverletzung besteht, die „ihrer Art nach“ geeignet ist, das Ansehen des Amtes oder wesentliche dienstliche Interessen zu gefährden.",
+        "quelle": "BVWGT_20231024_W208_2277981_1_00"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[E] Soziale Medien: keine privaten Kontakte oder Kommentare zu Fotos von Schülerinnen und Schülern; Kommunikation über die dienstlichen Kanäle der Schule.",
+      "[B] Suspendierung ist keine Strafe, sondern eine vorläufige Maßnahme bis zum Ende des Disziplinarverfahrens (F2).",
+      "[E] Direktion: Hinweise von Schülerinnen und Schülern sofort dokumentieren und an die Dienstbehörde melden."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zur Rechtslage 2023; § 112 BDG gilt in der Fassung ab 24.12.2020 (laut RIS-Abruf 12.12.2026). Bundesland: in der Entscheidung anonymisiert (nicht belegt).",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Schon ein begründeter Verdacht kann reichen, damit eine Lehrkraft vorläufig nicht unterrichten darf."
+    },
+    {
+     "id": "F3",
+     "titel": "Übergriffige Äußerungen: Verlust der schulfesten Stelle",
+     "sachverhalt_kurz": "Ein Lehrer an einer HTL in Niederösterreich wird nach rund 35 Dienstjahren u. a. wegen übergriffigen Verhaltens gegenüber Kolleginnen und abwertender Äußerungen gegenüber Schülerinnen und Schülern (z. B. zu einer Schülerin mit Kopftuch, zu einem übergewichtigen Schüler) schuldig gesprochen. Die Bundesdisziplinarbehörde spricht auch den Verlust der Rechte aus der schulfesten Stelle aus; nur dagegen richtet sich die Beschwerde.",
+     "rechtsfrage": "Wann ist im Disziplinarerkenntnis der Verlust der Rechte aus der schulfesten Stelle auszusprechen?",
+     "normen": [
+      {
+       "fundstelle": "§ 43 Abs 2 BDG 1979",
+       "wortlaut_auszug": "Die Beamtin oder der Beamte hat in ihrem oder seinem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      },
+      {
+       "fundstelle": "§ 211 BDG 1979",
+       "wortlaut_auszug": "Der Lehrer ist zur Erteilung regelmäßigen Unterrichtes (Lehrverpflichtung) sowie zur genauen Erfüllung der sonstigen aus seiner lehramtlichen Stellung sich ergebenden Obliegenheiten verpflichtet und hat die vorgeschriebene Unterrichtszeit einzuhalten.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=211",
+       "fassung_stand": "gültig ab 01.09.1997 (BGBl. I Nr. 61/1997)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Bundesverwaltungsgericht (BVwG)",
+      "art": "Erkenntnis",
+      "datum": "19.12.2024",
+      "gz": "W208 2293367-1",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20241219_W208_2293367_1_00",
+      "ergebnis": "Beschwerde abgewiesen; Verlust der Rechte aus der schulfesten Stelle bestätigt (§ 221 Abs 3 BDG). Revision nicht zulässig.",
+      "kernaussage": "[B] Bei einem Schuldspruch ist der Verlust der Rechte aus der schulfesten Stelle auszusprechen, wenn das aus dienstlichen Interessen geboten erscheint. [B] Das BVwG hielt dies hier trotz langjährig engagierten Dienstes für geboten.",
+      "zitate": [
+       {
+        "text": "Im Falle eines Schuldspruches hat das Erkenntnis den Verlust der aus der Innehabung der schulfesten Stelle fließenden Rechte auszusprechen, sofern dies aus dienstlichen Interessen geboten erscheint.",
+        "quelle": "BVWGT_20241219_W208_2293367_1_00"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Auch Äußerungen im Unterricht und gegenüber Kolleginnen und Kollegen können Dienstpflichten nach § 43 Abs 2 BDG verletzen (F3).",
+      "[E] Abwertende Bemerkungen zu Religion, Aussehen oder Gewicht vermeiden, auch wenn sie „als Beispiel“ gemeint sind.",
+      "[B] Neben der Disziplinarstrafe sind dienstrechtliche Folgen möglich (hier: schulfeste Stelle)."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zur Rechtslage 2023/24. § 221 BDG wurde nur über das Zitat in der Entscheidung gelesen, die Norm selbst nicht geöffnet (nicht geprüft).",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Wer Schülerinnen, Schüler und Kolleginnen herabsetzt, riskiert auch seine feste Stelle."
+    },
+    {
+     "id": "F4",
+     "titel": "Labormäntel mit Aufschlag verkauft: Vermengung mit Gewinnstreben",
+     "sachverhalt_kurz": "Ein Lehrer, der seit 1975 an einer Schule u. a. chemisches Labor unterrichtet, besorgt für die Schülerinnen und Schüler Labormäntel und gibt sie 2007 zu deutlich höheren Preisen weiter. Er wird wegen Verletzung von § 43 BDG zu einer Geldbuße von 800 Euro verurteilt und erhebt Beschwerde beim VwGH.",
+     "rechtsfrage": "Ist es eine Dienstpflichtverletzung, wenn ein Lehrer an Schülerinnen und Schülern verdient, auch wenn kein konkreter Schaden entsteht?",
+     "normen": [
+      {
+       "fundstelle": "§ 43 Abs 2 BDG 1979",
+       "wortlaut_auszug": "Die Beamtin oder der Beamte hat in ihrem oder seinem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      },
+      {
+       "fundstelle": "§ 56 Abs 3 BDG 1979",
+       "wortlaut_auszug": "Der Beamte hat seiner Dienstbehörde jede erwerbsmäßige Nebenbeschäftigung und jede Änderung einer solchen unverzüglich zu melden.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=56",
+       "fassung_stand": "gültig ab 01.01.2026 (BGBl. I Nr. 100/2025)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Verwaltungsgerichtshof (VwGH)",
+      "art": "Erkenntnis",
+      "datum": "15.10.2009",
+      "gz": "2009/09/0213",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2009090213_20091015X00",
+      "ergebnis": "Beschwerde als unbegründet abgewiesen; Geldbuße bestätigt.",
+      "kernaussage": "[B] Es kommt nicht darauf an, ob ein konkreter Schaden entstanden ist. [B] Der Lehrer hat unter Ausnützung seiner Stellung Einkünfte erzielt und dienstliche Aufgaben mit persönlichem Gewinnstreben vermengt. [B] Ob eine nicht gemeldete Nebenbeschäftigung vorlag, war nicht vorgeworfen und blieb offen.",
+      "zitate": [
+       {
+        "text": "Der Lehrer hat dadurch seine dienstlichen Aufgaben mit persönlichem Gewinnstreben vermengt.",
+        "quelle": "JWR_2009090213_20091015X01"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Erwerbsmäßige Nebenbeschäftigungen sind der Dienstbehörde zu melden (§ 56 Abs 3 BDG; für Vertragslehrpersonen über § 5 Abs 1 VBG; für Landeslehrpersonen § 40 LDG 1984).",
+      "[E] Keine Geschäfte mit Schülerinnen, Schülern oder Eltern; Sammelbestellungen nur zum Selbstkostenpreis und dokumentiert.",
+      "[B] Nachhilfe für eigene Schülerinnen und Schüler: nicht eigens geprüft."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zum BDG in der Fassung 2007–2009; § 43 BDG seit 10.10.2024 neu gefasst (ausdrücklich: Interessenkonflikte vermeiden), § 56 BDG seit 01.01.2026 (BGBl. I Nr. 100/2025).",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Eine Lehrkraft darf an ihren Schülerinnen und Schülern nichts verdienen."
+    },
+    {
+     "id": "F5",
+     "titel": "Wiener Volksschuldirektorin: Verjährung im Disziplinarverfahren",
+     "sachverhalt_kurz": "Gegen eine Volksschuldirektorin in Wien (Landeslehrerin) gibt es 2001 Beschwerden über ihre Amtsführung, die in Sitzungen im Stadtschulrat für Wien besprochen werden. Später wird ein Disziplinarverfahren mit zahlreichen Anschuldigungspunkten eingeleitet. Sie wendet Verjährung ein.",
+     "rechtsfrage": "Ab wann läuft bei Landeslehrpersonen in Wien die sechsmonatige Verjährungsfrist für Disziplinarverfahren?",
+     "normen": [
+      {
+       "fundstelle": "§ 29 Abs 2 LDG 1984",
+       "wortlaut_auszug": "Die Landeslehrperson hat in ihrem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008549&Paragraf=29",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Verwaltungsgerichtshof (VwGH)",
+      "art": "Erkenntnis",
+      "datum": "06.04.2005",
+      "gz": "2002/09/0017",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2002090017_20050406X00",
+      "ergebnis": "Bescheide teilweise wegen Rechtswidrigkeit des Inhalts aufgehoben (zahlreiche Anschuldigungspunkte), im Übrigen Beschwerde abgewiesen.",
+      "kernaussage": "[B] Der Stadtschulrat für Wien war als Dienstbehörde auch Disziplinarbehörde. [B] Die sechsmonatige Verjährungsfrist begann für jeden Anschuldigungspunkt mit der Kenntnis der Dienstpflichtverletzung durch den Stadtschulrat zu laufen.",
+      "zitate": [
+       {
+        "text": "Die sechsmonatige Verjährungsfrist im Sinne dieser Gesetzesstelle begann im vorliegenden Fall daher - hinsichtlich jedes einzelnen Anschuldigungspunktes - ab dem Zeitpunkt der Kenntnisnahme der Dienstpflichtverletzung durch den Stadtschulrat für Wien zu laufen",
+        "quelle": "JWR_2002090017_20050406X01"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Für Landeslehrpersonen (z. B. Volks- und Mittelschulen in Wien) gilt das LDG 1984, nicht das BDG (F5).",
+      "[E] Direktion: Vorwürfe nicht „sammeln“, sondern zeitnah an die Dienstbehörde weitergeben.",
+      "[B] Heute ist in Wien die Bildungsdirektion für Wien zuständig; die heutige Verjährungsregel im LDG 1984 wurde nicht geprüft."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zum LDG 1984 und LDHG 1978 in der Fassung 2001–2005; Stadtschulrat für Wien inzwischen durch die Bildungsdirektion für Wien ersetzt. Heutige Fristen und Zuständigkeiten im Disziplinarrecht der Landeslehrpersonen: nicht geprüft.",
+     "wien": true,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Disziplinarverfahren haben Fristen; sie laufen ab, sobald die Dienstbehörde Bescheid weiß."
+    },
+    {
+     "id": "F6",
+     "titel": "Meinungsfreiheit eines Beamten: Grenze Treuepflicht (Vergleich, kein Lehrer)",
+     "sachverhalt_kurz": "Ein Bundesbeamter (Prüfreferent der Volksanwaltschaft, kein Lehrer) veröffentlicht 2012 in einer Zeitschrift einen Artikel mit scharfen Äußerungen gegen Staat und Regierung. Er wird disziplinär entlassen und beruft sich auf die Meinungsfreiheit (Art 10 EMRK).",
+     "rechtsfrage": "Wie weit schützt Art 10 EMRK öffentlich Bedienstete bei Meinungsäußerungen außer Dienst?",
+     "normen": [
+      {
+       "fundstelle": "§ 43 Abs 2 BDG 1979",
+       "wortlaut_auszug": "Die Beamtin oder der Beamte hat in ihrem oder seinem gesamten Verhalten darauf Bedacht zu nehmen, dass das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erhalten bleibt.",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008470&Paragraf=43",
+       "fassung_stand": "gültig ab 10.10.2024 (BGBl. I Nr. 143/2024)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Verwaltungsgerichtshof (VwGH)",
+      "art": "Erkenntnis",
+      "datum": "03.10.2013",
+      "gz": "2013/09/0077",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2013090077_20131003X00",
+      "ergebnis": "Beschwerde als unbegründet abgewiesen; Entlassung bestätigt.",
+      "kernaussage": "[B] Die Behörde muss prüfen, ob die Disziplinarstrafe nach Art 10 Abs 2 EMRK verhältnismäßig und in einer demokratischen Gesellschaft notwendig ist. [B] Der VwGH grenzt den Fall vom EGMR-Urteil Vogt (Lehrerin) ab: Dort gab es keine verfassungsfeindlichen Äußerungen, hier schon.",
+      "zitate": [
+       {
+        "text": "Im Urteil des EGMR vom 26. September 1995, Vogt, Zl. 7/1994/454/535, wurde die Entlassung einer Lehrerin wegen ihrer Mitgliedschaft zur DKP zwar als Verletzung der Art. 10 und 11 MRK gewertet, jedoch zugleich betont, dass diese Lehrerin weder gegenüber Schülern im Dienst noch außer Dienst verfassungsfeindliche Äußerungen gemacht oder eine verfassungsfeindliche Haltung eingenommen habe.",
+        "quelle": "JWR_2013090077_20131003X10"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Meinungsfreiheit gilt auch für Lehrkräfte; Einschränkungen müssen verhältnismäßig sein (Art 10 Abs 2 EMRK, F6).",
+      "[E] In sozialen Medien zwischen privater Meinung und Funktion als Lehrkraft trennen; keine Angaben über Schülerinnen, Schüler oder Interna.",
+      "[B] Eine RIS-Entscheidung zu Postings einer Lehrkraft und Art 10 EMRK wurde in dieser Recherche nicht gefunden."
+     ],
+     "rechtsstand_vergleich": "Entscheidung zum BDG in der Fassung 2012/13; kein Lehrer, nur Vergleich. EGMR Vogt nur nach dem Zitat im VwGH-Rechtssatz (EGMR-Urteil selbst nicht geöffnet).",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Auch Beamte dürfen ihre Meinung sagen, aber nicht ohne Grenzen."
+    },
+    {
+     "id": "F7",
+     "titel": "Lehrerin persönlich geklagt: Schutz durch die Amtshaftung",
+     "sachverhalt_kurz": "Nach einem Vorfall am letzten Schultag schreibt eine Lehrerin im Auftrag der Direktorin eine Meldung über den Schulwart an die Gemeinde. Der Schulwart klagt die Lehrerin persönlich auf Unterlassung und Widerruf nach § 1330 ABGB.",
+     "rechtsfrage": "Kann eine Lehrerin für ein dienstliches Schreiben persönlich vor dem Zivilgericht geklagt werden?",
+     "normen": [
+      {
+       "fundstelle": "§ 1 Abs 1 AHG",
+       "wortlaut_auszug": "Der Bund, die Länder, die Gemeinden, sonstige Körperschaften des öffentlichen Rechts und die Träger der Sozialversicherung",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000227&Paragraf=1",
+       "fassung_stand": "gültig ab 01.03.2013"
+      },
+      {
+       "fundstelle": "§ 9 Abs 5 AHG",
+       "wortlaut_auszug": "Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes zugefügt hat, gegen das Organ im ordentlichen Rechtsweg [...]",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000227&Paragraf=9",
+       "fassung_stand": "gültig ab 01.03.1993"
+      },
+      {
+       "fundstelle": "§ 51 Abs 3 SchUG",
+       "wortlaut_auszug": "Der Lehrer hat nach der jeweiligen Diensteinteilung die Schüler in der Schule auch 15 Minuten vor Beginn des Unterrichtes, in den Unterrichtspausen",
+       "ris_link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=51",
+       "fassung_stand": "gültig ab 08.01.2021 (BGBl. I Nr. 19/2021)"
+      }
+     ],
+     "entscheidung": {
+      "gericht": "Oberster Gerichtshof (OGH)",
+      "art": "Beschluss",
+      "datum": "04.11.2026",
+      "gz": "1 Ob 126/26z",
+      "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261104_OGH0002_0010OB00126_26Z0000_000",
+      "ergebnis": "Außerordentlicher Revisionsrekurs zurückgewiesen; die Klage bleibt wegen Unzulässigkeit des Rechtswegs zurückgewiesen.",
+      "kernaussage": "[B] Die Lehrerin handelte in ihrer Funktion und im Auftrag der Schulleiterin; das Schreiben stand in engem Zusammenhang mit ihrer hoheitlichen Aufgabe. [B] Gegen das Organ selbst ist der Rechtsweg dann unzulässig; es haftet der Rechtsträger nach dem AHG.",
+      "zitate": [
+       {
+        "text": "Die Beklagte hat das an den Bürgermeister gerichtete Schreiben nach Inhalt und äußerem Erscheinungsbild nicht als Privatperson, sondern eindeutig in ihrer Funktion als Lehrerin, der auch die Gefahrenabwehr ihren Schülern gegenüber oblag, verfasst.",
+        "quelle": "JJT_20261104_OGH0002_0010OB00126_26Z0000_000"
+       }
+      ],
+      "zitat_gesichert": true
+     },
+     "praxis_lehre": [
+      "[B] Wer im Unterricht und in der Aufsicht hoheitlich handelt, kann dafür grundsätzlich nicht persönlich geklagt werden (§ 9 Abs 5 AHG; F7, siehe auch Kapitel 8).",
+      "[E] Dienstliche Meldungen sachlich formulieren und den Auftrag der Schulleitung festhalten.",
+      "[B] Ein Rückgriff des Rechtsträgers bei Vorsatz oder grober Fahrlässigkeit ist möglich (Organhaftpflichtgesetz bzw. § 3 AHG; hier nicht eigens geprüft)."
+     ],
+     "rechtsstand_vergleich": "Aktuelle Entscheidung (04.11.2026); dieselbe Entscheidung wird in Kapitel 8 unter dem Blickwinkel der Aufsicht behandelt.",
+     "wien": false,
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung in Dienstrechtsfragen. Die Entscheidung betrifft einen Einzelfall; im eigenen Fall zählen die konkreten Umstände und die dann geltende Fassung.",
+     "kernaussage_einfach": "Für dienstliche Schreiben haftet der Staat, nicht die Lehrerin persönlich."
+    }
+   ],
+   "checkliste_pflicht": [
+    {
+     "bereich": "Lehrkraft",
+     "punkte": [
+      "Unterricht sorgfältig vorbereiten und nach Lehrplan erteilen (§ 17 Abs 1, § 51 Abs 1 SchUG; § 211 BDG).",
+      "Aufsicht nach Diensteinteilung wahrnehmen (§ 51 Abs 3 SchUG; Kapitel 8).",
+      "Erforderliche Fort- und Weiterbildungsangebote besuchen (§ 51 Abs 2 SchUG).",
+      "Erwerbsmäßige Nebenbeschäftigung unverzüglich der Dienstbehörde melden (§ 56 Abs 3 BDG).",
+      "Bedenken gegen eine Weisung dem Vorgesetzten mitteilen; ablehnen nur bei Unzuständigkeit oder Strafrechtsverstoß (§ 44 BDG).",
+      "Tatsachen aus der amtlichen Tätigkeit geheim halten, soweit § 46 BDG bzw. § 33 LDG es verlangt."
+     ]
+    },
+    {
+     "bereich": "Direktion",
+     "punkte": [
+      "Weisungen nach Remonstration schriftlich erteilen, sonst gelten sie als zurückgezogen (§ 44 Abs 3 BDG).",
+      "Diensteinteilung für die Aufsicht festlegen (§ 51 Abs 3 SchUG).",
+      "Verdacht auf Dienstpflichtverletzung an die Dienstbehörde melden (F2, F5; Meldeweg im Einzelnen nicht geprüft).",
+      "Vertrauen der Allgemeinheit und Interessenkonflikte auch bei eigener Amtsführung beachten (§ 43 Abs 2 BDG)."
+     ]
+    }
+   ],
+   "checkliste_empfehlung": [
+    {
+     "bereich": "Lehrkraft",
+     "punkte": [
+      "Privat und dienstlich in sozialen Medien trennen; keine Kontakte zu Fotos von Schülerinnen und Schülern (F2).",
+      "Keine Geschäfte mit Schülerinnen, Schülern oder Eltern (F4).",
+      "Remonstration schriftlich und sachlich, mit Datum.",
+      "Bei Klagen oder Drohungen wegen dienstlichen Handelns sofort die Direktion informieren (F7)."
+     ]
+    },
+    {
+     "bereich": "Direktion",
+     "punkte": [
+      "Hinweise von Schülerinnen und Schülern sofort und wörtlich dokumentieren (F2).",
+      "Verhaltensregeln für Körperkontakt und Kommunikation im Kollegium besprechen (F1, F3).",
+      "Neue Kolleginnen und Kollegen auf Melde- und Geheimhaltungspflichten hinweisen."
+     ]
+    }
+   ],
+   "checkliste": [
+    {
+     "bereich": "Lehrkraft",
+     "punkte": [
+      "Unterricht sorgfältig vorbereiten und nach Lehrplan erteilen (§ 17 Abs 1, § 51 Abs 1 SchUG; § 211 BDG).",
+      "Aufsicht nach Diensteinteilung wahrnehmen (§ 51 Abs 3 SchUG; Kapitel 8).",
+      "Erforderliche Fort- und Weiterbildungsangebote besuchen (§ 51 Abs 2 SchUG).",
+      "Erwerbsmäßige Nebenbeschäftigung unverzüglich der Dienstbehörde melden (§ 56 Abs 3 BDG).",
+      "Bedenken gegen eine Weisung dem Vorgesetzten mitteilen; ablehnen nur bei Unzuständigkeit oder Strafrechtsverstoß (§ 44 BDG).",
+      "Tatsachen aus der amtlichen Tätigkeit geheim halten, soweit § 46 BDG bzw. § 33 LDG es verlangt."
+     ]
+    },
+    {
+     "bereich": "Direktion",
+     "punkte": [
+      "Weisungen nach Remonstration schriftlich erteilen, sonst gelten sie als zurückgezogen (§ 44 Abs 3 BDG).",
+      "Diensteinteilung für die Aufsicht festlegen (§ 51 Abs 3 SchUG).",
+      "Verdacht auf Dienstpflichtverletzung an die Dienstbehörde melden (F2, F5; Meldeweg im Einzelnen nicht geprüft).",
+      "Vertrauen der Allgemeinheit und Interessenkonflikte auch bei eigener Amtsführung beachten (§ 43 Abs 2 BDG)."
+     ]
+    },
+    {
+     "bereich": "Lehrkraft",
+     "punkte": [
+      "Privat und dienstlich in sozialen Medien trennen; keine Kontakte zu Fotos von Schülerinnen und Schülern (F2).",
+      "Keine Geschäfte mit Schülerinnen, Schülern oder Eltern (F4).",
+      "Remonstration schriftlich und sachlich, mit Datum.",
+      "Bei Klagen oder Drohungen wegen dienstlichen Handelns sofort die Direktion informieren (F7)."
+     ]
+    },
+    {
+     "bereich": "Direktion",
+     "punkte": [
+      "Hinweise von Schülerinnen und Schülern sofort und wörtlich dokumentieren (F2).",
+      "Verhaltensregeln für Körperkontakt und Kommunikation im Kollegium besprechen (F1, F3).",
+      "Neue Kolleginnen und Kollegen auf Melde- und Geheimhaltungspflichten hinweisen."
+     ]
+    }
+   ],
+   "abgrenzung_rechtsberatung": [
+    "Dieses Kapitel gibt allgemeine Information über Normen und Entscheidungen zum Rechtsstand 12.12.2026. Es beurteilt keinen konkreten Fall und ist keine Rechtsberatung in Dienstrechtsfragen.",
+    "In dienstrechtlichen Fragen beraten die Personalvertretung und die Gewerkschaft ihre Mitglieder bzw. die Bediensteten; Kontaktdaten werden hier bewusst nicht angeführt.",
+    "Im Einzelfall entscheiden Dienstbehörde, Disziplinarbehörde und Gerichte; maßgeblich sind die konkreten Umstände und die dann geltende Fassung.",
+    "Schulpsychologie: Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+   ],
+   "disclaimer_allgemein": "Dieses Kapitel ist allgemeine Information zum Rechtsstand 12.12.2026. Es ersetzt keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Schulpsychologie",
+     "beschreibung": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung.",
+     "link": "https://www.schulpsychologie.at/",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Bildungsdirektion für Wien",
+     "beschreibung": "Website der Bildungsdirektion; erste Ansprechstelle ist die Schulleitung.",
+     "link": "https://www.bildung-wien.gv.at/",
+     "geprueft_am": "12.12.2026"
+    }
+   ],
+   "glossar": [
+    {
+     "begriff": "Dienstbehörde",
+     "erklaerung": "Behörde, die über das Dienstverhältnis entscheidet (z. B. Bildungsdirektion)."
+    },
+    {
+     "begriff": "Dienstpflichtverletzung",
+     "erklaerung": "Schuldhafter Verstoß gegen Dienstpflichten; Grundlage für Disziplinarstrafen (§ 91 BDG)."
+    },
+    {
+     "begriff": "Disziplinarstrafe",
+     "erklaerung": "Verweis, Geldbuße, Geldstrafe oder Entlassung (§ 92 BDG)."
+    },
+    {
+     "begriff": "Suspendierung",
+     "erklaerung": "Vorläufige Enthebung vom Dienst bei begründetem Verdacht; keine Strafe (§ 112 BDG)."
+    },
+    {
+     "begriff": "Remonstration",
+     "erklaerung": "Mitteilung von Bedenken gegen eine Weisung; der Vorgesetzte muss dann schriftlich anweisen (§ 44 Abs 3 BDG)."
+    },
+    {
+     "begriff": "Geheimhaltungspflicht",
+     "erklaerung": "Pflicht, amtlich bekannte Tatsachen geheim zu halten, soweit das Gesetz es verlangt (§ 46 BDG); früher „Amtsverschwiegenheit“."
+    },
+    {
+     "begriff": "Nebenbeschäftigung",
+     "erklaerung": "Tätigkeit neben dem Dienst; erwerbsmäßige ist zu melden (§ 56 BDG)."
+    },
+    {
+     "begriff": "Entlohnungsschema pd",
+     "erklaerung": "Gehaltsschema für Vertragslehrpersonen im pädagogischen Dienst (§ 38 VBG)."
+    },
+    {
+     "begriff": "Schulfeste Stelle",
+     "erklaerung": "Einer bestimmten Schule zugeordnete Planstelle; Rechte daraus können disziplinär verloren gehen (F3)."
+    },
+    {
+     "begriff": "Amtshaftung",
+     "erklaerung": "Der Rechtsträger haftet für Schäden aus hoheitlichem Handeln; das Organ nicht persönlich (§ 1, § 9 Abs 5 AHG)."
+    }
+   ],
+   "offene_punkte": [
+    "Kapitelnummer: 7, weil Konzept v3 Kapitel 7 „Dienstrecht“ (Dienstpflichten, Vertrags- und Landeslehrpersonen, Pädagogendienstrecht, Disziplinarrecht) vorsieht; der Titel wurde an den Auftrag angepasst.",
+    "Art 20 B-VG enthält seit 01.09.2025 keine Amtsverschwiegenheit mehr (BGBl. I Nr. 5/2024); im Kapitel deshalb Geheimhaltung nach § 46 BDG, § 33 LDG und Art 22a B-VG. § 5 VBG regelt die Nebenbeschäftigung nicht selbst, sondern verweist auf §§ 55 bis 59 BDG.",
+    "Kein Rundschreiben des Ministeriums zu Dienstpflichten, sozialen Medien oder Nebenbeschäftigung geöffnet (nicht geprüft); Abschnitt bleibt leer.",
+    "Datenschutz (DSGVO, „Schulunterrichts-Datenschutz“) nur als Verweis auf Kapitel 11; keine Norm dazu in diesem Kapitel geprüft.",
+    "Keine RIS-Entscheidung zu Postings einer Lehrkraft und Art 10 EMRK gefunden; F6 betrifft einen Beamten der Volksanwaltschaft (Vergleich).",
+    "Schutz vor Gewalt (z. B. Strafrecht, Fürsorgepflicht des Dienstgebers), Personalvertretungsgesetz, LVG, Disziplinarzuständigkeit für Landeslehrpersonen heute und § 221 BDG: nicht geprüft.",
+    "Wien-Bezug nur bei F5 (2005); F1–F3 betreffen Salzburg, nicht belegtes Bundesland bzw. Niederösterreich. F7 ist auch in Kapitel 8 enthalten."
+   ],
+   "glossar_einfach": [
+    {
+     "begriff": "Dienstbehörde",
+     "erklaerung_einfach": "Die Stelle, die für Lehrkräfte wie ein Chef im Hintergrund zuständig ist."
+    },
+    {
+     "begriff": "Dienstpflichtverletzung",
+     "erklaerung_einfach": "Eine Lehrkraft hält sich nicht an ihre Pflichten."
+    },
+    {
+     "begriff": "Disziplinarstrafe",
+     "erklaerung_einfach": "Eine Strafe im Dienst, von der Rüge bis zur Kündigung."
+    },
+    {
+     "begriff": "Suspendierung",
+     "erklaerung_einfach": "Die Lehrkraft darf vorläufig nicht arbeiten, bis alles geklärt ist."
+    },
+    {
+     "begriff": "Remonstration",
+     "erklaerung_einfach": "Die Lehrkraft sagt: „Ich halte diese Anweisung für falsch.“"
+    },
+    {
+     "begriff": "Geheimhaltungspflicht",
+     "erklaerung_einfach": "Was eine Lehrkraft im Dienst erfährt, darf sie nicht einfach weitererzählen."
+    },
+    {
+     "begriff": "Nebenbeschäftigung",
+     "erklaerung_einfach": "Ein zweiter Job neben der Schule."
+    },
+    {
+     "begriff": "Entlohnungsschema pd",
+     "erklaerung_einfach": "Das neue Gehaltssystem für Lehrkräfte."
+    },
+    {
+     "begriff": "Schulfeste Stelle",
+     "erklaerung_einfach": "Ein fester Platz an einer bestimmten Schule."
+    },
+    {
+     "begriff": "Amtshaftung",
+     "erklaerung_einfach": "Für Fehler im Dienst zahlt der Staat, nicht die Lehrkraft persönlich."
+    }
+   ],
+   "checkliste_schueler": [
+    {
+     "bereich": "Was Lehrkräfte müssen",
+     "punkte": [
+      "Unterricht vorbereiten und halten.",
+      "Euch beaufsichtigen.",
+      "Vertrauliches nicht weitererzählen."
+     ]
+    },
+    {
+     "bereich": "Wenn etwas nicht passt",
+     "punkte": [
+      "Zuerst mit der Lehrkraft oder dem Klassenvorstand reden.",
+      "Dann mit der Direktion.",
+      "Bei Sorgen: Schulpsychologie (keine Rechtsberatung)."
+     ]
+    }
+   ],
+   "zielgruppe_schueler": "Schülerinnen und Schüler ab 14 sowie Eltern; Fachsprache wo nötig erklärt",
+   "version_schueler": "final_app (Basis: Kapitel 7 final; alle Fälle F1–F7 mit kernaussage_einfach)",
+   "dateien": {
+    "docx": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.docx",
+    "pdf": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.pdf",
+    "json": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht."
+  }
+ },
+ {
   "id": "k8",
   "quelle": "Kap8_Aufsicht_Haftung_2026-12-12_final_v2_app.json",
   "daten": {
@@ -6333,7 +7019,7 @@ function nrTeile(n){return String(n||'').split('.').map(function(x){var v=parseI
 function nrVergleich(a,b){var x=nrTeile(kapNr(a)),y=nrTeile(kapNr(b));for(var i=0;i<Math.max(x.length,y.length);i++){var p=i<x.length?x[i]:-1,q=i<y.length?y[i]:-1;if(p==null)p=9999;if(q==null)q=9999;if(p!==q)return p-q}return 0}
 function listeSortiert(){return LISTE.slice().sort(function(a,b){return nrVergleich(a.id,b.id)})}
 function kapitelWahl(){var ids=D.kapitelListe.map(function(k){return k.id});LISTE.forEach(function(L){if(ids.indexOf(L.id)<0)ids.push(L.id)});return ids.map(kapInfo).sort(function(a,b){return nrVergleich(a.id,b.id)})}
-function themenVon(id){if(id==='lb')return D.themen;var t=D['themen'+id.toUpperCase()];if(t)return t;var kd=kapDaten(id);return kd?[{id:'alle',icon:'⚖️',kachel:'Welche Entscheidungen gibt es?',kurz:'Alle Fälle dieses Kapitels',faelle:kd.faelle.map(function(f){return f.id}),weiter:[]}]:[]}
+function themenVon(id){if(id==='lb')return D.themen;var ki=kapInfo(id);if(ki&&ki.direkt)return [];var t=D['themen'+id.toUpperCase()];if(t)return t;var kd=kapDaten(id);return kd?[{id:'alle',icon:'⚖️',kachel:'Welche Entscheidungen gibt es?',kurz:'Alle Fälle dieses Kapitels',faelle:kd.faelle.map(function(f){return f.id}),weiter:[]}]:[]}
 function P(pfad){return '#k/'+KAP+'/'+pfad}
 function kp(){return '#k/'+KAP}
 var SP=LernBasisV2.speicher('schulrecht');
@@ -6437,7 +7123,7 @@ function startSeite(){
       var kd=kapDaten(k.id);
       return el('li',null,el('a',{'class':'kachel',href:'#k/'+k.id},
         el('span',{'class':'sym','aria-hidden':'true',text:k.icon}),
-        el('span',null,el('b',{text:kapLabel(k.id,k.titel)}),el('span',{'class':'kurz',text:k.kurz}))));
+        el('span',null,el('b',{text:kapLabel(k.id,k.titel)}),k.fuer?el('span',{'class':'chips'},chip(k.fuer)):null,el('span',{'class':'kurz',text:k.kurz}))));
     })),
     el('h2',{text:'Außerdem'}),
     el('ul',{'class':'kacheln'},[['#beratung','🤝','Hier bekommst du Hilfe'],['#ueber','ℹ️','Info zu dieser Seite']].map(function(k){return el('li',null,el('a',{'class':'kachel klein',href:k[0].charAt(0)==='#'?k[0]:P(k[0])},el('span',{'class':'sym','aria-hidden':'true',text:k[1]}),el('span',null,el('b',{text:k[2]}))))})),
@@ -6446,6 +7132,20 @@ function startSeite(){
   ];
 }
 
+/* Fälle, die in einem anderen Kapitel schon stehen: nur Link dorthin, kein eigener Fall, nicht mitgezählt. */
+var QUER={'k7':{'F7':{kap:'k8',fall:'F8'}}};
+function quer(id){return (QUER[KAP]||{})[id]||null}
+function eigeneFaelle(){return K.faelle.filter(function(f){return !quer(f.id)})}
+function querKarte(f){
+  var q=quer(f.id), ziel=kapDaten(q.kap), zf=null;
+  (ziel&&ziel.faelle||[]).forEach(function(x){if(x.id===q.fall)zf=x});
+  return el('div',{'class':'norm querkarte'},
+    el('p',null,el('b',{text:'Fall '+f.id+': '}),txt(f.titel)),
+    el('p',{'class':'klein'},txt(f.entscheidung.gericht+', '+f.entscheidung.art+' vom '+f.entscheidung.datum+', GZ '+f.entscheidung.gz)),
+    el('p',null,'Dieser Fall steht schon in '+kapLabel(q.kap,ziel?ziel.kapitel:'')+(zf?' als Fall '+zf.id+': '+zf.titel:'')+'.'),
+    el('a',{'class':'lb-btn zweit',href:'#k/'+q.kap+'/fall/'+q.fall,text:'Zum Fall in '+kapLabel(q.kap,ziel?ziel.kapitel:'')}));
+}
+function fallEintrag(f){return quer(f.id)?querKarte(f):fallKarte(f)}
 function kapitelSeite(){
   var kl=[['entscheidungen','⚖️','Echte Entscheidungen von Gerichten']];
   if(K.rechtsweg)kl.push(['weg','🧭','Der Weg bei einem Widerspruch']);
@@ -6454,14 +7154,17 @@ function kapitelSeite(){
   kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅','Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
   return [
     zurueck('#start','← Alle Kapitel'),
-    el('h1',{text:'Was ist los?'}),
+    el('h1',{text:kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
     el('p',{'class':'lead'},el('b',{text:kapLabel(KAP,K.kapitel)})),
-    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
-    el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
+    kapInfo(KAP).fuer?el('p',{'class':'chips'},chip(kapInfo(KAP).fuer)):null,
+    kapInfo(KAP).direkt?el('p',{'class':'lead',text:'Hier stehen die Fälle und Inhalte dieses Kapitels.'}):    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
+    kapInfo(KAP).direkt?null:el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
       return el('li',null,el('a',{'class':'kachel',href:P('t/'+t.id)},
         el('span',{'class':'sym','aria-hidden':'true',text:t.icon}),
         el('span',null,el('b',{text:t.kachel}),el('span',{'class':'kurz',text:t.kurz}))));
     })),
+    kapInfo(KAP).direkt?el('h2',null,eigeneFaelle().length+' Entscheidungen ',chip('Quelle: Entscheidung')):null,
+    kapInfo(KAP).direkt?K.faelle.map(fallEintrag):null,
     el('h2',{text:'Außerdem'}),
     el('ul',{'class':'kacheln'},kl.map(function(k){return el('li',null,el('a',{'class':'kachel klein',href:k[0].charAt(0)==='#'?k[0]:P(k[0])},el('span',{'class':'sym','aria-hidden':'true',text:k[1]}),el('span',null,el('b',{text:k[2]}))))})),
     p(D.meta.hinweisLang,'lead klein'),
@@ -6513,13 +7216,14 @@ function entscheidungenSeite(){
   var out=[zurueck(),el('h1',{text:ei.titel}),p(ei.untertitel,'lead')];
   ei.text.forEach(function(x){out.push(pK(x))});
   out.push(stand(ei.rechtsstand));
-  out.push(el('h2',null,K.faelle.length+' Entscheidungen ',chip('Quelle: Entscheidung')));
-  K.faelle.forEach(function(f){out.push(fallKarte(f))});
+  out.push(el('h2',null,eigeneFaelle().length+' Entscheidungen ',chip('Quelle: Entscheidung')));
+  K.faelle.forEach(function(f){out.push(fallEintrag(f))});
   out.push(fussblock());
   return out;
 }
 
 function fallSeite(f){
+  if(quer(f.id))return [zurueck(P('entscheidungen'),'← Alle Entscheidungen'),el('h1',{text:f.titel}),querKarte(f),fussblock()];
   var e=f.entscheidung, themen=themenVon(KAP).filter(function(t){return (t.faelle&&t.faelle.indexOf(f.id)>=0)||(t.faelleNichtGeht&&t.faelleNichtGeht.indexOf(f.id)>=0)});
   var out=[zurueck(P('entscheidungen'),'← Alle Entscheidungen'),
     el('h1',{text:fallTitel(f,(KAP==='lb'&&f.id==='F7')?{'F7':'weiterer Rechtsweg'}:null)}),
