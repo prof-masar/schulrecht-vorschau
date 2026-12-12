@@ -7133,6 +7133,9 @@ function startSeite(){
 }
 
 /* Fälle, die in einem anderen Kapitel schon stehen: nur Link dorthin, kein eigener Fall, nicht mitgezählt. */
+/* Vorgaben für die Anzeige einzelner Kapitel, unabhängig vom JSON: Zielgruppe und ob die Schüler-Checkliste gezeigt wird. */
+var ANZEIGE={k7:{zielgruppe:'Lehrkräfte und Direktion',ohneSchuelerCheckliste:true}};
+function anzeige(id){return ANZEIGE[id]||{}}
 var QUER={'k7':{'F7':{kap:'k8',fall:'F8'}}};
 function quer(id){return (QUER[KAP]||{})[id]||null}
 function eigeneFaelle(){return K.faelle.filter(function(f){return !quer(f.id)})}
@@ -7151,7 +7154,7 @@ function kapitelSeite(){
   if(K.rechtsweg)kl.push(['weg','🧭','Der Weg bei einem Widerspruch']);
   if(KAP==='lb')kl.push(['fristen','📅','Alle Fristen auf einen Blick']);
   if(K.diskussion&&K.diskussion.length)kl.push(['medien','📰','Aktuelle Diskussion in den Medien']);
-  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅','Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
+  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
   return [
     zurueck('#start','← Alle Kapitel'),
     el('h1',{text:kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
@@ -7342,9 +7345,10 @@ function normenSeite(){
 }
 
 function checkSeite(){
-  var out=[zurueck(),el('h1',{text:'Checkliste für Schülerinnen, Schüler und Eltern'}),
-    el('p',{'class':'lead',text:'Diese Liste zeigt allgemein, worauf du achten kannst. Sie sagt nicht, was in deinem eigenen Fall gilt.'})];
-  K.checkliste_schueler.forEach(function(c){out.push(el('h2',{text:c.bereich}));out.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]\.?\s*$/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})))});
+  var ohne=anzeige(KAP).ohneSchuelerCheckliste;
+  var out=[zurueck(),el('h1',{text:ohne?'Checkliste für '+(anzeige(KAP).zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'}),
+    el('p',{'class':'lead',text:ohne?'Diese Liste zeigt allgemein, was zu beachten ist. Sie sagt nicht, was in einem einzelnen Fall gilt.':'Diese Liste zeigt allgemein, worauf du achten kannst. Sie sagt nicht, was in deinem eigenen Fall gilt.'})];
+  if(!ohne)K.checkliste_schueler.forEach(function(c){out.push(el('h2',{text:c.bereich}));out.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]\.?\s*$/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})))});
   if(K.checkliste_pflicht||K.checkliste_empfehlung){
     [['checkliste_pflicht','Checkliste: Was Pflicht ist (für Eltern und Lehrkräfte)','Gesetz/Judikatur'],['checkliste_empfehlung','Checkliste: Was empfohlen ist (für Eltern und Lehrkräfte)','Empfehlung']].forEach(function(v){
       if(!K[v[0]])return;
@@ -7429,7 +7433,7 @@ function ueberSeite(){
     el('h2',{text:'Stand der Kapitel'}),
     listeSortiert().map(function(L){var C=L.daten;var o=[el('h3',{text:kapLabel(L.id,C.kapitel)}),
       el('ul',{'class':'paragraphen'},[
-      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),el('li',null,'Version der Schülerfassung: '+C.version_schueler),el('li',null,'Zielgruppe der Schülerfassung: '+C.zielgruppe_schueler),el('li',null,'Autor: '+C.autor),el('li',null,'Rechtsstand: '+C.rechtsstand_datum),el('li',null,el('b',{text:'Status: '}),txt(C.status))].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
+      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),el('li',null,'Version der Schülerfassung: '+C.version_schueler),el('li',null,'Zielgruppe'+(anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe_schueler)),el('li',null,'Autor: '+C.autor),el('li',null,'Rechtsstand: '+C.rechtsstand_datum),el('li',null,el('b',{text:'Status: '}),txt(C.status))].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
       if(C.offene_punkte){o.push(el('details',{'class':'ausg fach'},el('summary',{text:'Offene Punkte: '+(kapNr(L.id)?'Kapitel '+kapNr(L.id):'')}),el('ul',{'class':'paragraphen'},C.offene_punkte.map(function(x){return el('li',null,txt(x))}))))}
       return o}),
     el('h2',{text:'Was diese Seite nicht macht'}),
