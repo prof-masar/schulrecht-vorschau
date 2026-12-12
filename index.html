@@ -183,6 +183,14 @@ a.kapverweis::after{content:"";position:absolute;left:0;right:0;top:50%;height:4
 .entwurfband{margin:0;padding:.3rem .75rem;background:#fbeaea;color:#6b1d1d;border-bottom:2px solid #a33;font-size:.85rem;line-height:1.3;text-align:center;font-weight:600}
 .querkarte{border-left:6px solid #5b6b80}
 .querkarte .lb-btn{display:inline-flex;align-items:center;min-height:44px;margin:.3rem 0}
+/* Nicht rechtskräftig */
+.rkwarn{display:block;margin:.4rem 0;padding:.55rem .75rem;border:2px solid #9a3412;border-left-width:6px;border-radius:8px;background:#fff7ed;color:#7c2d12;font-weight:600}
+/* Entscheidungsbaum */
+button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
+.baumergebnis{margin:.6rem 0;padding:.6rem .8rem;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc}
+/* Länderunterschiede */
+.laenderbox{margin:1rem 0;padding:.6rem .9rem;border:1px solid #94a3b8;border-radius:8px;background:#f8fafc}
+.laenderbox h2{margin-top:.2rem;font-size:1.15rem}
 
 </style>
 </head>
@@ -1100,6 +1108,14 @@ window.SCHULRECHT = {
    "titel": "Erziehungsmittel, Suspendierung und Ausschluss",
    "kurz": "Wenn es Ärger gibt: Maßnahmen der Schule, Suspendierung und Ausschluss"
   }
+,
+  {
+   "id": "k11",
+   "icon": "🔒",
+   "titel": "Datenschutz im Schulalltag",
+   "kurz": "Fotos, Kameras, Programme, Löschen und Weitergeben von Daten",
+   "fuer": "Für Lehrkräfte"
+  }
  ],
  "themenK6": [
   {
@@ -1387,6 +1403,12 @@ window.SCHULRECHT = {
     "pause"
    ]
   }
+ ],
+ "themenK11": [
+  {"id": "fotos", "icon": "📷", "kachel": "Dürfen Lehrkräfte Kinder fotografieren oder Gänge mit Kameras überwachen?", "kurz": "Fotos und Videoüberwachung im Schulbetrieb", "faelle": ["F1", "F4"], "weiter": ["programme", "loeschen"]},
+  {"id": "programme", "icon": "💻", "kachel": "Wer ist verantwortlich, wenn die Schule ein Programm einsetzt?", "kurz": "Verantwortliche Stelle bei Programmen und Beschwerden", "faelle": ["F2", "F7"], "weiter": ["fotos", "loeschen"]},
+  {"id": "loeschen", "icon": "🗑️", "kachel": "Müssen Daten gelöscht werden, wenn Eltern das verlangen?", "kurz": "Löschung nach dem Ende der Schulpflicht oder nach der Abmeldung", "faelle": ["F3", "F8"], "weiter": ["weitergabe", "programme"]},
+  {"id": "weitergabe", "icon": "📤", "kachel": "Darf die Schule Daten weitergeben oder veröffentlichen?", "kurz": "Meldung an die Behörde und Angaben auf der Schulwebsite", "faelle": ["F5", "F6"], "weiter": ["loeschen", "fotos"]}
  ]
 };
 
@@ -4640,7 +4662,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
  },
  {
   "id": "k7",
-  "quelle": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final_app.json",
+  "quelle": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final_v2_app.json",
   "daten": {
    "kapitel": "Rechte und Pflichten der Lehrkraft",
    "kapitel_nr": 7,
@@ -5244,68 +5266,8 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     "Schutz vor Gewalt (z. B. Strafrecht, Fürsorgepflicht des Dienstgebers), Personalvertretungsgesetz, LVG, Disziplinarzuständigkeit für Landeslehrpersonen heute und § 221 BDG: nicht geprüft.",
     "Wien-Bezug nur bei F5 (2005); F1–F3 betreffen Salzburg, nicht belegtes Bundesland bzw. Niederösterreich. F7 ist auch in Kapitel 8 enthalten."
    ],
-   "glossar_einfach": [
-    {
-     "begriff": "Dienstbehörde",
-     "erklaerung_einfach": "Die Stelle, die für Lehrkräfte wie ein Chef im Hintergrund zuständig ist."
-    },
-    {
-     "begriff": "Dienstpflichtverletzung",
-     "erklaerung_einfach": "Eine Lehrkraft hält sich nicht an ihre Pflichten."
-    },
-    {
-     "begriff": "Disziplinarstrafe",
-     "erklaerung_einfach": "Eine Strafe im Dienst, von der Rüge bis zur Kündigung."
-    },
-    {
-     "begriff": "Suspendierung",
-     "erklaerung_einfach": "Die Lehrkraft darf vorläufig nicht arbeiten, bis alles geklärt ist."
-    },
-    {
-     "begriff": "Remonstration",
-     "erklaerung_einfach": "Die Lehrkraft sagt: „Ich halte diese Anweisung für falsch.“"
-    },
-    {
-     "begriff": "Geheimhaltungspflicht",
-     "erklaerung_einfach": "Was eine Lehrkraft im Dienst erfährt, darf sie nicht einfach weitererzählen."
-    },
-    {
-     "begriff": "Nebenbeschäftigung",
-     "erklaerung_einfach": "Ein zweiter Job neben der Schule."
-    },
-    {
-     "begriff": "Entlohnungsschema pd",
-     "erklaerung_einfach": "Das neue Gehaltssystem für Lehrkräfte."
-    },
-    {
-     "begriff": "Schulfeste Stelle",
-     "erklaerung_einfach": "Ein fester Platz an einer bestimmten Schule."
-    },
-    {
-     "begriff": "Amtshaftung",
-     "erklaerung_einfach": "Für Fehler im Dienst zahlt der Staat, nicht die Lehrkraft persönlich."
-    }
-   ],
-   "checkliste_schueler": [
-    {
-     "bereich": "Was Lehrkräfte müssen",
-     "punkte": [
-      "Unterricht vorbereiten und halten.",
-      "Euch beaufsichtigen.",
-      "Vertrauliches nicht weitererzählen."
-     ]
-    },
-    {
-     "bereich": "Wenn etwas nicht passt",
-     "punkte": [
-      "Zuerst mit der Lehrkraft oder dem Klassenvorstand reden.",
-      "Dann mit der Direktion.",
-      "Bei Sorgen: Schulpsychologie (keine Rechtsberatung)."
-     ]
-    }
-   ],
-   "zielgruppe_schueler": "Schülerinnen und Schüler ab 14 sowie Eltern; Fachsprache wo nötig erklärt",
-   "version_schueler": "final_app (Basis: Kapitel 7 final; alle Fälle F1–F7 mit kernaussage_einfach)",
+   "zielgruppe": "Lehrkräfte und Direktion",
+   "version_app": "final_v2 (Basis: Kapitel 7 final; Zielgruppe Lehrkräfte und Direktion; ohne Schüler-Checkliste und ohne Schüler-Glossar)",
    "dateien": {
     "docx": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.docx",
     "pdf": "Kap7_Rechte_Pflichten_Lehrkraft_2026-12-12_final.pdf",
@@ -6999,6 +6961,407 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    },
    "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht."
   }
+ },
+ {
+  "id": "k11",
+  "quelle": "Kap11_Datenschutz_2026-12-12_final_v3_app.json",
+  "daten": {
+   "kapitel": "11",
+   "titel": "Datenschutz im Schulalltag",
+   "untertitel": "DSGVO, Verantwortlichkeit, Bildungsdokumentation",
+   "rechtsstand": "12.12.2026",
+   "zielgruppe": "Lehrkräfte und Direktion",
+   "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS geöffnet); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "einleitung": [
+    "Schulen verarbeiten täglich personenbezogene Daten: Klassenbuch, Noten, Fotos, Lernplattformen, Meldungen an Behörden. Maßstab sind die DSGVO und das Grundrecht auf Datenschutz in § 1 DSG. [B]",
+    "Im öffentlichen Schulwesen handelt die Schule meist hoheitlich. Dann braucht jede Verarbeitung eine gesetzliche Grundlage; eine bloße Einwilligung der Eltern reicht in diesen Fällen nicht (DSB 22.06.2022, 2022-0.442.409). [B]",
+    "Wer datenschutzrechtlich verantwortlich ist, regelt § 4 BilDokG 2020: grundsätzlich die Schulleitung, für IT-Systeme auch Erhalter bzw. Ministerium. [B]"
+   ],
+   "merksaetze": [
+    "Erst die Rechtsgrundlage, dann die Verarbeitung: Gesetz (Art. 6 Abs. 1 lit. e DSGVO) statt Einwilligung, wenn die Schule hoheitlich handelt. [B]",
+    "Verantwortlich nach Art. 4 Z 7 DSGVO ist in der Regel die Schulleiterin bzw. der Schulleiter (§ 4 Abs. 1 Z 1 BilDokG 2020), nicht „die Schule“ und nicht automatisch die Bildungsdirektion. [B]",
+    "Nur so viele Daten wie nötig (Datenminimierung, Art. 5 Abs. 1 lit. c DSGVO), nur so lange wie nötig (Löschung). [B]",
+    "Private Handys, Messenger und Fotos „zur Sicherheit“ sind die häufigste Fehlerquelle im Alltag. [E]"
+   ],
+   "normen_ueberblick": [
+    {
+     "fundstelle": "§ 1 Abs. 2 DSG (Verfassungsbestimmung)",
+     "kurz": "Grundrecht auf Geheimhaltung; Eingriffe einer staatlichen Behörde nur auf Grund von Gesetzen, in der gelindesten Art.",
+     "link": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40139563/NOR40139563.html",
+     "wortlaut": "Soweit die Verwendung von personenbezogenen Daten nicht im lebenswichtigen Interesse des Betroffenen oder mit seiner Zustimmung erfolgt, sind Beschränkungen des Anspruchs auf Geheimhaltung nur zur Wahrung überwiegender berechtigter Interessen eines anderen zulässig, und zwar bei Eingriffen einer staatlichen Behörde nur auf Grund von Gesetzen, die aus den in Art. 8 Abs. 2 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, genannten Gründen notwendig sind. Derartige Gesetze dürfen die Verwendung von Daten, die ihrer Art nach besonders schutzwürdig sind, nur zur Wahrung wichtiger öffentlicher Interessen vorsehen und müssen gleichzeitig angemessene Garantien für den Schutz der Geheimhaltungsinteressen der Betroffenen festlegen. Auch im Falle zulässiger Beschränkungen darf der Eingriff in das Grundrecht jeweils nur in der gelindesten, zum Ziel führenden Art vorgenommen werden.",
+     "quelle": "norm_dsg1.txt"
+    },
+    {
+     "fundstelle": "Art. 4 Z 7, Art. 5, Art. 6 Abs. 1 lit. e, Art. 13, 15, 17 DSGVO",
+     "kurz": "Verantwortlicher; Grundsätze; Rechtmäßigkeit bei öffentlicher Aufgabe; Information, Auskunft, Löschung.",
+     "link": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+     "wortlaut": "e) die Verarbeitung ist für die Wahrnehmung einer Aufgabe erforderlich, die im öffentlichen Interesse liegt oder in Ausübung öffentlicher Gewalt erfolgt, die dem Verantwortlichen übertragen wurde;",
+     "quelle": "BVWGT_20260706_W254_2315674_1_00.txt",
+     "quelle_hinweis": "Wortlaut Art. 6 Abs. 1 lit. e DSGVO, wie im RIS-Entscheidungstext BVwG W254 2315674-1 wiedergegeben; Abruf bei EUR-Lex am 12.12.2026 lieferte nur Status 202 (nicht geprüft)."
+    },
+    {
+     "fundstelle": "§ 4 Abs. 1 BilDokG 2020",
+     "kurz": "Verantwortliche: Z 1 Schulleitung (Rechtmäßigkeit, organisatorische Datensicherheit, Betroffenenrechte); Z 2 Stelle/Erhalter für IT-Systeme; Z 3 Bildungsdirektion für Evidenzen zum häuslichen Unterricht; Z 4 Bildungsministerium u. a. für Gesamtevidenzen.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011451&Paragraf=4&FassungVom=2026-12-12",
+     "wortlaut": "Verantwortliche im Sinne des Art. 4 Z 7 DSGVO sind 1. die jeweilige Schulleiterin bzw. der jeweilige Schulleiter hinsichtlich a) der Rechtmäßigkeit der Verarbeitung personenbezogener Daten und Einhaltung der Grundsätze des Art. 5 DSGVO durch die Bildungseinrichtung,",
+     "quelle": "norm_bildok4.txt"
+    },
+    {
+     "fundstelle": "§ 77 SchUG",
+     "kurz": "Klassenbuch: Inhalt (Abs. 2), besondere Datenkategorien nur bei erheblichem öffentlichem Interesse, gesicherte Verwahrung, kein Zugriff Dritter (Abs. 3).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=77&FassungVom=2026-12-12",
+     "wortlaut": "Klassenbücher sind gesichert und vor dem Zugriff anderer Personen als dem an der Schule tätigen Lehr- und Verwaltungspersonal geschützt zu verwahren.",
+     "quelle": "norm_schug77.txt"
+    }
+   ],
+   "rollen": [
+    [
+     "Schulleiterin / Schulleiter",
+     "Rechtmäßigkeit, Grundsätze, organisatorische Datensicherheit, Rechte der Betroffenen",
+     "§ 4 Abs. 1 Z 1 BilDokG 2020 [B]"
+    ],
+    [
+     "Stelle/Erhalter, der über IT-Systeme entscheidet",
+     "Datensicherheit der IT-Systeme (z. B. Schulverwaltungssoftware, Hosting)",
+     "§ 4 Abs. 1 Z 2 BilDokG 2020 [B]"
+    ],
+    [
+     "Bildungsdirektion",
+     "Evidenzen zum häuslichen Unterricht schulpflichtiger Kinder",
+     "§ 4 Abs. 1 Z 3 BilDokG 2020 [B]"
+    ],
+    [
+     "Bildungsministerium",
+     "u. a. Gesamtevidenzen, Datenverbund der Schulen, Bildungsstammportal; vom Bund bereitgestellte IT-Dienste",
+     "§ 4 Abs. 1 Z 4 BilDokG 2020 [B]"
+    ],
+    [
+     "Lehrkraft",
+     "keine eigene Verantwortliche im Sinn des § 4; handelt für die Schulleitung, hält sich an deren Vorgaben",
+     "[E] aus § 4 BilDokG 2020 abgeleitet"
+    ]
+   ],
+   "faelle": [
+    {
+     "id": "F1",
+     "titel": "Foto beim Essen auf der Exkursion",
+     "app": "Dsk",
+     "ris_id": "DSBT_20220622_2022_0_442_409_00",
+     "gericht": "Datenschutzbehörde",
+     "art": "Bescheid",
+     "datum": "22.06.2022",
+     "gz": "2022-0.442.409",
+     "rechtskraft": "rechtskräftig (laut RIS)",
+     "sachverhalt_kurz": "Eine Volksschullehrerin fotografiert auf einer Exkursion einen Schüler beim Essen und schickt das Foto der Mutter, um deren Vorwurf zu entkräften, das Kind dürfe nicht essen.",
+     "rechtsfrage": "Durfte die Lehrerin das Foto anfertigen? Hilft eine Einverständniserklärung der Eltern?",
+     "ergebnis": "Teilweise stattgegeben: Das Anfertigen des Lichtbildes verletzte das Recht auf Geheimhaltung; im Übrigen abgewiesen.",
+     "kernaussage": "Die Exkursion ist Schulveranstaltung und gehört zur Aufsicht und Erziehungsarbeit, also zum hoheitlichen Bereich. Dafür braucht es eine ausreichend bestimmte gesetzliche Grundlage; auf eine Zustimmungserklärung kam es nicht an. [B]",
+     "zitate": [
+      {
+       "text": "Bei einer Schulexkursion handelt es sich um eine Schulveranstaltung iSd. § 13 SchUG iVm. § 1 Abs. 2 Z 2 SchVV, welche der Ergänzung des lehrplanmäßigen Unterrichtes dient",
+       "quelle": "DSB 22.06.2022, 2022-0.442.409"
+      }
+     ],
+     "praxis": "Konflikte mit Eltern nicht mit Handyfotos „beweisen“. Besser: Gedächtnisprotokoll, Gespräch mit Zeugin oder Zeuge, Direktion informieren. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Lehrkräfte dürfen Kinder im Unterricht nicht einfach als „Beweis“ fotografieren.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20220622_2022_0_442_409_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F2",
+     "titel": "Microsoft 365 Education am Gymnasium in Wien",
+     "app": "Dsk",
+     "ris_id": "DSBT_20251008_2025_0_477_534_00",
+     "gericht": "Datenschutzbehörde",
+     "art": "Bescheid",
+     "datum": "08.10.2025",
+     "gz": "2025-0.477.534",
+     "rechtskraft": "NICHT rechtskräftig (laut RIS Bescheidbeschwerde des Softwareanbieters an das BVwG vom 6.11.2025)",
+     "sachverhalt_kurz": "Eine Schülerin eines Wiener BG/BRG verlangt über ihren Vater Auskunft über die Daten, die bei der Nutzung von Microsoft 365 Education verarbeitet werden. Die Schule hatte die Lösung 2018 eingeführt.",
+     "rechtsfrage": "Wer ist verantwortlich: Schulleitung, Bildungsdirektion Wien, Bildungsministerium oder Anbieter? Wurde ausreichend informiert und Auskunft erteilt?",
+     "ergebnis": "Verletzung von Art. 13 DSGVO durch Schule und Ministerium festgestellt; Auftrag zu Auskunft und vollständiger Information binnen zehn Wochen; Verletzung des Auskunftsrechts durch den Anbieter; Prüf- und Löschauftrag für technisch nicht erforderliche Cookies; Beschwerde gegen die Bildungsdirektion Wien abgewiesen.",
+     "kernaussage": "Die Schulleitung ist nach § 4 Abs. 1 Z 1 BilDokG 2020 iVm § 15 Z 1 IKT-Schulverordnung Verantwortliche, auch für Information und Auskunft. Die Bildungsdirektion hatte keinen Einfluss auf die Verarbeitung und war nicht verantwortlich. [B] Der Bescheid ist nicht rechtskräftig. [B]",
+     "zitate": [
+      {
+       "text": "Gemäß § 4 Abs. 1 Z 1 BilDokG 2020 iVm § 15 Z 1 IKT-Schulverordnung ist die jeweilige Schulleitung Verantwortlicher nach Art. 4 Z 7 DSGVO",
+       "quelle": "DSB 08.10.2025, 2025-0.477.534"
+      }
+     ],
+     "praxis": "Wer eine Lernplattform einführt, braucht eine verständliche Datenschutzinformation für Schülerinnen, Schüler und Eltern und einen Ablauf für Auskunftsbegehren. Ausgang des BVwG-Verfahrens abwarten. [E]",
+     "wien": "Wien-Bezug: Schule in Wien; die Bildungsdirektion für Wien war laut Spruchpunkt 6 nicht Verantwortliche. [B]",
+     "kernaussage_einfach": "Wenn die Schule ein Programm einsetzt, muss sie erklären können, welche Daten dabei anfallen.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251008_2025_0_477_534_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F3",
+     "titel": "Löschung nach Ende der Schulpflicht",
+     "app": "Dsk",
+     "ris_id": "DSBT_20251105_2025_0_710_441_00",
+     "gericht": "Datenschutzbehörde",
+     "art": "Bescheid",
+     "datum": "05.11.2025",
+     "gz": "2025-0.710.441",
+     "rechtskraft": "rechtskräftig (laut RIS)",
+     "sachverhalt_kurz": "Eltern verlangen von einer Bildungsdirektion die Löschung von Evidenzdaten ihrer Kinder (häuslicher Unterricht). Ein Kind hat die neunjährige Schulpflicht bereits abgeschlossen.",
+     "rechtsfrage": "Muss die Bildungsdirektion die Daten löschen?",
+     "ergebnis": "Für das Kind nach Ende der Schulpflicht stattgegeben, Löschauftrag binnen vier Wochen; für die übrigen Beschwerdeführenden abgewiesen.",
+     "kernaussage": "Verantwortlich für die Evidenzen zum gleichwertigen Unterricht ist die Bildungsdirektion (§ 4 Abs. 1 Z 3 BilDokG 2020). Solange die Schulpflicht läuft, ist die Verarbeitung gesetzlich geboten; danach sind die Daten zu löschen. [B]",
+     "zitate": [
+      {
+       "text": "indem sie seine personenbezogenen Daten nach Abschluss der neunjährigen Schulpflicht nicht gelöscht hat",
+       "quelle": "DSB 05.11.2025, 2025-0.710.441"
+      }
+     ],
+     "praxis": "Auch an der Schule: Löschfristen kennen und Altbestände (Listen, Ordner, Cloud) regelmäßig bereinigen. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Daten dürfen nur so lange bleiben, wie das Gesetz sie braucht.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251105_2025_0_710_441_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F4",
+     "titel": "Videokameras in den Gängen einer Mittelschule",
+     "app": "Dsk",
+     "ris_id": "DSBT_20230906_2022_0_858_901_00",
+     "gericht": "Datenschutzbehörde",
+     "art": "Bescheid (amtswegige Datenschutzüberprüfung)",
+     "datum": "06.09.2023",
+     "gz": "2022-0.858.901",
+     "rechtskraft": "rechtskräftig (laut RIS)",
+     "sachverhalt_kurz": "An einer Mittelschule filmen vier Kameras Gänge (u. a. vor Lehrerzimmer und Direktion) und den Eingangsbereich, auch während des Schulbetriebs.",
+     "rechtsfrage": "Ist Videoüberwachung während des Schulbetriebs zulässig?",
+     "ergebnis": "Verstoß gegen Art. 6 Abs. 1 DSGVO; Auftrag, die Aufnahmen binnen zwei Wochen auf Zeiten außerhalb des Schulbetriebs einzuschränken.",
+     "kernaussage": "Während des Schulbetriebs ist die Bildverarbeitung hoheitlich und braucht eine gesetzliche Grundlage, die fehlte. Außerhalb des Schulbetriebs kann Objektschutz im Rahmen der Privatwirtschaftsverwaltung bzw. des Hausrechts in Betracht kommen. [B]",
+     "zitate": [
+      {
+       "text": "obliegt es der Schulleitung im Rahmen der Privatwirtschaftsverwaltung, allenfalls im Rahmen des Hausrechts, präventive Maßnahmen zum Objektschutz zu treffen",
+       "quelle": "DSB 06.09.2023, 2022-0.858.901"
+      }
+     ],
+     "praxis": "Kameras nicht „zur Disziplin“ während des Unterrichtstags; vor jeder Installation Direktion und Datenschutzbeauftragte bzw. Datenschutzbeauftragten der Bildungsdirektion einbinden. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Kameras dürfen während der Schulzeit nicht einfach Gänge filmen.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20230906_2022_0_858_901_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F5",
+     "titel": "Meldung einer Schulpflichtverletzung an die Bezirksverwaltungsbehörde",
+     "app": "Dsk",
+     "ris_id": "DSBT_20251119_2025_0_946_051_00",
+     "gericht": "Datenschutzbehörde",
+     "art": "Bescheid",
+     "datum": "19.11.2025",
+     "gz": "2025-0.946.051",
+     "rechtskraft": "rechtskräftig (laut RIS)",
+     "sachverhalt_kurz": "Eine Volksschulleiterin meldet die Schulpflichtverletzung zweier angemeldeter Kinder an die Bezirkshauptmannschaft. Die Mutter sieht darin eine Verletzung des Rechts auf Geheimhaltung.",
+     "rechtsfrage": "Darf die Schulleitung dabei Daten der Kinder weitergeben?",
+     "ergebnis": "Beschwerde als unbegründet abgewiesen.",
+     "kernaussage": "Die Schulleiterin war zur Meldung berechtigt und verpflichtet; ohne personenbezogene Daten ist eine Meldung nicht möglich. Grundlage: Art. 6 Abs. 1 lit. e DSGVO iVm SchPflG und SchUG. Eine überschießende Verarbeitung lag nicht vor. [B]",
+     "zitate": [
+      {
+       "text": "eine entsprechende Meldung ohne Angabe der personenbezogenen Daten schlicht nicht möglich gewesen wäre",
+       "quelle": "DSB 19.11.2025, 2025-0.946.051"
+      }
+     ],
+     "praxis": "Gesetzliche Meldepflichten erfüllen, aber nur die nötigen Daten übermitteln. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Wenn das Gesetz eine Meldung verlangt, darf die Schule die dafür nötigen Daten weitergeben.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251119_2025_0_946_051_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F6",
+     "titel": "Name und Dienst-E-Mail einer Lehrkraft auf der Schulwebsite",
+     "app": "Vwgh",
+     "ris_id": "JWT_2022040031_20240903J00",
+     "gericht": "Verwaltungsgerichtshof",
+     "art": "Erkenntnis",
+     "datum": "03.09.2024",
+     "gz": "Ro 2022/04/0031",
+     "rechtskraft": "höchstgerichtliche Entscheidung",
+     "sachverhalt_kurz": "Eine Schule veröffentlicht Namen mit akademischem Grad und dienstliche E-Mail-Adresse eines Lehrers auf ihrer Website. Der Lehrer wendet sich dagegen.",
+     "rechtsfrage": "Ist die Veröffentlichung nach Art. 6 Abs. 1 lit. e DSGVO zulässig?",
+     "ergebnis": "Revision des Lehrers als unbegründet abgewiesen.",
+     "kernaussage": "Die Aufgaben der Schulleitung nach § 56 Abs. 2 SchUG (u. a. Verbindung zu Schülerinnen, Schülern und Eltern, Außenbeziehungen) liegen im öffentlichen Interesse und tragen die Veröffentlichung dienstlicher Kontaktdaten. Erforderlichkeit und Datenminimierung sind dabei zu prüfen. [B]",
+     "zitate": [
+      {
+       "text": "Ausgehend davon ist es für den VwGH nicht zweifelhaft, dass die in dieser Bestimmung beschriebenen Aufgaben, die letztlich (auch) auf den einwandfreien Betrieb einer Schule abzielen, im öffentlichen Interesse liegen.",
+       "quelle": "VwGH 03.09.2024, Ro 2022/04/0031 (Rechtssatz)"
+      }
+     ],
+     "praxis": "Dienstliche Kontaktdaten ja; private Telefonnummern, Fotos oder Privatadressen sind davon nicht gedeckt. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Die Schule darf Namen und Dienst-E-Mail von Lehrkräften auf ihre Website stellen.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2022040031_20240903J00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F7",
+     "titel": "Beschwerde gegen die falsche Stelle",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20220705_W252_2251431_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "05.07.2022",
+     "gz": "W252 2251431-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Ein Schüler erhebt Datenschutzbeschwerde ausdrücklich gegen eine Bildungsdirektion. Diese erklärt, verantwortlich sei die Schulleiterin. Die DSB entscheidet daraufhin gegenüber der Schulleiterin.",
+     "rechtsfrage": "Darf die Behörde eine Beschwerde gegen die Bildungsdirektion in eine Beschwerde gegen die Schulleitung umdeuten?",
+     "ergebnis": "Bescheid der DSB ersatzlos behoben.",
+     "kernaussage": "Der Beschwerdegegner ergibt sich aus der Beschwerde. Die DSB nahm eine Umdeutung zwischen unterschiedlichen Organisationseinheiten vor; das BVwG hob den Bescheid auf. Die richtige Adresse (meist die Schulleitung) ist daher schon bei der Beschwerde wichtig. [B]",
+     "zitate": [
+      {
+       "text": "Der angefochtene Bescheid wird gemäß § 28 Abs 1 und 2 VwGVG ersatzlos behoben.",
+       "quelle": "BVwG 05.07.2022, W252 2251431-1"
+      },
+      {
+       "text": "im zugrundeliegende Sachverhalt erfolgte eine Umdeutung von einer Bildungsdirektion auf die Schulleitung einer einzelnen Schule, sohin zwischen unterschiedlichen Organisationseinheiten",
+       "quelle": "DSB 25.09.2025, 2025-0.432.701 (Zusammenfassung dieses Erkenntnisses)",
+       "ris_id": "DSBT_20250925_2025_0_432_701_00"
+      }
+     ],
+     "praxis": "Bei Elternanfragen klar sagen, wer verantwortlich ist (Schulleitung). Keine Rechtsberatung zum Verfahren. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Wer sich beschwert, muss die richtige Stelle nennen.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20220705_W252_2251431_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    },
+    {
+     "id": "F8",
+     "titel": "Abmeldung und Löschbegehren an der Sprengelschule",
+     "app": "Bvwg",
+     "ris_id": "BVWGT_20260706_W254_2315674_1_00",
+     "gericht": "Bundesverwaltungsgericht",
+     "art": "Erkenntnis",
+     "datum": "06.07.2026",
+     "gz": "W254 2315674-1",
+     "rechtskraft": "Revision nicht zulässig erklärt",
+     "sachverhalt_kurz": "Eine Mutter meldet ihren schulpflichtigen Sohn von der Volksschule ab und verlangt die Löschung seiner Daten. Die Bildungsdirektion hatte zuvor den Besuch einer öffentlichen Schule vorgeschrieben.",
+     "rechtsfrage": "Muss die Schulleitung die Daten nach der Abmeldung löschen?",
+     "ergebnis": "Beschwerde als unbegründet abgewiesen.",
+     "kernaussage": "Mit der Abmeldung endet nicht die Schulpflicht; die Schulleitung muss die Bildungsdirektion informieren (§ 33 Abs. 7 SchUG). Die weitere Verarbeitung war zur Erfüllung einer rechtlichen Verpflichtung erforderlich, deshalb kein Löschanspruch. [B]",
+     "zitate": [
+      {
+       "text": "Verarbeitung zur Erfüllung einer rechtlichen Verpflichtung erforderlich ist. Die Beschwerde ist daher als unbegründet abzuweisen.",
+       "quelle": "BVwG 06.07.2026, W254 2315674-1"
+      }
+     ],
+     "praxis": "Löschbegehren immer an die Direktion weiterleiten; sie prüft, ob eine gesetzliche Pflicht zur Aufbewahrung besteht. [E]",
+     "wien": "",
+     "kernaussage_einfach": "Ein Löschwunsch geht nicht durch, wenn das Gesetz die Daten noch verlangt.",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260706_W254_2315674_1_00",
+     "rechtsstand_datum": "12.12.2026",
+     "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall."
+    }
+   ],
+   "checkliste_pflicht": [
+    "Rechtsgrundlage klären, bevor Daten erhoben werden (Gesetz statt Einwilligung im Hoheitsbereich). [B] DSB 2022-0.442.409",
+    "Besondere Kategorien (z. B. Gesundheit) nur im Klassenbuch, wenn dafür ein erhebliches öffentliches Interesse besteht. [B] § 77 Abs. 2 SchUG",
+    "Klassenbuch gesichert verwahren, kein Zugriff Dritter. [B] § 77 Abs. 3 SchUG",
+    "Betroffene über eingesetzte Lernplattformen informieren; Auskunft ermöglichen. [B] DSB 2025-0.477.534 (nicht rechtskräftig)",
+    "Gesetzliche Meldungen mit den nötigen Daten erstatten, nicht mehr. [B] DSB 2025-0.946.051"
+   ],
+   "checkliste_empfehlung": [
+    "Keine Schülerfotos auf privaten Handys; keine Klassenlisten in privaten Messenger-Gruppen. [E]",
+    "Anfragen auf Auskunft, Löschung oder Beschwerde sofort an die Direktion weitergeben. [E]",
+    "Für die Direktion: Verzeichnis der eingesetzten Dienste führen und Löschroutinen festlegen. [E]",
+    "Datenschutzbeauftragte bzw. Datenschutzbeauftragten der Bildungsdirektion früh einbinden (§ 4 Abs. 1 Z 1 lit. c BilDokG 2020 sieht Unterstützung vor). [B]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Die Klassenfotos",
+    "text": [
+     "Daphne R., Klassenvorstand einer 2. Klasse, will Fotos vom Wandertag in die Klassengruppe eines privaten Messengers stellen. Ein Vater fragt, wer das erlaubt hat.",
+     "Fragen: Wer ist verantwortlich? Gibt es eine Rechtsgrundlage? Welche Alternative gibt es an der Schule?"
+    ],
+    "loesung": "Verantwortlich ist die Schulleitung (§ 4 Abs. 1 Z 1 BilDokG 2020). Der Wandertag ist Schulveranstaltung, also Hoheitsbereich; nach DSB 2022-0.442.409 braucht es dafür eine gesetzliche Grundlage, eine Einwilligung genügt nicht. [B] Ob eine Grundlage für das Teilen in einem privaten Messenger besteht: nicht belegt. Praxis: mit der Direktion klären, die von der Schule bereitgestellten Systeme nutzen, sparsam veröffentlichen. [E]"
+   },
+   "rechtsschutz_kurz": [
+    "Beschwerde an die Datenschutzbehörde (Art. 77 DSGVO, § 24 DSG); dagegen Beschwerde an das Bundesverwaltungsgericht, danach Revision an den VwGH (siehe F7, F8, F6). [B]",
+    "Gegner der Beschwerde ist der Verantwortliche, an Schulen meist die Schulleitung (F7). [B]"
+   ],
+   "beratungsstellen": [
+    {
+     "name": "Datenschutzbeauftragte bzw. Datenschutzbeauftragter der Bildungsdirektion",
+     "text": "Unterstützt die Schulleitung bei datenschutzrechtlichen Aufgaben (§ 4 Abs. 1 Z 1 lit. c BilDokG 2020). [B]"
+    },
+    {
+     "name": "Datenschutzbehörde",
+     "text": "Aufsichtsbehörde; entscheidet über Beschwerden. [B]"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "abgrenzung_rechtsberatung": "Dieses Kapitel erklärt allgemeine Regeln. Es ersetzt keine Prüfung im Einzelfall durch die Direktion, die Bildungsdirektion oder eine rechtsberatende Stelle.",
+   "glossar": [
+    [
+     "Verantwortlicher",
+     "Stelle, die über Zwecke und Mittel der Verarbeitung entscheidet (Art. 4 Z 7 DSGVO); an Schulen grundsätzlich die Schulleitung."
+    ],
+    [
+     "Hoheitsverwaltung",
+     "Handeln mit staatlicher Befehlsgewalt; im Unterricht und bei Schulveranstaltungen der Regelfall."
+    ],
+    [
+     "Datenminimierung",
+     "Nur Daten, die für den Zweck wirklich nötig sind (Art. 5 Abs. 1 lit. c DSGVO)."
+    ],
+    [
+     "BilDokG 2020",
+     "Bildungsdokumentationsgesetz 2020; regelt u. a. die Verantwortlichkeit in § 4."
+    ]
+   ],
+   "laenderkasten": {
+    "titel": "Länderunterschiede: Beispiel Wien",
+    "text": [
+     "Die datenschutzrechtliche Verantwortung ist bundesrechtlich geregelt (DSGVO, DSG, § 4 BilDokG 2020) und gilt in allen Bundesländern gleich. [B]",
+     "Wien-Beispiel: Im Verfahren zu Microsoft 365 Education an einem Wiener BG/BRG war die Bildungsdirektion für Wien nicht Verantwortliche; verantwortlich waren Schulleitung und Ministerium (F2, nicht rechtskräftig). [B]",
+     "Eigene Wiener Landesregeln zum Schuldatenschutz: nicht belegt (nicht geprüft)."
+    ]
+   },
+   "offene_punkte": [
+    "Wortlaut DSGVO bei EUR-Lex konnte nicht direkt abgerufen werden (Status 202); Art. 6 Abs. 1 lit. e nur aus dem RIS-Entscheidungstext übernommen.",
+    "F2 ist nicht rechtskräftig; Ausgang beim BVwG offen.",
+    "Kapitelfarbe laut Konzept (#9A5B13) noch nicht umgesetzt; Layout derzeit in der Grundfarbe des Musterkapitels.",
+    "Keine Grafik in diesem Kapitel; Rollen als Tabelle."
+   ],
+   "version": "final_v3",
+   "dateien": {
+    "docx": "Kap11_Datenschutz_2026-12-12_final_v3.docx",
+    "pdf": "Kap11_Datenschutz_2026-12-12_final_v3.pdf",
+    "json": "Kap11_Datenschutz_2026-12-12_final_v3.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Handelt die Schule hoheitlich (Unterricht, Schulveranstaltung, Aufsicht)?",
+     "ja": "Gesetzliche Grundlage nötig (Art. 6 Abs. 1 lit. e DSGVO); Einwilligung genügt nicht (F1, F4).",
+     "nein": "Andere Rechtsgrundlagen prüfen lassen (z. B. Objektschutz außerhalb des Schulbetriebs, F4)."
+    },
+    {
+     "frage": "Wer ist verantwortlich?",
+     "ja": "In der Regel die Schulleitung (§ 4 Abs. 1 Z 1 BilDokG 2020, F2, F7).",
+     "nein": ""
+    },
+    {
+     "frage": "Gibt es ein Auskunfts- oder Löschbegehren?",
+     "ja": "An die Direktion weiterleiten; sie prüft gesetzliche Pflichten (F3, F8).",
+     "nein": ""
+    }
+   ]
+  }
  }
 ];
 window.SCHULRECHT_KAPITEL = window.SCHULRECHT_KAPITEL_LISTE[0].daten;
@@ -7009,6 +7372,28 @@ window.SCHULRECHT_KAPITEL = window.SCHULRECHT_KAPITEL_LISTE[0].daten;
 (function(){
 'use strict';
 var D=window.SCHULRECHT, LISTE=window.SCHULRECHT_KAPITEL_LISTE, el=LernBasisV2.el, app=document.getElementById('app');
+/* Kapitel mit anderem Aufbau (z. B. Kap. 11) werden nur für die Anzeige an den gewohnten Aufbau angepasst. Die gespeicherten JSON-Dateien bleiben unverändert. */
+function normKapitel(d){
+  if(!d||typeof d.kapitel!=='string'||!/^\d+$/.test(d.kapitel)||d.kapitel_nr!=null)return d;
+  var n=JSON.parse(JSON.stringify(d));
+  n.kapitel_nr=parseInt(d.kapitel,10);n.kapitel=d.titel||d.kapitel;
+  n.rechtsstand_datum=d.rechtsstand_datum||String(d.rechtsstand||'').replace(/^Rechtsstand:\s*/,'');
+  if(Array.isArray(d.einleitung))n.einleitung={titel:d.titel,untertitel:d.untertitel,text:d.einleitung,rechtsstand:n.rechtsstand_datum};
+  n.faelle=(d.faelle||[]).map(function(f){
+    if(f.entscheidung)return f;
+    var g=JSON.parse(JSON.stringify(f));
+    g.entscheidung={gericht:f.gericht,art:f.art,datum:f.datum,gz:f.gz,ergebnis:f.ergebnis,kernaussage:f.kernaussage,link:f.link,zitate:f.zitate||[]};
+    g.praxis_lehre=f.praxis_lehre||(f.praxis?[f.praxis]:[]);
+    g.normen=f.normen||[];
+    return g;
+  });
+  if(Array.isArray(d.glossar)&&d.glossar.length&&Array.isArray(d.glossar[0]))n.glossar=d.glossar.map(function(x){return {begriff:x[0],erklaerung:x[1]}});
+  ['checkliste_pflicht','checkliste_empfehlung'].forEach(function(k){if(Array.isArray(d[k])&&d[k].length&&typeof d[k][0]==='string')n[k]=[{bereich:'',punkte:d[k]}]});
+  if(typeof d.abgrenzung_rechtsberatung==='string')n.abgrenzung_rechtsberatung=[d.abgrenzung_rechtsberatung];
+  if(Array.isArray(d.beratungsstellen))n.beratungsstellen=d.beratungsstellen.map(function(b){var x=JSON.parse(JSON.stringify(b));if(x.beschreibung==null&&x.text!=null)x.beschreibung=x.text;if(x.link==null)x.link='';return x});
+  return n;
+}
+LISTE=LISTE.map(function(L){return {id:L.id,quelle:L.quelle,daten:normKapitel(L.daten)}});
 var K=LISTE[0].daten, KAP=LISTE[0].id;
 function kapDaten(id){for(var i=0;i<LISTE.length;i++)if(LISTE[i].id===id)return LISTE[i].daten;return null}
 function kapInfo(id){for(var i=0;i<D.kapitelListe.length;i++)if(D.kapitelListe[i].id===id)return D.kapitelListe[i];return {id:id,icon:'📘',titel:(kapDaten(id)||{}).kapitel||id,kurz:(kapDaten(id)||{}).faelle.length+' echte Entscheidungen von Gerichten'}}
@@ -7074,7 +7459,7 @@ function ext(url,text,sub){
   var host=new URL(url).hostname.replace(/^www\./,'');
   return el('a',{'class':'extern',href:url,target:'_blank',rel:'noopener noreferrer'},el('span',null,txt(text)),el('small',{text:(sub?sub+' · ':'')+host+' · öffnet eine fremde Seite in einem neuen Tab'}));
 }
-function zitatBadge(ok){
+function zitatBadge(ok){if(ok==null)return null;
   return ok?chip('✔ Zitate im RIS-Text geprüft','ok'):chip('⚠ Zitat nicht gesichert','warn');
 }
 
@@ -7106,13 +7491,16 @@ function fallTitel(f,zusatz){
   var z=zusatz&&zusatz[f.id];
   return f.titel+(z?' ('+z+')':'');
 }
+function nichtRk(f){return typeof f.rechtskraft==='string'&&/^NICHT rechtskräftig/.test(f.rechtskraft)}
+function rkHinweis(f){return nichtRk(f)?el('span',{'class':'rkwarn',role:'note'},el('b',{text:'Achtung: nicht rechtskräftig. '}),txt(f.rechtskraft.replace(/^NICHT rechtskräftig\s*/,''))):null}
 function fallKarte(f,zusatz){
   var e=f.entscheidung;
   return el('a',{'class':'fallkarte',href:P('fall/'+f.id)},
     el('b',{text:fallTitel(f,zusatz)}),
     el('span',{'class':'meta',text:e.gericht+' · '+e.art+' vom '+e.datum+' · GZ '+e.gz}),
     f.kernaussage_einfach?el('span',{'class':'einfach'},txt(f.kernaussage_einfach)):null,
-    el('span',{'class':'chips'},[ortChip(f),zitatBadge(e.zitat_gesichert)]));
+    el('span',{'class':'chips'},[nichtRk(f)?chip('Nicht rechtskräftig','warn'):null,ortChip(f),zitatBadge(e.zitat_gesichert)]),
+    rkHinweis(f));
 }
 
 function startSeite(){
@@ -7134,7 +7522,7 @@ function startSeite(){
 
 /* Fälle, die in einem anderen Kapitel schon stehen: nur Link dorthin, kein eigener Fall, nicht mitgezählt. */
 /* Vorgaben für die Anzeige einzelner Kapitel, unabhängig vom JSON: Zielgruppe und ob die Schüler-Checkliste gezeigt wird. */
-var ANZEIGE={k7:{zielgruppe:'Lehrkräfte und Direktion',ohneSchuelerCheckliste:true}};
+var ANZEIGE={};
 function anzeige(id){return ANZEIGE[id]||{}}
 var QUER={'k7':{'F7':{kap:'k8',fall:'F8'}}};
 function quer(id){return (QUER[KAP]||{})[id]||null}
@@ -7149,12 +7537,82 @@ function querKarte(f){
     el('a',{'class':'lb-btn zweit',href:'#k/'+q.kap+'/fall/'+q.fall,text:'Zum Fall in '+kapLabel(q.kap,ziel?ziel.kapitel:'')}));
 }
 function fallEintrag(f){return quer(f.id)?querKarte(f):fallKarte(f)}
+
+/* Entscheidungsbaum (Kap. 11): einfacher Klickablauf, Zustand nur im Speicher, keine Speicherung, keine Eingabe. */
+var BAUM={i:0,fertig:false,ergebnisse:[]};
+function fallLinks(text){
+  var teile=String(text).split(/\b(F\d+)\b/), out=[];
+  teile.forEach(function(s){if(/^F\d+$/.test(s)&&fallPer(s)){out.push(el('a',{'class':'kapverweis',href:P('fall/'+s),text:s}))}else if(s){out=out.concat([].concat(txt(s)))}});
+  return out;
+}
+function baumNeu(){BAUM={i:0,fertig:false,ergebnisse:[]}}
+function baumAntwort(a){
+  var B=K.entscheidungsbaum, f=B[BAUM.i], t=f[a]||'';
+  if(t)BAUM.ergebnisse.push({frage:f.frage,antwort:a,text:t});
+  if(BAUM.i+1<B.length)BAUM.i++; else BAUM.fertig=true;
+  zeigeBaum();
+}
+function baumSeite(){
+  baumNeu();
+  var out=[zurueck(),el('h1',{text:'Entscheidungsbaum'}),
+    el('p',{'class':'lead',text:'Beantworte die Fragen mit Ja oder Nein. Das Ergebnis ist eine allgemeine Information und sagt nicht, was in einem einzelnen Fall gilt.'})];
+  out.push(el('div',{id:'baum', 'aria-live':'polite'}));
+  out.push(fussblock());
+  return out;
+}
+function zeigeBaum(){
+  var z=document.getElementById('baum');if(!z)return;
+  var B=K.entscheidungsbaum;z.textContent='';
+  function knopf(text,fn,cls){var b=el('button',{'class':'lb-btn baumknopf'+(cls?' '+cls:''),type:'button'},text);b.addEventListener('click',fn);return b}
+  if(!BAUM.fertig){
+    var f=B[BAUM.i];
+    z.appendChild(el('p',{'class':'klein'},'Frage '+(BAUM.i+1)+' von '+B.length));
+    z.appendChild(el('h2',{text:f.frage}));
+    z.appendChild(el('div',{'class':'knopfreihe'},[knopf('Ja',function(){baumAntwort('ja')}),knopf('Nein',function(){baumAntwort('nein')})]));
+  } else {
+    z.appendChild(el('h2',{text:'Ergebnis'}));
+    if(!BAUM.ergebnisse.length)z.appendChild(el('p',{text:'Für diese Antworten enthält der Entscheidungsbaum kein eigenes Ergebnis.'}));
+    BAUM.ergebnisse.forEach(function(e){
+      z.appendChild(el('div',{'class':'baumergebnis'},el('p',{'class':'klein'},e.frage+' – '+(e.antwort==='ja'?'Ja':'Nein')),el('p',null,fallLinks(e.text))));
+    });
+    z.appendChild(el('p',null,el('a',{'class':'lb-btn zweit',href:P('entscheidungen')},'Alle Entscheidungen zu diesem Kapitel')));
+  }
+  if(BAUM.i>0||BAUM.fertig)z.appendChild(el('div',{'class':'knopfreihe'},knopf('Neu starten',function(){baumNeu();zeigeBaum()},'zweit')));
+}
+function laenderKasten(){
+  var L=K.laenderkasten;if(!L)return null;
+  return el('section',{'class':'laenderbox','aria-labelledby':'lk'},el('h2',{id:'lk',text:'Länderunterschiede: Wien'}),
+    (Array.isArray(L.text)?L.text:[L.text]).map(function(x){return pK(x)}));
+}
+
+/* Kap. 11: Merksätze, Rollen, Fallbeispiel und Datenschutz-Beratungsstellen auf der Kapitelseite */
+function k11Zusatz(){
+  if(!K.merksaetze&&!K.rollen&&!K.szene)return null;
+  var out=[];
+  if(K.merksaetze){out.push(el('h2',{text:'Merksätze'}));out.push(el('ul',{'class':'paragraphen'},K.merksaetze.map(function(x){return liK(x)})))}
+  if(K.rollen){
+    out.push(el('h2',{text:'Wer ist wofür verantwortlich?'}));
+    out.push(el('ul',{'class':'paragraphen'},K.rollen.map(function(r){return el('li',null,el('b',null,txt(r[0])),': ',pK(r[1]),el('p',{'class':'klein'},txt(r[2])))})));
+  }
+  if(K.szene){
+    out.push(el('details',{'class':'ausg fach'},el('summary',null,txt(K.szene.titel)),
+      el('div',null,(K.szene.text||[]).map(function(x){return pK(x)}),K.szene.loesung?(function(){var q=pK(K.szene.loesung);q.insertBefore(el('b',{text:'Lösung: '}),q.firstChild);return q})():null)));
+  }
+  return out;
+}
+function datenschutzBeratung(){
+  var bs=(K.beratungsstellen||[]).filter(function(b){return /Datenschutz/.test(b.name)});
+  if(!bs.length)return null;
+  return el('section',{'aria-labelledby':'dsb'},el('h2',{id:'dsb',text:'Beratung zum Datenschutz'}),
+    el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''))})));
+}
 function kapitelSeite(){
   var kl=[['entscheidungen','⚖️','Echte Entscheidungen von Gerichten']];
   if(K.rechtsweg)kl.push(['weg','🧭','Der Weg bei einem Widerspruch']);
   if(KAP==='lb')kl.push(['fristen','📅','Alle Fristen auf einen Blick']);
   if(K.diskussion&&K.diskussion.length)kl.push(['medien','📰','Aktuelle Diskussion in den Medien']);
-  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
+  if(K.entscheidungsbaum)kl.push(['baum','🌳','Entscheidungsbaum']);
+  kl.push(['normen','📚','Welche Paragraphen gibt es?'],['begriffe','📖','Wörter einfach erklärt'],['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||K.zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
   return [
     zurueck('#start','← Alle Kapitel'),
     el('h1',{text:kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
@@ -7166,8 +7624,11 @@ function kapitelSeite(){
         el('span',{'class':'sym','aria-hidden':'true',text:t.icon}),
         el('span',null,el('b',{text:t.kachel}),el('span',{'class':'kurz',text:t.kurz}))));
     })),
+    laenderKasten(),
+    k11Zusatz(),
     kapInfo(KAP).direkt?el('h2',null,eigeneFaelle().length+' Entscheidungen ',chip('Quelle: Entscheidung')):null,
     kapInfo(KAP).direkt?K.faelle.map(fallEintrag):null,
+    datenschutzBeratung(),
     el('h2',{text:'Außerdem'}),
     el('ul',{'class':'kacheln'},kl.map(function(k){return el('li',null,el('a',{'class':'kachel klein',href:k[0].charAt(0)==='#'?k[0]:P(k[0])},el('span',{'class':'sym','aria-hidden':'true',text:k[1]}),el('span',null,el('b',{text:k[2]}))))})),
     p(D.meta.hinweisLang,'lead klein'),
@@ -7230,13 +7691,14 @@ function fallSeite(f){
   var e=f.entscheidung, themen=themenVon(KAP).filter(function(t){return (t.faelle&&t.faelle.indexOf(f.id)>=0)||(t.faelleNichtGeht&&t.faelleNichtGeht.indexOf(f.id)>=0)});
   var out=[zurueck(P('entscheidungen'),'← Alle Entscheidungen'),
     el('h1',{text:fallTitel(f,(KAP==='lb'&&f.id==='F7')?{'F7':'weiterer Rechtsweg'}:null)}),
-    el('p',{'class':'chips'},[chip('Fall '+f.id),chip('Quelle: Entscheidung'),ortChip(f),zitatBadge(e.zitat_gesichert)]),
+    el('p',{'class':'chips'},[chip('Fall '+f.id),chip('Quelle: Entscheidung'),nichtRk(f)?chip('Nicht rechtskräftig','warn'):null,ortChip(f),zitatBadge(e.zitat_gesichert)]),
+    rkHinweis(f),
     stand(f.rechtsstand_datum),
     f.kernaussage_einfach?el('div',{'class':'einfachbox'},el('p',null,el('b',{text:'Kurz gesagt: '}),txt(f.kernaussage_einfach))):null,
     el('h2',{text:'Was ist passiert?'}),p(f.sachverhalt_kurz),
     el('h2',{text:'Die Rechtsfrage'}),p(f.rechtsfrage),
-    el('h2',{text:'Diese Regeln spielen eine Rolle'})];
-  f.normen.forEach(function(n){
+    (f.normen&&f.normen.length)?el('h2',{text:'Diese Regeln spielen eine Rolle'}):null];
+  (f.normen||[]).forEach(function(n){
     out.push(el('div',{'class':'norm'},
       el('h3',{text:n.fundstelle}),
       el('blockquote',{'class':'wortlaut'},txt(n.wortlaut_auszug)),
@@ -7247,6 +7709,7 @@ function fallSeite(f){
   out.push(el('details',{'class':'ausg'},el('summary',{text:f.kernaussage_einfach?'Fachfassung und Entscheidung im Detail':'So ist es ausgegangen'}),
     el('div',{'class':'ausgang'},
       el('p',null,el('b',{text:e.gericht+', '+e.art+' vom '+e.datum+', GZ '+e.gz})),
+      f.rechtskraft?el('p',null,el('b',{text:'Rechtskraft: '}),txt(f.rechtskraft)):null,
       el('p',null,el('b',{text:'Ergebnis: '}),txt(e.ergebnis)),
       el('p',null,el('b',{text:'Kernaussage: '}),txt(kzChips(e.kernaussage).length?ohneKz(e.kernaussage):e.kernaussage),kzChips(e.kernaussage).length?' ':null,kzChips(e.kernaussage)),
       ext(e.link,'Die Entscheidung im RIS lesen',e.gz),
@@ -7257,8 +7720,9 @@ function fallSeite(f){
   out.push(el('ul',{'class':'paragraphen'},f.praxis_lehre.map(function(x){return liK(x)})));
   if(KAP==='lb'&&f.id==='F9'){var hw9=D.weggelassen.filter(function(w){return w.indexOf('Laut VwGH (99/10/0240')===0})[0];if(hw9){out.push(el('h2',{text:'Wenn die Frühwarnung fehlt'}));out.push(p(hw9))}}
   if(KAP==='lb'&&f.id==='F5'&&K.hinweis_wien_f5){out.push(el('h2',{text:'Ort des Falls'}));out.push(p(K.hinweis_wien_f5))}
-  out.push(el('h2',{text:'Rechtsstand und Vergleich der Fassungen'}));
-  out.push(pK(f.rechtsstand_vergleich));
+  if(typeof f.wien==='string'&&f.wien.trim()){out.push(el('h2',{text:'Bezug zu Wien'}));out.push(pK(f.wien))}
+  if(f.rechtsstand_vergleich){out.push(el('h2',{text:'Rechtsstand und Vergleich der Fassungen'}));
+  out.push(pK(f.rechtsstand_vergleich));}
   if(themen.length){out.push(el('h2',{text:'Dazu passende Themen'}));out.push(el('div',{'class':'knopfreihe'},themen.map(function(t){return el('a',{'class':'lb-btn zweit',href:P('t/'+t.id),text:t.kachel})})))}
   out.push(fussblock(f.disclaimer));
   return out;
@@ -7312,6 +7776,7 @@ function normenSeite(){
   var out=[zurueck(),el('h1',{text:'Welche Paragraphen gibt es?'}),
     el('p',{'class':'lead',text:'Die wichtigsten Normen im Überblick, jeweils mit Link zum Gesetzestext im RIS.'}),stand(K.rechtsstand_datum),
     el('ul',{'class':'fristen'},K.normen_ueberblick.map(function(n){
+      if(n.fundstelle&&!n.norm)return el('li',null,el('p',{'class':'wasf',text:n.fundstelle}),pK(n.kurz),n.wortlaut?el('blockquote',{'class':'wortlaut'},txt(n.wortlaut)):null,ext(n.link,'Im RIS lesen: '+n.fundstelle),n.quelle_hinweis?el('p',{'class':'klein'},txt(n.quelle_hinweis)):null);
       return el('li',null,el('p',{'class':'wasf',text:n.norm}),p(n.inhalt),el('p',{'class':'klein'},'Fassung: ',txt(n.fassung_stand)),ext(n.ris_link,'Im RIS lesen: '+n.norm));
     })),
     ];
@@ -7345,24 +7810,24 @@ function normenSeite(){
 }
 
 function checkSeite(){
-  var ohne=anzeige(KAP).ohneSchuelerCheckliste;
-  var out=[zurueck(),el('h1',{text:ohne?'Checkliste für '+(anzeige(KAP).zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'}),
+  var ohne=anzeige(KAP).ohneSchuelerCheckliste||!K.checkliste_schueler;
+  var out=[zurueck(),el('h1',{text:ohne?'Checkliste für '+(anzeige(KAP).zielgruppe||K.zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'}),
     el('p',{'class':'lead',text:ohne?'Diese Liste zeigt allgemein, was zu beachten ist. Sie sagt nicht, was in einem einzelnen Fall gilt.':'Diese Liste zeigt allgemein, worauf du achten kannst. Sie sagt nicht, was in deinem eigenen Fall gilt.'})];
-  if(!ohne)K.checkliste_schueler.forEach(function(c){out.push(el('h2',{text:c.bereich}));out.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]\.?\s*$/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})))});
+  if(!ohne&&K.checkliste_schueler)K.checkliste_schueler.forEach(function(c){out.push(el('h2',{text:c.bereich}));out.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]\.?\s*$/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})))});
   if(K.checkliste_pflicht||K.checkliste_empfehlung){
     [['checkliste_pflicht','Checkliste: Was Pflicht ist (für Eltern und Lehrkräfte)','Gesetz/Judikatur'],['checkliste_empfehlung','Checkliste: Was empfohlen ist (für Eltern und Lehrkräfte)','Empfehlung']].forEach(function(v){
       if(!K[v[0]])return;
       out.push(el('details',{'class':'ausg fach'},el('summary',{text:v[1]}),
-        el('div',null,el('p',{'class':'chips'},chip(v[2])),K[v[0]].reduce(function(a,c){a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){return el('li',null,txt(x))})));return a},[]))));
+        el('div',null,el('p',{'class':'chips'},chip(v[2])),K[v[0]].reduce(function(a,c){if(c.bereich)a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){return liK(x)})));return a},[]))));
     });
   } else if(K.checkliste){
   out.push(el('details',{'class':'ausg fach'},el('summary',{text:'Checkliste: Was die Schule beachten muss (für Eltern und Lehrkräfte)'}),
     el('div',null,el('p',{'class':'lead',text:'Diese Liste ist aus Sicht der Schule geschrieben. So kannst du sehen, was die Schule dokumentieren und einhalten muss.'}),
-      K.checkliste.reduce(function(a,c){a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){return el('li',null,txt(x))})));return a},[]))));
+      K.checkliste.reduce(function(a,c){if(c.bereich)a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){return liK(x)})));return a},[]))));
   }
   if(K.checkliste_konferenz&&K.checkliste_konferenz.length){
   out.push(el('details',{'class':'ausg fach'},el('summary',{text:'Checkliste für die Klassenkonferenz (für Eltern und Lehrkräfte)'}),
-    el('div',null,K.checkliste_konferenz.reduce(function(a,c){a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})));return a},[]))));
+    el('div',null,K.checkliste_konferenz.reduce(function(a,c){if(c.bereich)a.push(el('h3',{text:c.bereich}));a.push(el('ul',{'class':'paragraphen'},c.punkte.map(function(x){var m=/\s*\[(Gesetz|Empfehlung)\]/.exec(x);if(!m)return el('li',null,txt(x));return el('li',null,txt(ohneKz(x)),' ',chip(m[1]==='Gesetz'?'Gesetz/Judikatur':'Empfehlung'))})));return a},[]))));
   }
   out.push(fussblock());return out;
 }
@@ -7398,7 +7863,7 @@ function beratungSeite(){
       if(!besch.length)kinder.push(p(b.was));
       besch.forEach(function(x){kinder.push(p(x.t));if(x.am)kinder.push(el('p',{'class':'klein'},'(geprüft am '+x.am+')'))});
       var links=[el('li',null,ext(b.url,(b.startseite?'Zur Startseite: ':'Zur Seite: ')+b.name))];
-      zu.forEach(function(k){if(k.link!==b.url&&k.link.indexOf('kija-wien.at')<0)links.push(el('li',null,ext(k.link,'Zur Seite: '+k.name)))});
+      zu.forEach(function(k){if(k.link&&k.link!==b.url&&k.link.indexOf('kija-wien.at')<0)links.push(el('li',null,ext(k.link,'Zur Seite: '+k.name)))});
       kinder.push(el('ul',{'class':'linkliste'},links));
       return el('article',{'aria-labelledby':'b'+i},kinder);
     })),
@@ -7413,6 +7878,8 @@ function beratungSeite(){
 }
 
 function begriffeSeite(){
+  if(!K.glossar_einfach)return [zurueck(),el('h1',{text:'Wörter einfach erklärt'}),
+    el('dl',{'class':'begriffe'},(K.glossar||[]).reduce(function(a,b){a.push(el('dt',{text:b.begriff}),el('dd',null,pK(b.erklaerung)));return a},[])),fussblock()];
   return [zurueck(),el('h1',{text:'Wörter einfach erklärt'}),
     el('dl',{'class':'begriffe'},K.glossar_einfach.reduce(function(a,b,i){
       var fach=K.glossar[i];
@@ -7433,7 +7900,7 @@ function ueberSeite(){
     el('h2',{text:'Stand der Kapitel'}),
     listeSortiert().map(function(L){var C=L.daten;var o=[el('h3',{text:kapLabel(L.id,C.kapitel)}),
       el('ul',{'class':'paragraphen'},[
-      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),el('li',null,'Version der Schülerfassung: '+C.version_schueler),el('li',null,'Zielgruppe'+(anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe_schueler)),el('li',null,'Autor: '+C.autor),el('li',null,'Rechtsstand: '+C.rechtsstand_datum),el('li',null,el('b',{text:'Status: '}),txt(C.status))].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
+      el('li',null,'Kapitel: '+C.kapitel),el('li',null,'Version: '+C.version),C.version_schueler?el('li',null,'Version der Schülerfassung: '+C.version_schueler):null,C.version_app?el('li',null,'Version der App-Fassung: '+C.version_app):null,el('li',null,'Zielgruppe'+(C.zielgruppe||anzeige(L.id).zielgruppe?'': ' der Schülerfassung')+': '+(anzeige(L.id).zielgruppe||C.zielgruppe||C.zielgruppe_schueler)),C.autor?el('li',null,'Autor: '+C.autor):null,el('li',null,'Rechtsstand: '+C.rechtsstand_datum),C.status?el('li',null,el('b',{text:'Status: '}),txt(C.status)):null].concat(C.dateien?[el('li',null,'Dateien: '+Object.keys(C.dateien).map(function(k){return C.dateien[k]}).filter(function(x){return typeof x==='string'}).join(', '))]:[]).concat(C.kennzeichnung?[el('li',null,typeof C.kennzeichnung==='string'?'Kennzeichnung: '+C.kennzeichnung:'Kennzeichnung: [B] = '+C.kennzeichnung.B+'; [E] = '+C.kennzeichnung.E)]:[]).concat(C.app_hinweis?[el('li',null,txt(C.app_hinweis))]:[]).concat(C.aenderung_final_v2?[el('li',null,'Änderung: ',txt(C.aenderung_final_v2))]:[]).concat(C.aenderung_final_v3?[el('li',null,'Änderung: ',txt(C.aenderung_final_v3))]:[]))];
       if(C.offene_punkte){o.push(el('details',{'class':'ausg fach'},el('summary',{text:'Offene Punkte: '+(kapNr(L.id)?'Kapitel '+kapNr(L.id):'')}),el('ul',{'class':'paragraphen'},C.offene_punkte.map(function(x){return el('li',null,txt(x))}))))}
       return o}),
     el('h2',{text:'Was diese Seite nicht macht'}),
@@ -7473,8 +7940,8 @@ function menue(aktiv){
   MENUE.forEach(function(m){var a=el('a',{href:'#'+m[0],text:m[1]});if(m[0]===aktiv)a.setAttribute('aria-current','page');n.appendChild(a)});
 }
 
-var ROUTEN={medien:medienSeite,entscheidungen:entscheidungenSeite,weg:wegSeite,normen:normenSeite,checkliste:checkSeite,begriffe:begriffeSeite};
-var TITEL={entscheidungen:'Entscheidungen',weg:'Der Weg bei einem Widerspruch',normen:'Paragraphen',checkliste:'Checkliste für Schüler und Eltern',begriffe:'Wörter erklärt',medien:'Aktuelle Diskussion in den Medien'};
+var ROUTEN={baum:baumSeite,medien:medienSeite,entscheidungen:entscheidungenSeite,weg:wegSeite,normen:normenSeite,checkliste:checkSeite,begriffe:begriffeSeite};
+var TITEL={baum:'Entscheidungsbaum',entscheidungen:'Entscheidungen',weg:'Der Weg bei einem Widerspruch',normen:'Paragraphen',checkliste:'Checkliste für Schüler und Eltern',begriffe:'Wörter erklärt',medien:'Aktuelle Diskussion in den Medien'};
 
 function menue(aktiv){
   var n=document.querySelector('.menue');n.textContent='';
@@ -7490,7 +7957,7 @@ function zeige(erstes){
     if(rest.indexOf('t/')===0){var t=themaPer(rest.slice(2));if(t){inhalt=themaSeite(t);titel=t.kachel;aktiv='start'}}
     else if(rest.indexOf('fall/')===0){var f=fallPer(rest.slice(5));if(f){inhalt=fallSeite(f);titel=f.titel;aktiv='start'}}
     else if(rest==='fristen'&&KAP==='lb'){inhalt=fristenSeite();titel='Fristen';aktiv='start'}
-    else if(ROUTEN[rest]&&!(rest==='weg'&&!K.rechtsweg)&&!(rest==='medien'&&!(K.diskussion&&K.diskussion.length))){inhalt=ROUTEN[rest]();titel=TITEL[rest];aktiv='start'}
+    else if(ROUTEN[rest]&&!(rest==='weg'&&!K.rechtsweg)&&!(rest==='medien'&&!(K.diskussion&&K.diskussion.length))&&!(rest==='baum'&&!K.entscheidungsbaum)){inhalt=ROUTEN[rest]();titel=TITEL[rest];aktiv='start'}
     if(!inhalt){inhalt=kapitelSeite();titel=K.kapitel;aktiv='start'}
   } else {
     K=LISTE[0].daten;KAP=LISTE[0].id;
@@ -7502,6 +7969,7 @@ function zeige(erstes){
   app.textContent='';
   function flach(x,o){[].concat(x).forEach(function(n){if(Array.isArray(n))flach(n,o);else o.push(n)});return o}
   flach(inhalt,[]).forEach(function(n){if(n)app.appendChild(typeof n==='string'?document.createTextNode(n):n)});
+  if(document.getElementById('baum'))zeigeBaum();
   filtereKontakt(app);
   document.title=titel+' – '+D.meta.appName;
   menue(aktiv);
