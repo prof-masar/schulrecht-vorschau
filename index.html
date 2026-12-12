@@ -11167,7 +11167,8 @@ function zitatBadge(ok){if(ok==null)return null;
 }
 
 /* Auf jeder Seite: Disclaimer, Rechtsstand, Beratungsstellen */
-var BERATUNG=D.beratung;
+/* Zentrale Beratungsstellen: Quelle ist der Anhang (Kap. 15). Namen, Beschreibungen und Links 1:1 von dort. */
+var BERATUNG=(function(){var A=kapDaten('k15');return A&&A.beratungsstellen?A.beratungsstellen.map(function(b){return {name:b.name,was:b.beschreibung||b.text||'',url:b.link||'',am:b.geprueft_am,startseite:/Referat Schulrecht/.test(b.name)}}):D.beratung})();
 /* Telefonnummern und E-Mail-Adressen aus Rechts Liste nur in der Anzeige entfernen; kapitel.js bleibt unverändert */
 function ohneKontakt(t){
   return String(t)
@@ -11326,13 +11327,15 @@ function k11Zusatz(){
 }
 function datenschutzBeratung(){
   var alle=(K.beratungsstellen||[]).filter(function(b){return !/Schulpsychologie/.test(b.name)});
+  var A15=kapDaten('k15');
+  if(A15&&A15.beratungsstellen)alle=alle.map(function(b){var z=A15.beratungsstellen.filter(function(x){return x.name===b.name})[0];return z||b});
   var bs=alle.filter(function(b){return /Datenschutz/.test(b.name)});
   if(!bs.length)bs=alle.filter(function(b){return /^Bildungsdirektion \(Schulbehörde\)/.test(b.name)||/Referat Schulrecht/.test(b.name)});
   var hinweis=K.beratungsstellen_hinweis?pK(K.beratungsstellen_hinweis):null;
   if(!bs.length)return hinweis?el('section',{'aria-labelledby':'dsb'},el('h2',{id:'dsb',text:'Beratungsstellen'}),hinweis):null;
   if(!bs.length)return null;
   return el('section',{'aria-labelledby':'dsb'},el('h2',{id:'dsb',text:/Datenschutz/.test(bs[0].name)?'Beratung zum Datenschutz':'Zuständige Stelle'}),hinweis,
-    el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''))})));
+    el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''),b.link?[' ',ext(b.link,'Zur Seite')]:null)})));
 }
 
 function grundlagenSeite(){return KAP!=='k15'&&!(K.faelle&&K.faelle.length)}
@@ -11657,20 +11660,9 @@ function beratungSeite(){
   var out=[zurueck('#start','← Zurück zum Start'),el('h1',{text:'Hier bekommst du Hilfe'}),
     el('p',{'class':'lead',text:'Diese Stellen kannst du bei Fragen ansprechen. Die Links führen auf Seiten der Stellen und damit auf fremde Seiten. '+D.beratungGeprueft}),
     el('div',{'class':'beratung'},BERATUNG.map(function(b,i){
-      var zu=[],zn={};
-      LISTE.forEach(function(L){(L.daten.beratungsstellen||[]).forEach(function(k){if(b.passt&&b.passt.some(function(w){return k.name.indexOf(w)>=0})){var key=k.name+'|'+k.beschreibung+'|'+k.link;if(!zn[key]){zn[key]=1;zu.push(k)}}})});
-      /* Nur eine Beschreibung: die aus Rechts Kapiteln (gefiltert, ohne Dubletten). Gibt es keine, die eigene. */
-      /* Nur eine Beschreibung: die aus Rechts Kapiteln, gefiltert. Bei verschiedenen Fassungen die des letzten Kapitels. Gibt es keine, die eigene. */
-      var besch=[];
-      zu.forEach(function(k){var t=ohneKontakt(k.beschreibung);if(t)besch=[{t:t,am:k.geprueft_am}]});
-      if(/Schulpsychologie/.test(b.name)&&besch.length&&!besch.some(function(x){return /[Kk]eine Rechtsberatung/.test(x.t)}))besch[0].t=besch[0].t.replace(/\.?$/,'')+'. Keine Rechtsberatung.';
-      var kinder=[el('h2',{id:'b'+i,text:b.name})];
-      if(b.fest)besch=[];
-      if(!besch.length)kinder.push(p(b.was));
-      besch.forEach(function(x){kinder.push(p(x.t));if(x.am)kinder.push(el('p',{'class':'klein'},'(geprüft am '+x.am+')'))});
-      var links=[el('li',null,ext(b.url,(b.startseite?'Zur Startseite: ':'Zur Seite: ')+b.name))];
-      zu.forEach(function(k){if(k.link&&k.link!==b.url&&k.link.indexOf('kija-wien.at')<0)links.push(el('li',null,ext(k.link,'Zur Seite: '+k.name)))});
-      kinder.push(el('ul',{'class':'linkliste'},links));
+      var kinder=[el('h2',{id:'b'+i,text:b.name}),p(ohneKontakt(b.was))];
+      if(b.am)kinder.push(el('p',{'class':'klein'},'(geprüft am '+b.am+')'));
+      if(b.url)kinder.push(el('ul',{'class':'linkliste'},[el('li',null,ext(b.url,(b.startseite?'Zur Startseite: ':'Zur Seite: ')+b.name))]));
       return el('article',{'aria-labelledby':'b'+i},kinder);
     })),
     el('h2',{text:'Allgemeine Information und Abgrenzung'})];
