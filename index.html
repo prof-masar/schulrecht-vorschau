@@ -197,6 +197,11 @@ button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
 .gtab th,.gtab td{border:1px solid #94a3b8;padding:.4rem .55rem;text-align:left;vertical-align:top}
 .gtab thead th{background:#e2e8f0}
 .gtab td p,.gtab th p{margin:0}
+.laenderliste,.fallverz{list-style:none;padding:0;margin:.5rem 0}
+.landkarte{border:1px solid #94a3b8;border-radius:8px;padding:.5rem .8rem;margin:.6rem 0;background:#fff}
+.landkarte h3{margin:.1rem 0 .3rem}
+.landkarte p{margin:.25rem 0}
+.fallverz li{padding:.35rem 0;border-bottom:1px solid #e2e8f0}
 
 </style>
 </head>
@@ -1112,6 +1117,7 @@ window.SCHULRECHT = {
    "titel": "Aufsicht und Haftung",
    "kurz": "Aufsicht in der Schule, Unfälle und wer dafür haftet"
   },
+  {"id": "k9", "icon": "🤝", "titel": "Schulpartnerschaft", "kurz": "Elternverein, Klassen- und Schulforum, Schulgemeinschaftsausschuss"},
   {
    "id": "k10",
    "icon": "🚪",
@@ -1133,9 +1139,11 @@ window.SCHULRECHT = {
    "kurz": "Widerspruch, Beschwerde, Revision: Wege, Fristen, typische Fehler",
    "fuer": "Für Lehrkräfte"
   },
+  {"id": "k14", "icon": "ℹ️", "titel": "Was dieses Buch ist und was nicht", "kurz": "Allgemeine Information statt Einzelfallberatung"},
   {"id": "k16", "icon": "📵", "titel": "Handyverbot in der Schule", "kurz": "Rechtsgrundlage, Ausnahmen, Abnahme und Rückgabe"},
   {"id": "k17", "icon": "🛡️", "titel": "Mobbing und Kinderschutzkonzept", "kurz": "Schulrechtliche Pflichten, Kinderschutzkonzept, Meldung und Dokumentation"},
-  {"id": "k18", "icon": "🤖", "titel": "KI bei Hausübungen und Leistungsfeststellungen", "kurz": "Hausübung, Mitarbeit, vorgetäuschte Leistung"}
+  {"id": "k18", "icon": "🤖", "titel": "KI bei Hausübungen und Leistungsfeststellungen", "kurz": "Hausübung, Mitarbeit, vorgetäuschte Leistung"},
+  {"id": "k15", "icon": "📎", "titel": "Anhang", "kurz": "Bundesländer, Beratungsstellen, Glossar, Fallverzeichnis, Abkürzungen"},
  ],
  "themenK6": [
   {
@@ -8244,6 +8252,1585 @@ window.SCHULRECHT_KAPITEL_LISTE = [
   }
  },
  {
+  "id": "k14",
+  "quelle": "Kap14_Rechtsberatungsgrenze_2026-12-12_final_v4_app.json",
+  "daten": {
+   "nr": "14",
+   "datei": "Kap14_Rechtsberatungsgrenze",
+   "titel": "Was dieses Buch ist und was nicht",
+   "kurztitel": "Rechtsberatungsgrenze",
+   "untertitel": "Allgemeine Information statt Einzelfallberatung (Stand 12.12.2026)",
+   "kernnormen": "§ 8 RAO; §§ 1299, 1300 ABGB",
+   "querverweise": "Kap. 13 (Rechtsschutz), Kap. 15 (Anhang: Zuständigkeiten, Beratungsstellen)",
+   "einleitung": [
+    "Dieses Buch erklärt die Rechtslage allgemein: Normen, Verfahrensabläufe und Entscheidungen in anderen Fällen. Es beurteilt keinen konkreten Einzelfall. [E]",
+    "Die umfassende berufsmäßige Parteienvertretung ist Rechtsanwältinnen und Rechtsanwälten vorbehalten (§ 8 Abs. 2 RAO). [B]"
+   ],
+   "merksaetze": [
+    "Keine Einzelfallberatung: keine Erfolgsprognose, keine Fristberechnung für ein konkretes Datum, keine fertigen Schriftsätze. [E]",
+    "Wer sich öffentlich zu besonderer Sachkunde bekennt, muss für deren Mangel einstehen (§ 1299 ABGB). [B]",
+    "Ein Sachverständiger haftet bei entgeltlichem Rat auch für ein Versehen (§ 1300 ABGB). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 8 Abs. 2 RAO",
+     "kurz": "Vorbehalt der Rechtsanwälte (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001673&Paragraf=8&FassungVom=2026-12-12",
+     "wortlaut": "Die Befugnis zur umfassenden berufsmäßigen Parteienvertretung im Sinn des Abs. 1 ist den Rechtsanwälten vorbehalten.",
+     "quelle": "RAO_8"
+    },
+    {
+     "fundstelle": "§ 1300 ABGB",
+     "kurz": "Haftung für Rat.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=1300&FassungVom=2026-12-12",
+     "wortlaut": "Ein Sachverständiger ist auch dann verantwortlich, wenn er gegen Belohnung in Angelegenheiten seiner Kunst oder Wissenschaft aus Versehen einen nachtheiligen Rath ertheilet. Außer diesem Falle haftet ein Rathgeber nur für den Schaden, welchen er wissentlich durch Ertheilung des Rathes dem Anderen verursachet hat.",
+     "quelle": "ABGB_1300"
+    }
+   ],
+   "tab_titel": "Information oder Beratung? (Einschätzung [E])",
+   "tab_head": [
+    "Kriterium",
+    "Allgemeine Information (dieses Buch)",
+    "Einzelfallberatung (nicht hier)"
+   ],
+   "tab": [
+    [
+     "Gegenstand",
+     "Rechtslage, Normen, Abläufe, andere Fälle",
+     "Beurteilung des eigenen Sachverhalts"
+    ],
+    [
+     "Ergebnis",
+     "„Was gilt allgemein?“ mit Quelle",
+     "„Sie haben gute Chancen“"
+    ],
+    [
+     "Fristen",
+     "Allgemeine Regel mit Norm",
+     "Berechnung für ein konkretes Datum"
+    ],
+    [
+     "Schriftstücke",
+     "Aufbau eines Widerspruchs erklärt",
+     "Fertiger Schriftsatz für ein Verfahren"
+    ]
+   ],
+   "faelle": [],
+   "faelle_hinweis": "Keine Fälle aufgenommen: Rechtsprechung zur Haftung von Autorinnen und Autoren gegenüber Lesern nicht geprüft (nicht belegt).",
+   "laender": [],
+   "laender_hinweis": "Kein Länderkasten: Die zitierten Normen sind Bundesrecht.",
+   "praxis": [
+    "Für den eigenen Fall: zuerst Schulstandort, dann Bildungsdirektion; Zuständigkeiten in Kap. 15. [E]",
+    "Beurteilung im Einzelfall: Rechtsanwältin oder Rechtsanwalt (§ 8 Abs. 2 RAO). [B]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Reicht das Buch?",
+    "text": [
+     "Herr Ferdinand Z. hat am Freitag ein Zeugnis seines Sohnes bekommen. Er fragt: „Steht im Buch, bis wann genau ich in meinem Fall Widerspruch erheben muss?“",
+     "Frage: Was kann das Buch leisten?"
+    ],
+    "loesung": "Das Buch erklärt die allgemeine Regel und verweist auf Kap. 13. Ob die Frist im konkreten Fall gewahrt ist, beurteilt es nicht; dafür ist die Rechtsberatung im Einzelfall zuständig. [E]"
+   },
+   "glossar": [
+    [
+     "Parteienvertretung",
+     "Auftreten für eine andere Person vor Gericht oder Behörde (§ 8 RAO)."
+    ],
+    [
+     "Einzelfallberatung",
+     "Beurteilung des Sachverhalts einer bestimmten Person."
+    ]
+   ],
+   "offen": [
+    "Disclaimer vor Veröffentlichung anwaltlich prüfen lassen (Konzept v3, Abschnitt 4.3).",
+    "Art III EGVG (Winkelschreiberei) im RIS nicht erneut geöffnet (Abruf 404), daher nicht zitiert.",
+    "Reichweite von § 1300 ABGB gegenüber Lesern: nicht belegt."
+   ],
+   "kapitel": "14",
+   "rechtsstand": "12.12.2026",
+   "version": "final_v4",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Disclaimer vor Veröffentlichung anwaltlich prüfen lassen (Konzept v3, Abschnitt 4.3).",
+    "Art III EGVG (Winkelschreiberei) im RIS nicht erneut geöffnet (Abruf 404), daher nicht zitiert.",
+    "Reichweite von § 1300 ABGB gegenüber Lesern: nicht belegt."
+   ],
+   "dateien": {
+    "docx": "Kap14_Rechtsberatungsgrenze_2026-12-12_final_v4.docx",
+    "pdf": "Kap14_Rechtsberatungsgrenze_2026-12-12_final_v4.pdf",
+    "json": "Kap14_Rechtsberatungsgrenze_2026-12-12_final_v4.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Suchen Sie die allgemeine Rechtslage zu einem Thema?",
+     "ja": "Das passende Kapitel lesen; Normen und Entscheidungen sind mit RIS-Link angegeben.",
+     "nein": "Weiter mit der nächsten Frage."
+    },
+    {
+     "frage": "Brauchen Sie eine Beurteilung Ihres konkreten Falls oder einen Schriftsatz?",
+     "ja": "Dafür ist das Buch nicht gedacht: Rechtsanwältin oder Rechtsanwalt; Anlaufstellen in Kap. 15.",
+     "nein": "Allgemeine Information genügt; Rechtsstand 12.12.2026 beachten."
+    }
+   ]
+  }
+ },
+ {
+  "id": "k15",
+  "quelle": "Kap15_Anhang_2026-12-12_final_app.json",
+  "daten": {
+   "kapitel": "15",
+   "titel": "Anhang",
+   "version": "final",
+   "rechtsstand": "12.12.2026",
+   "disclaimer": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "bundeslaender": [
+    {
+     "land": "Burgenland",
+     "bildungsdirektion": "Bildungsdirektion für Burgenland",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-bgld.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Burgenland",
+     "verwaltungsgericht_gesetz": "Burgenländisches Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000946&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.verwaltungsgericht.bgld.gv.at/",
+     "landes_schulgesetz": "Burgenländisches Pflichtschulgesetz 1995",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 36/1995",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000390&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Kärnten",
+     "bildungsdirektion": "Bildungsdirektion für Kärnten",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-ktn.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Kärnten",
+     "verwaltungsgericht_gesetz": "Kärntner Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000253&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": null,
+     "landes_schulgesetz": "Kärntner Schulgesetz - K-SchG",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 58/2000",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000025&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Niederösterreich",
+     "bildungsdirektion": "Bildungsdirektion für Niederösterreich",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-noe.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Niederösterreich",
+     "verwaltungsgericht_gesetz": "NÖ Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrNO&Gesetzesnummer=20000045&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://lvwg.noel.gv.at/",
+     "landes_schulgesetz": "NÖ Pflichtschulgesetz 2018",
+     "landes_schulgesetz_stammfassung": "LGBl. Nr. 47/2018",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrNO&Gesetzesnummer=20001200&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Oberösterreich",
+     "bildungsdirektion": "Bildungsdirektion für Oberösterreich",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-ooe.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Oberösterreich",
+     "verwaltungsgericht_gesetz": "Oö. Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrOO&Gesetzesnummer=20000719&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.lvwg-ooe.gv.at/",
+     "landes_schulgesetz": "Oö. Pflichtschulorganisationsgesetz 1992",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 35/1992",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrOO&Gesetzesnummer=10000353&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Salzburg",
+     "bildungsdirektion": "Bildungsdirektion für Salzburg",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-sbg.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Salzburg",
+     "verwaltungsgericht_gesetz": "Salzburger Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrSbg&Gesetzesnummer=20000835&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.salzburg.gv.at/lvwg/",
+     "landes_schulgesetz": "Salzburger Schulorganisations-Ausführungsgesetz 1995",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 64/1995",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrSbg&Gesetzesnummer=10000901&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Steiermark",
+     "bildungsdirektion": "Bildungsdirektion für Steiermark",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-stmk.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Steiermark",
+     "verwaltungsgericht_gesetz": "Steiermärkisches Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrStmk&Gesetzesnummer=20000339&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.lvwg-stmk.gv.at/",
+     "landes_schulgesetz": "Steiermärkisches Pflichtschulerhaltungsgesetz 2004",
+     "landes_schulgesetz_stammfassung": "LGBl. Nr. 71/2004",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrStmk&Gesetzesnummer=20000173&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Tirol",
+     "bildungsdirektion": "Bildungsdirektion für Tirol",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://bildung-tirol.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Tirol",
+     "verwaltungsgericht_gesetz": "Landesverwaltungsgerichtsgesetz, Tiroler",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000531&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.lvwg-tirol.gv.at/",
+     "landes_schulgesetz": "Schulorganisationsgesetz 1991, Tiroler",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 84/1991",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000013&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Vorarlberg",
+     "bildungsdirektion": "Bildungsdirektion für Vorarlberg",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-vbg.gv.at/",
+     "verwaltungsgericht": "Landesverwaltungsgericht für Vorarlberg",
+     "verwaltungsgericht_gesetz": "Landesverwaltungsgerichtsgesetz",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrVbg&Gesetzesnummer=20000070&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.lvwg-vorarlberg.at/",
+     "landes_schulgesetz": "Schulerhaltungsgesetz",
+     "landes_schulgesetz_stammfassung": "LGBl.Nr. 32/1998",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrVbg&Gesetzesnummer=20000206&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "land": "Wien",
+     "bildungsdirektion": "Bildungsdirektion für Wien",
+     "bildungsdirektion_quelle": "§ 2 Abs. 2 BD-EG",
+     "bildungsdirektion_website": "https://www.bildung-wien.gv.at/",
+     "verwaltungsgericht": "Verwaltungsgericht Wien",
+     "verwaltungsgericht_gesetz": "Verwaltungsgericht Wien",
+     "verwaltungsgericht_gesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000337&FassungVom=2026-12-12",
+     "verwaltungsgericht_website": "https://www.verwaltungsgericht.wien.gv.at/",
+     "landes_schulgesetz": "Wiener Schulgesetz",
+     "landes_schulgesetz_stammfassung": "LGBl. Nr. 20/1976",
+     "landes_schulgesetz_link": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000197&FassungVom=2026-12-12",
+     "geprueft_am": "12.12.2026"
+    }
+   ],
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion für Wien · Bürger/innenservice",
+     "beschreibung": "Zuerst an den Schulstandort wenden; danach Kund/innenportal oder anonyme Eingabe.",
+     "link": "https://www.bildung-wien.gv.at/service/B-rger-innenservice.html",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Bildungsdirektion für Wien · Beratungsservice",
+     "beschreibung": "Übersicht: u. a. Hotline bei Konflikten im Klassenzimmer, Begabungsförderungszentrum (bfz).",
+     "link": "https://www.bildung-wien.gv.at/service/beratungsservice.html",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Bildungsdirektion für Wien · Referat Schulrecht (Präs/3a)",
+     "beschreibung": "Schulrechtliche Zuständigkeit in der Bildungsdirektion.",
+     "link": "https://www.bildung-wien.gv.at/ueber-uns/Referat-Pr-s-3a---Schulrecht.html",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Schulpsychologie (Bildungsministerium)",
+     "beschreibung": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung.",
+     "link": "https://www.schulpsychologie.at/",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Kinder- und Jugendanwaltschaft Wien · Bildungsombudsstelle",
+     "beschreibung": "Kostenlos und vertraulich für junge Menschen unter 18 und ihre Eltern.",
+     "link": "https://kija-wien.at/kontakt/",
+     "geprueft_am": "12.12.2026"
+    },
+    {
+     "name": "Stadt Wien · Beratung für Lehrer*innen, Schüler*innen und Eltern",
+     "beschreibung": "Übersicht der Stadt Wien (Kinder- und Jugendhilfe) zu Beratung bei Problemen in der Schule: Schulkooperationsteams (nur öffentliche Pflichtschulen), Hotline bei Konflikten im Klassenzimmer, Bildungsberatung (auch Schulrecht) und Bildungsombudsstelle.",
+     "link": "https://www.wien.gv.at/zusammenleben/beratung-schueler-lehrer-eltern",
+     "geprueft_am": "12.12.2026"
+    }
+   ],
+   "glossar": [
+    {
+     "begriff": "Abgesichertes / nicht abgesichertes Genügend",
+     "erklaerung": "Kein Gesetzesbegriff; Sprachgebrauch aus Gutachten und Rechtsprechung (F1, F2): Ein „Genügend“ gilt als nicht abgesichert, wenn es nur knapp und etwa nur durch die Mitarbeit erreicht wurde.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Abmeldung (§ 45 Abs 5)",
+     "erklaerung": "Ein Schüler einer mittleren oder höheren Schule gilt als abgemeldet, wenn er lange unentschuldigt fehlt und auf schriftliche Aufforderung binnen einer Woche keine Mitteilung schickt.",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Amtshaftung",
+     "erklaerung": "Der Rechtsträger haftet für Schäden aus hoheitlichem Handeln; das Organ nicht persönlich (§ 1, § 9 Abs 5 AHG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Arbeitsunfall (Schülerunfall)",
+     "erklaerung": "Unfall im örtlichen, zeitlichen und ursächlichen Zusammenhang mit der Schulausbildung, auch bei Schulveranstaltungen (§ 175 Abs 4, 5 ASVG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Aufschiebende Wirkung",
+     "erklaerung": "Ein Bescheid wird bis zur Entscheidung über die Beschwerde nicht vollzogen; bei der Suspendierung ausgeschlossen (§ 44 Abs 6 SchUG).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Aufsichtspflicht",
+     "erklaerung": "Pflicht der Lehrkraft, Schüler vor dem Unterricht, in Pausen, beim Verlassen der Schule und bei Veranstaltungen zu beaufsichtigen, soweit nach Alter und Reife erforderlich (§ 51 Abs 3 SchUG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Ausfolgen",
+     "erklaerung": "Übergeben an die Erziehungsberechtigten.",
+     "kapitel": "16"
+    },
+    {
+     "begriff": "Ausgleichende Maßnahmen",
+     "erklaerung": "Veränderter Rahmen der Leistungserbringung (Zeit, Raum, Form, Hilfsmittel, Assistenz) bei gleichen Anforderungen (RS 3/2026).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Ausschluss",
+     "erklaerung": "Ende des Schulbesuchs an der Schule oder an Schulen in einem Umkreis durch Bescheid (§ 49 SchUG).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Begleitperson",
+     "erklaerung": "Lehrkraft oder andere geeignete Person, die die Schulleitung für eine Schulveranstaltung festlegt (§ 2 Abs 4 SchVV).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Begleitprotokoll",
+     "erklaerung": "Dokumentation von Arbeitsablauf, Hilfsmitteln und KI-Nutzung bei der Diplomarbeit (§ 9 Abs 2 PO BMHS).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Beisitz",
+     "erklaerung": "Fachkundige Lehrperson in der Kommission bei mündlichen Prüfungen und Kompensationsprüfungen (§ 35 Abs 2 Z 4 SchUG).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Bescheid",
+     "erklaerung": "Verbindliche Einzelentscheidung einer Behörde.",
+     "kapitel": "0"
+    },
+    {
+     "begriff": "Beschlussfähigkeit",
+     "erklaerung": "Für einen Konferenzbeschluss müssen mindestens zwei Drittel der Mitglieder anwesend sein; entschieden wird mit unbedingter Mehrheit (§ 57 Abs 4 SchUG).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Beschwerde (an das BVwG)",
+     "erklaerung": "Rechtsmittel gegen den Bescheid der Bildungsdirektion. Frist nach § 73 Abs 5 SchUG: grundsätzlich vier Wochen, beim Aufsteigen zwei Wochen, nach Wiederholungsprüfungen fünf Tage.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Beschwerdevorentscheidung",
+     "erklaerung": "Entscheidung der Behörde über eine Beschwerde, bevor sie dem Verwaltungsgericht vorgelegt wird.",
+     "kapitel": "13"
+    },
+    {
+     "begriff": "Bezirksverwaltungsbehörde",
+     "erklaerung": "Bezirkshauptmannschaft bzw. in Wien der Magistrat; zuständig für die Strafe nach § 24 Abs 4 SchPflG.",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "BHS",
+     "erklaerung": "Berufsbildende höhere Schule, z. B. HAK oder HLW.",
+     "kapitel": "1"
+    },
+    {
+     "begriff": "BilDokG 2020",
+     "erklaerung": "Bildungsdokumentationsgesetz 2020; regelt u. a. die Verantwortlichkeit in § 4.",
+     "kapitel": "11"
+    },
+    {
+     "begriff": "Bildungsdirektion",
+     "erklaerung": "Zuständige Schulbehörde, in Wien die Bildungsdirektion für Wien.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Datenminimierung",
+     "erklaerung": "Nur Daten, die für den Zweck wirklich nötig sind (Art. 5 Abs. 1 lit. c DSGVO).",
+     "kapitel": "11"
+    },
+    {
+     "begriff": "Dienstbehörde",
+     "erklaerung": "Behörde, die über das Dienstverhältnis entscheidet (z. B. Bildungsdirektion).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Dienstpflichtverletzung",
+     "erklaerung": "Schuldhafter Verstoß gegen Dienstpflichten; Grundlage für Disziplinarstrafen (§ 91 BDG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Diplomarbeit",
+     "erklaerung": "Abschließende Arbeit an der BHS auf vorwissenschaftlichem Niveau mit Diplomcharakter, samt Präsentation und Diskussion (§ 34 Abs 3 Z 1 lit a SchUG).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Dislozierter Unterricht",
+     "erklaerung": "Unterricht außerhalb der Schulliegenschaft.",
+     "kapitel": "16"
+    },
+    {
+     "begriff": "Disziplinarstrafe",
+     "erklaerung": "Verweis, Geldbuße, Geldstrafe oder Entlassung (§ 92 BDG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Einzelfallberatung",
+     "erklaerung": "Beurteilung des Sachverhalts einer bestimmten Person.",
+     "kapitel": "14"
+    },
+    {
+     "begriff": "Elternverein",
+     "erklaerung": "Verein der Erziehungsberechtigten einer Schule (§ 63 SchUG).",
+     "kapitel": "9"
+    },
+    {
+     "begriff": "Entlohnungsschema pd",
+     "erklaerung": "Gehaltsschema für Vertragslehrpersonen im pädagogischen Dienst (§ 38 VBG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Erlaubnis zum Fernbleiben",
+     "erklaerung": "Vorher einzuholende Genehmigung für vorhersehbares Fehlen (§ 45 Abs 4 SchUG, § 9 Abs 6 SchPflG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Erziehungsmittel",
+     "erklaerung": "Pädagogische Reaktion auf Verhalten, z. B. Anerkennung, Aufforderung, Zurechtweisung, Gespräch, Verwarnung (§ 47 Abs 1 SchUG, § 10 Schulordnung 2024).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Fahrlässigkeit, grobe",
+     "erklaerung": "Ungewöhnlich und auffallend sorgfaltswidriges Handeln (§ 6 Abs 3 StGB); im Regress nach § 3 AHG Voraussetzung neben Vorsatz.",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Fassung",
+     "erklaerung": "Wortlaut einer Norm zu einem bestimmten Zeitpunkt.",
+     "kapitel": "0"
+    },
+    {
+     "begriff": "Fernbleiben",
+     "erklaerung": "Nichtteilnahme am Unterricht; nur bei gerechtfertigter Verhinderung, Erlaubnis oder Befreiung zulässig (§ 45 Abs 1 SchUG, § 9 Abs 2 SchPflG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Feststellungsprüfung",
+     "erklaerung": "Prüfung, wenn wegen langen Fehlens keine sichere Beurteilung für die Schulstufe möglich ist (§ 20 Abs 2 SchUG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Frühwarnsystem",
+     "erklaerung": "Pflicht nach § 19 Abs 3a SchUG, Erziehungsberechtigte unverzüglich zu informieren, wenn ein „Nicht genügend“ zum Semesterende droht, und ein beratendes Gespräch anzubieten.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Gefahr in Verzug",
+     "erklaerung": "Lage, in der ohne sofortiges Handeln eine Gefährdung droht; Beispiele in § 44 Abs 5 SchUG.",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Geheimhaltungspflicht",
+     "erklaerung": "Pflicht, amtlich bekannte Tatsachen geheim zu halten, soweit das Gesetz es verlangt (§ 46 BDG); früher „Amtsverschwiegenheit“.",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Gerechtfertigte Verhinderung",
+     "erklaerung": "Unvorhergesehener Grund wie Krankheit oder außergewöhnliches Ereignis (§ 9 Abs 3 SchPflG, § 45 Abs 2 SchUG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Gesamtbeurteilung",
+     "erklaerung": "Ergebnis der ganzen Prüfung, entschieden vom Vorsitz (§ 38 Abs 6 SchUG).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Gesamthafte Beurteilung",
+     "erklaerung": "Prüfungsleistung und Leistung der letzten Schulstufe werden zusammen beurteilt, ab 30 % Erfüllung (§ 3 LBVO-abschlPrüf).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Geschäftszahl (GZ)",
+     "erklaerung": "Aktenzeichen einer Entscheidung, z. B. W128 2334538-1 (BVwG) oder Ra 2023/10/0437 (VwGH).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Haftungsprivileg",
+     "erklaerung": "Der Schulerhalter haftet für Körperschäden aus einem Schülerunfall nur bei Vorsatz (§ 333 Abs 1 iVm § 335 Abs 3 ASVG; F1, F2).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Hausordnung",
+     "erklaerung": "Regeln des Schulstandorts für das Verhalten in der Schule (§ 44 Abs 1 SchUG).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Hoheitsverwaltung",
+     "erklaerung": "Handeln des Staates mit Befehls- und Zwangsgewalt bzw. in Vollziehung der Gesetze; Unterricht und Aufsicht an öffentlichen Schulen gehören dazu (F3, F4).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Informationscharakter",
+     "erklaerung": "Verständigungen nach § 19 SchUG (z. B. Frühwarnung) informieren nur; ein Versäumnis ändert die Note nicht (§ 19 Abs 7, VwGH 99/10/0240).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Kinderschutzkonzept",
+     "erklaerung": "Schuleigenes Konzept zum Schutz vor Gewalt (§ 4 SchO 2024).",
+     "kapitel": "17"
+    },
+    {
+     "begriff": "Kinderschutzteam",
+     "erklaerung": "Ansprechpersonen an der Schule (§ 4 Abs. 5 SchO 2024).",
+     "kapitel": "17"
+    },
+    {
+     "begriff": "Klassen- und Schulforum",
+     "erklaerung": "Gremien an Volks-, Mittel- und Sonderschulen (§ 63a SchUG).",
+     "kapitel": "9"
+    },
+    {
+     "begriff": "Klassenkonferenz",
+     "erklaerung": "Gremium der Lehrkräfte einer Klasse; berät über die Leistungsbeurteilung und entscheidet über das Aufsteigen (§ 20 Abs 6 SchUG).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Klausurprüfung (SRDP)",
+     "erklaerung": "Schriftliche, grafische oder praktische Klausurarbeiten; standardisiert in Deutsch, Fremdsprachen und angewandter Mathematik.",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Klinisch-psychologisches Gutachten",
+     "erklaerung": "Befund einer klinischen Psychologin oder eines klinischen Psychologen; zählt als Nachweis (RS 24/2021; F2).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Kommissionelle Prüfung",
+     "erklaerung": "Prüfung im Widerspruchsverfahren unter Vorsitz der Schulaufsicht, wenn die Unterlagen nicht ausreichen (§ 71 Abs 4 und 5 SchUG).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Kompensationsprüfung",
+     "erklaerung": "Mündliche Prüfung nach negativer Klausurarbeit im selben Prüfungstermin (§ 38 Abs 3 SchUG).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Körperliche Behinderung (§ 18 Abs 6 SchUG)",
+     "erklaerung": "Rechtsbegriff; laut BVwG weit auszulegen wie § 3 BEinstG, also auch psychische und Sinnesbeeinträchtigungen (F1).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Leistungsreserven",
+     "erklaerung": "Begriff der Rechtsprechung zu § 25 Abs 2 lit c SchUG: Spielraum in den übrigen Gegenständen, um die Lücke im negativen Gegenstand zu schließen.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Lese-/Rechtschreibstörung (Legasthenie)",
+     "erklaerung": "Diagnostizierte Störung nach ICD; abzugrenzen von einer bloßen Lese-/Rechtschreibschwäche (RS 24/2021).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Mandatsbescheid",
+     "erklaerung": "Bescheid ohne vorausgehendes Ermittlungsverfahren (F6, F7); gesetzliche Grundlage hier nicht eigens geprüft.",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Mitarbeit",
+     "erklaerung": "Form der Leistungsfeststellung nach § 4 LBVO: Leistungen im Unterricht, auch Hausübungen; einzelne Leistungen werden nicht gesondert benotet.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Nachteilsausgleich",
+     "erklaerung": "Kein Gesetzesbegriff; meint hier die Beurteilung nach § 18 Abs 6 SchUG unter Bedachtnahme auf eine Behinderung.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Nachtragsprüfung",
+     "erklaerung": "Gestundete Feststellungsprüfung bei unverschuldetem Versäumen (§ 20 Abs 3 SchUG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Nebenbeschäftigung",
+     "erklaerung": "Tätigkeit neben dem Dienst; erwerbsmäßige ist zu melden (§ 56 BDG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Organ",
+     "erklaerung": "Person, die in Vollziehung der Gesetze handelt; auch externe Aufsichtspersonen nach § 44a SchUG (§ 1 Abs 2 AHG; F3).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Organhaftpflicht",
+     "erklaerung": "Haftung des Organs gegenüber dem eigenen Rechtsträger für Schäden am Vermögen des Rechtsträgers (§ 1 OrgHG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Parallelklasse",
+     "erklaerung": "Andere Klasse derselben Schulstufe; Versetzung nach § 47 Abs 2 SchUG.",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Parteienvertretung",
+     "erklaerung": "Auftreten für eine andere Person vor Gericht oder Behörde (§ 8 RAO).",
+     "kapitel": "14"
+    },
+    {
+     "begriff": "Prognose (§ 25 Abs 2 lit c)",
+     "erklaerung": "Einschätzung der Klassenkonferenz, ob der Schüler trotz eines „Nicht genügend“ die nächste Schulstufe schaffen wird; gestützt auf die Leistungen in allen übrigen Pflichtgegenständen.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Provisoriale Entscheidung",
+     "erklaerung": "Entscheidung schulischer Organe (z. B. Klassenkonferenz), die mit Einbringen des Widerspruchs außer Kraft tritt (§ 71 Abs 2a SchUG).",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Pädagogisches Ermessen",
+     "erklaerung": "Spielraum der Lehrkraft bei Art und Ausmaß einer Maßnahme (F4).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Rechenstörung (Dyskalkulie)",
+     "erklaerung": "Diagnostizierte Störung nach ICD; in schwerer Ausprägung laut RS 3/2026 wie eine Körperbehinderung zu behandeln.",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Rechtssatz",
+     "erklaerung": "Im RIS veröffentlichter Kernsatz einer VwGH-Entscheidung; ersetzt nicht den Volltext.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Rechtsträger",
+     "erklaerung": "Bund, Länder, Gemeinden und andere Körperschaften, die nach dem AHG haften (§ 1 Abs 1 AHG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Regress (Rückersatz)",
+     "erklaerung": "Der Rechtsträger verlangt vom Organ Ersatz, nur bei Vorsatz oder grober Fahrlässigkeit (§ 3 AHG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Reife- und Diplomprüfung",
+     "erklaerung": "Abschließende Prüfung an berufsbildenden höheren Schulen (z. B. HLW, HAK); an der AHS heißt sie Reifeprüfung.",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Remonstration",
+     "erklaerung": "Mitteilung von Bedenken gegen eine Weisung; der Vorgesetzte muss dann schriftlich anweisen (§ 44 Abs 3 BDG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Revision",
+     "erklaerung": "Rechtsmittel an den VwGH gegen ein Erkenntnis des Verwaltungsgerichts; Frist sechs Wochen (§ 26 Abs 1 VwGG). „Außerordentlich“, wenn das Verwaltungsgericht sie nicht zugelassen hat.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Rundschreiben",
+     "erklaerung": "Schreiben an Schulen oder Behörden zur Erläuterung; Verbindlichkeit je nach Inhalt [E].",
+     "kapitel": "0"
+    },
+    {
+     "begriff": "Rüge",
+     "erklaerung": "Missbilligung durch die Behörde, wenn das Ausschlussverfahren beendet wird (§ 49 Abs 3 SchUG).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Schriftliche Aufzeichnung",
+     "erklaerung": "Über den Verlauf jeder Lehrerkonferenz zu führen (§ 57 Abs 4 SchUG); eine bestimmte Form schreibt das Gesetz nicht vor.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Schulart",
+     "erklaerung": "Typ einer Schule nach dem SchOG, z. B. Mittelschule oder BHS.",
+     "kapitel": "1"
+    },
+    {
+     "begriff": "Schulautonome Tage",
+     "erklaerung": "Vom Schulforum oder SGA zusätzlich schulfrei erklärte Tage.",
+     "kapitel": "3"
+    },
+    {
+     "begriff": "Schulbezogene Veranstaltung",
+     "erklaerung": "Vom Klassen- oder Schulforum bzw. Schulgemeinschaftsausschuss dazu erklärte Veranstaltung (§ 13a SchUG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Schulerhalter",
+     "erklaerung": "Wer eine Schule errichtet, erhält und auflässt.",
+     "kapitel": "1"
+    },
+    {
+     "begriff": "Schulfeste Stelle",
+     "erklaerung": "Einer bestimmten Schule zugeordnete Planstelle; Rechte daraus können disziplinär verloren gehen (F3).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Schulgemeinschaftsausschuss (SGA)",
+     "erklaerung": "Gremium an mittleren und höheren Schulen, PTS und Berufsschulen (§ 64 SchUG).",
+     "kapitel": "9"
+    },
+    {
+     "begriff": "Schulpflicht",
+     "erklaerung": "Pflicht, neun Schuljahre eine Schule zu besuchen.",
+     "kapitel": "2"
+    },
+    {
+     "begriff": "Schulpflichtverletzung",
+     "erklaerung": "Nichterfüllung der Pflichten nach § 24 Abs 1 bis 3 SchPflG, z. B. unentschuldigtes Fernbleiben.",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Schulsprengel",
+     "erklaerung": "Gebiet, aus dem eine Schule ihre Schülerinnen und Schüler aufnimmt.",
+     "kapitel": "1"
+    },
+    {
+     "begriff": "Schulveranstaltung",
+     "erklaerung": "Veranstaltung, die den lehrplanmäßigen Unterricht ergänzt, z. B. Sport- oder Schiwoche (§ 13 SchUG, SchVV).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Schülervertreter",
+     "erklaerung": "Klassen- bzw. Jahrgangssprecher, Schulsprecher (§ 59 SchUG).",
+     "kapitel": "9"
+    },
+    {
+     "begriff": "SGA",
+     "erklaerung": "Schulgemeinschaftsausschuss (an mittleren und höheren Schulen).",
+     "kapitel": "3"
+    },
+    {
+     "begriff": "Sonderpädagogischer Förderbedarf",
+     "erklaerung": "Mit Bescheid festgestellter Bedarf an besonderer Förderung (§ 8 SchPflG).",
+     "kapitel": "2"
+    },
+    {
+     "begriff": "Sonderpädagogischer Förderbedarf (SPF)",
+     "erklaerung": "Eigene Feststellung mit eigenen Folgen; kein ausgleichendes Mittel bei gleichem Lehrplan (Abgrenzung, nicht geprüft).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Sprengel",
+     "erklaerung": "Gebiet, dem Schulpflichtige zugeordnet sind.",
+     "kapitel": "2"
+    },
+    {
+     "begriff": "Straferkenntnis",
+     "erklaerung": "Bescheid, mit dem eine Verwaltungsstrafe verhängt wird.",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Suspendierung",
+     "erklaerung": "Vorläufige Enthebung vom Dienst bei begründetem Verdacht; keine Strafe (§ 112 BDG).",
+     "kapitel": "7"
+    },
+    {
+     "begriff": "Suspendierungsbegleitung",
+     "erklaerung": "Reintegrationsmaßnahme während der Suspendierung (§ 44 Abs 7 SchUG).",
+     "kapitel": "10"
+    },
+    {
+     "begriff": "Unerlaubtes Hilfsmittel",
+     "erklaerung": "Hilfsmittel, das bei einer Leistungsfeststellung nicht erlaubt ist.",
+     "kapitel": "18"
+    },
+    {
+     "begriff": "Unfallmeldung",
+     "erklaerung": "Meldung der Schule an den Unfallversicherungsträger binnen fünf Tagen (§ 363 ASVG).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Unmündig",
+     "erklaerung": "Wer das 14. Lebensjahr noch nicht vollendet hat (§ 1 Abs. 1 Z 1 JGG).",
+     "kapitel": "17"
+    },
+    {
+     "begriff": "Unterrichtsjahr",
+     "erklaerung": "Teil des Schuljahres ohne Hauptferien, mit zwei Semestern.",
+     "kapitel": "3"
+    },
+    {
+     "begriff": "Unzulässigkeit des Rechtswegs",
+     "erklaerung": "Das Zivilgericht darf über die Klage nicht entscheiden, z. B. bei einer Klage gegen ein Organ (§ 9 Abs 5 AHG; F3, F8).",
+     "kapitel": "8"
+    },
+    {
+     "begriff": "Verantwortlicher",
+     "erklaerung": "Stelle, die über Zwecke und Mittel der Verarbeitung entscheidet (Art. 4 Z 7 DSGVO); an Schulen grundsätzlich die Schulleitung.",
+     "kapitel": "11"
+    },
+    {
+     "begriff": "Verordnung",
+     "erklaerung": "Allgemeine Regel einer Behörde auf Grund eines Gesetzes (Art. 18 Abs. 2 B-VG).",
+     "kapitel": "0"
+    },
+    {
+     "begriff": "Verwaltungsübertretung",
+     "erklaerung": "Verstoß, den eine Verwaltungsbehörde mit Geldstrafe ahndet (§ 24 Abs 4 SchPflG).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Vorgetäuschte Leistung",
+     "erklaerung": "Leistung, die nicht selbst erbracht wurde, aber als eigene ausgegeben wird (§ 11 Abs. 4 LBVO).",
+     "kapitel": "18"
+    },
+    {
+     "begriff": "Vorwissenschaftliche/abschließende Arbeit (AHS)",
+     "erklaerung": "Entspricht an der AHS der Diplomarbeit; kann dort durch eine weitere Klausurarbeit oder mündliche Teilprüfung ersetzt werden (§ 34 Abs 5 SchUG).",
+     "kapitel": "6"
+    },
+    {
+     "begriff": "Widerspruch",
+     "erklaerung": "Rechtsmittel gegen bestimmte Entscheidungen der Schule; Frist bei der Stundung fünf Tage (F6).",
+     "kapitel": "4"
+    },
+    {
+     "begriff": "Wiedereinsetzung",
+     "erklaerung": "Antrag, eine versäumte Frist nachholen zu dürfen. Vor Vorlage der Beschwerde gestellt: Entscheidung durch die Behörde (Fall 3).",
+     "kapitel": "13"
+    },
+    {
+     "begriff": "Wiederholungsprüfung",
+     "erklaerung": "Prüfung über den Stoff der ganzen Schulstufe bei „Nicht genügend“ in einem oder zwei Pflichtgegenständen (§ 23 SchUG); in der Regel an den ersten beiden Unterrichtstagen des neuen Schuljahres.",
+     "kapitel": "5.1"
+    },
+    {
+     "begriff": "Zeitzuschlag",
+     "erklaerung": "Mehr Arbeitszeit bei Leistungsfeststellungen; Ausmaß im pädagogischen Ermessen (F4; RS 3/2026).",
+     "kapitel": "5.2"
+    },
+    {
+     "begriff": "Zustellung durch Hinterlegung",
+     "erklaerung": "Ein hinterlegtes Schriftstück gilt grundsätzlich mit dem ersten Tag der Abholfrist als zugestellt (§ 17 Abs 3 ZustG, so BVwG in F4).",
+     "kapitel": "5.1"
+    }
+   ],
+   "fallverzeichnis": [
+    {
+     "kapitel": "4",
+     "fall": "F1",
+     "gericht": "BVwG",
+     "datum": "15.12.2025",
+     "gz": "W224 2327847-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251215_W224_2327847_1_00"
+    },
+    {
+     "kapitel": "4",
+     "fall": "F2",
+     "gericht": "Landesverwaltungsgericht Niederösterreich (LVwG NÖ)",
+     "datum": "22.05.2026",
+     "gz": "LVwG-S-636/001-2026",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=LVWGT_NI_20260522_LVwG_S_636_001_2026_00"
+    },
+    {
+     "kapitel": "4",
+     "fall": "F3",
+     "gericht": "Verwaltungsgericht Wien (VGW)",
+     "datum": "05.01.2026",
+     "gz": "VGW-001/076/11480/2025",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20260105_VGW_001_076_11480_2025_00"
+    },
+    {
+     "kapitel": "4",
+     "fall": "F4",
+     "gericht": "Verwaltungsgericht Wien (VGW)",
+     "datum": "07.11.2022",
+     "gz": "VGW-001/102/11289/2022",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20221107_VGW_001_102_11289_2022_00"
+    },
+    {
+     "kapitel": "4",
+     "fall": "F5",
+     "gericht": "BVwG",
+     "datum": "09.02.2021",
+     "gz": "W203 2226540-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20210209_W203_2226540_1_00"
+    },
+    {
+     "kapitel": "4",
+     "fall": "F6",
+     "gericht": "BVwG",
+     "datum": "01.12.2026",
+     "gz": "W227 2354746-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20261201_W227_2354746_1_00"
+    },
+    {
+     "kapitel": "5.1, 5.2",
+     "fall": "F1, F1",
+     "gericht": "BVwG",
+     "datum": "12.02.2026",
+     "gz": "W128 2334538-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260212_W128_2334538_1_00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F2",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "15.12.2011",
+     "gz": "2009/10/0226",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2009100226_20111215X00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F3",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "28.04.2006",
+     "gz": "2005/10/0158",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2005100158_20060428X00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F4",
+     "gericht": "BVwG",
+     "datum": "03.11.2026",
+     "gz": "W227 2352582-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20261103_W227_2352582_1_00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F5",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "12.02.2024",
+     "gz": "Ra 2023/10/0437",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2023100437_20240212L00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F6",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "21.12.2016",
+     "gz": "Ra 2016/10/0106",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2016100106_20161221L00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F7",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "26.01.2024",
+     "gz": "Ra 2024/10/0008",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2024100008_20240126L00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F8",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "02.04.1998",
+     "gz": "97/10/0217",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_1997100217_19980402X00"
+    },
+    {
+     "kapitel": "5.1",
+     "fall": "F9",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "20.12.1999",
+     "gz": "99/10/0240",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_1999100240_19991220X00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F2",
+     "gericht": "BVwG",
+     "datum": "12.11.2025",
+     "gz": "W203 2319915-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251112_W203_2319915_1_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F3",
+     "gericht": "BVwG",
+     "datum": "10.10.2025",
+     "gz": "W129 2318706-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251010_W129_2318706_1_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F4",
+     "gericht": "BVwG",
+     "datum": "10.12.2025",
+     "gz": "W277 2321229-2",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251210_W277_2321229_2_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F5",
+     "gericht": "BVwG",
+     "datum": "16.12.2025",
+     "gz": "W277 2324347-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251216_W277_2324347_1_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F6",
+     "gericht": "BVwG",
+     "datum": "12.08.2026",
+     "gz": "W111 2348695-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260812_W111_2348695_1_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F7",
+     "gericht": "BVwG",
+     "datum": "06.10.2025",
+     "gz": "W227 2318241-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20251006_W227_2318241_1_00"
+    },
+    {
+     "kapitel": "5.2",
+     "fall": "F8",
+     "gericht": "BVwG",
+     "datum": "04.09.2024",
+     "gz": "W129 2297466-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20240904_W129_2297466_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F1",
+     "gericht": "BVwG",
+     "datum": "16.01.2017",
+     "gz": "W128 2133202-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20170116_W128_2133202_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F2",
+     "gericht": "BVwG",
+     "datum": "06.12.2021",
+     "gz": "W227 2244933-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20211206_W227_2244933_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F3",
+     "gericht": "BVwG",
+     "datum": "06.10.2022",
+     "gz": "W227 2257914-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20221006_W227_2257914_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F4",
+     "gericht": "BVwG",
+     "datum": "19.02.2024",
+     "gz": "L524 2282446-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20240219_L524_2282446_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F5",
+     "gericht": "BVwG",
+     "datum": "18.06.2018",
+     "gz": "W129 2196372-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20180618_W129_2196372_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F6",
+     "gericht": "BVwG",
+     "datum": "15.01.2019",
+     "gz": "W224 2207230-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20190115_W224_2207230_1_00"
+    },
+    {
+     "kapitel": "6",
+     "fall": "F7",
+     "gericht": "BVwG",
+     "datum": "06.06.2019",
+     "gz": "W224 2216370-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20190606_W224_2216370_1_00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F1",
+     "gericht": "BVwG",
+     "datum": "15.02.2024",
+     "gz": "W208 2271430-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20240215_W208_2271430_1_00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F2",
+     "gericht": "BVwG",
+     "datum": "24.10.2023",
+     "gz": "W208 2277981-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20231024_W208_2277981_1_00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F3",
+     "gericht": "BVwG",
+     "datum": "19.12.2024",
+     "gz": "W208 2293367-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20241219_W208_2293367_1_00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F4",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "15.10.2009",
+     "gz": "2009/09/0213",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2009090213_20091015X00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F5",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "06.04.2005",
+     "gz": "2002/09/0017",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2002090017_20050406X00"
+    },
+    {
+     "kapitel": "7",
+     "fall": "F6",
+     "gericht": "Verwaltungsgerichtshof (VwGH)",
+     "datum": "03.10.2013",
+     "gz": "2013/09/0077",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2013090077_20131003X00"
+    },
+    {
+     "kapitel": "7, 8",
+     "fall": "F7, F8",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "04.11.2026",
+     "gz": "1 Ob 126/26z",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261104_OGH0002_0010OB00126_26Z0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F1",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "18.11.2003",
+     "gz": "1 Ob 251/03y",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20031118_OGH0002_0010OB00251_03Y0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F2",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "28.01.2009",
+     "gz": "1 Ob 259/08g",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20090128_OGH0002_0010OB00259_08G0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F3",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "12.10.2004",
+     "gz": "1 Ob 296/03s",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20041012_OGH0002_0010OB00296_03S0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F4",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "27.05.2024",
+     "gz": "1 Ob 54/24h",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20240527_OGH0002_0010OB00054_24H0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F5",
+     "gericht": "Oberlandesgericht Wien (OLG Wien)",
+     "datum": "08.04.2025",
+     "gz": "14 R 191/24x",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20250408_OLG0009_01400R00191_24X0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F6",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "05.03.2024",
+     "gz": "1 Ob 23/24z",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20240305_OGH0002_0010OB00023_24Z0000_000"
+    },
+    {
+     "kapitel": "8",
+     "fall": "F7",
+     "gericht": "Oberster Gerichtshof (OGH)",
+     "datum": "13.09.2021",
+     "gz": "10 ObS 126/21h",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20210913_OGH0002_010OBS00126_21H0000_000"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F1",
+     "gericht": "BVwG",
+     "datum": "03.08.2026",
+     "gz": "W224 2346501-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260803_W224_2346501_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F2",
+     "gericht": "BVwG",
+     "datum": "12.03.2026",
+     "gz": "W128 2332870-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260312_W128_2332870_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F3",
+     "gericht": "BVwG",
+     "datum": "03.09.2026",
+     "gz": "W129 2348743-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260903_W129_2348743_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F4",
+     "gericht": "BVwG",
+     "datum": "03.06.2026",
+     "gz": "W203 2344003-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260603_W203_2344003_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F5",
+     "gericht": "BVwG",
+     "datum": "19.02.2025",
+     "gz": "I421 2298000-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20250219_I421_2298000_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F6",
+     "gericht": "BVwG",
+     "datum": "03.09.2026",
+     "gz": "W277 2348866-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260903_W277_2348866_1_00"
+    },
+    {
+     "kapitel": "10",
+     "fall": "F7",
+     "gericht": "BVwG",
+     "datum": "29.09.2026",
+     "gz": "W129 2348825-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260929_W129_2348825_1_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F1",
+     "gericht": "Datenschutzbehörde",
+     "datum": "22.06.2022",
+     "gz": "2022-0.442.409",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20220622_2022_0_442_409_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F2",
+     "gericht": "Datenschutzbehörde",
+     "datum": "08.10.2025",
+     "gz": "2025-0.477.534",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251008_2025_0_477_534_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F3",
+     "gericht": "Datenschutzbehörde",
+     "datum": "05.11.2025",
+     "gz": "2025-0.710.441",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251105_2025_0_710_441_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F4",
+     "gericht": "Datenschutzbehörde",
+     "datum": "06.09.2023",
+     "gz": "2022-0.858.901",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20230906_2022_0_858_901_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F5",
+     "gericht": "Datenschutzbehörde",
+     "datum": "19.11.2025",
+     "gz": "2025-0.946.051",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Dsk&Dokumentnummer=DSBT_20251119_2025_0_946_051_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F6",
+     "gericht": "Verwaltungsgerichtshof",
+     "datum": "03.09.2024",
+     "gz": "Ro 2022/04/0031",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2022040031_20240903J00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F7",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "05.07.2022",
+     "gz": "W252 2251431-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20220705_W252_2251431_1_00"
+    },
+    {
+     "kapitel": "11",
+     "fall": "F8",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "06.07.2026",
+     "gz": "W254 2315674-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260706_W254_2315674_1_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F1",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "14.08.2026",
+     "gz": "W227 2348583-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260814_W227_2348583_1_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F2",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "28.09.2026",
+     "gz": "W277 2351268-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260928_W277_2351268_1_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F3",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "06.10.2026",
+     "gz": "W129 2350991-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20261006_W129_2350991_1_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F4",
+     "gericht": "Verwaltungsgericht Wien",
+     "datum": "14.11.2024",
+     "gz": "VGW-101/092/14999/2024",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20241114_VGW_101_092_14999_2024_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F5",
+     "gericht": "Verwaltungsgericht Wien",
+     "datum": "20.09.2023",
+     "gz": "VGW-101/060/15502/2022",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Lvwg&Dokumentnummer=LVWGT_WI_20230920_VGW_101_060_15502_2022_00"
+    },
+    {
+     "kapitel": "13",
+     "fall": "F6",
+     "gericht": "Verwaltungsgerichtshof",
+     "datum": "13.06.2024",
+     "gz": "Ro 2023/10/0014",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Vwgh&Dokumentnummer=JWT_2023100014_20240613J00"
+    },
+    {
+     "kapitel": "17",
+     "fall": "F1",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "26.08.2026",
+     "gz": "W203 2349559-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20260826_W203_2349559_1_00"
+    },
+    {
+     "kapitel": "17",
+     "fall": "F2",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "27.02.2025",
+     "gz": "L511 2304534-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20250227_L511_2304534_1_00"
+    },
+    {
+     "kapitel": "18",
+     "fall": "F1",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "20.12.2018",
+     "gz": "W128 2204164-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20181220_W128_2204164_1_00"
+    },
+    {
+     "kapitel": "18",
+     "fall": "F2",
+     "gericht": "Bundesverwaltungsgericht",
+     "datum": "12.12.2022",
+     "gz": "W128 2262089-1",
+     "link": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bvwg&Dokumentnummer=BVWGT_20221212_W128_2262089_1_00"
+    }
+   ],
+   "abkuerzungen": [
+    {
+     "abk": "ABGB",
+     "bedeutung": "Allgemeines bürgerliches Gesetzbuch"
+    },
+    {
+     "abk": "AHG",
+     "bedeutung": "Amtshaftungsgesetz"
+    },
+    {
+     "abk": "AVG",
+     "bedeutung": "Allgemeines Verwaltungsverfahrensgesetz 1991"
+    },
+    {
+     "abk": "BD-EG",
+     "bedeutung": "Bildungsdirektionen-Einrichtungsgesetz"
+    },
+    {
+     "abk": "BDG 1979",
+     "bedeutung": "Beamten-Dienstrechtsgesetz 1979"
+    },
+    {
+     "abk": "BGBl.",
+     "bedeutung": "Bundesgesetzblatt"
+    },
+    {
+     "abk": "BilDokG 2020",
+     "bedeutung": "Bildungsdokumentationsgesetz 2020"
+    },
+    {
+     "abk": "BMB",
+     "bedeutung": "Bundesministerium für Bildung"
+    },
+    {
+     "abk": "B-VG",
+     "bedeutung": "Bundes-Verfassungsgesetz"
+    },
+    {
+     "abk": "BVwG",
+     "bedeutung": "Bundesverwaltungsgericht"
+    },
+    {
+     "abk": "DSB",
+     "bedeutung": "Datenschutzbehörde"
+    },
+    {
+     "abk": "DSGVO",
+     "bedeutung": "Datenschutz-Grundverordnung (EU) 2016/679"
+    },
+    {
+     "abk": "GZ",
+     "bedeutung": "Geschäftszahl"
+    },
+    {
+     "abk": "HAK",
+     "bedeutung": "Handelsakademie"
+    },
+    {
+     "abk": "HLW",
+     "bedeutung": "Höhere Lehranstalt für wirtschaftliche Berufe"
+    },
+    {
+     "abk": "JGG",
+     "bedeutung": "Jugendgerichtsgesetz 1988"
+    },
+    {
+     "abk": "KI",
+     "bedeutung": "Künstliche Intelligenz"
+    },
+    {
+     "abk": "LBVO",
+     "bedeutung": "Leistungsbeurteilungsverordnung"
+    },
+    {
+     "abk": "LDG 1984",
+     "bedeutung": "Landeslehrer-Dienstrechtsgesetz"
+    },
+    {
+     "abk": "LGBl.",
+     "bedeutung": "Landesgesetzblatt"
+    },
+    {
+     "abk": "LVwG",
+     "bedeutung": "Landesverwaltungsgericht"
+    },
+    {
+     "abk": "RAO",
+     "bedeutung": "Rechtsanwaltsordnung"
+    },
+    {
+     "abk": "RIS",
+     "bedeutung": "Rechtsinformationssystem des Bundes"
+    },
+    {
+     "abk": "SchO 2024",
+     "bedeutung": "Schulordnung 2024"
+    },
+    {
+     "abk": "SchOG",
+     "bedeutung": "Schulorganisationsgesetz"
+    },
+    {
+     "abk": "SchPflG",
+     "bedeutung": "Schulpflichtgesetz 1985"
+    },
+    {
+     "abk": "SchUG",
+     "bedeutung": "Schulunterrichtsgesetz"
+    },
+    {
+     "abk": "SchZG",
+     "bedeutung": "Schulzeitgesetz 1985"
+    },
+    {
+     "abk": "SGA",
+     "bedeutung": "Schulgemeinschaftsausschuss"
+    },
+    {
+     "abk": "StGB",
+     "bedeutung": "Strafgesetzbuch"
+    },
+    {
+     "abk": "VBG",
+     "bedeutung": "Vertragsbedienstetengesetz 1948"
+    },
+    {
+     "abk": "VfGH",
+     "bedeutung": "Verfassungsgerichtshof"
+    },
+    {
+     "abk": "VGW",
+     "bedeutung": "Verwaltungsgericht Wien"
+    },
+    {
+     "abk": "VwGH",
+     "bedeutung": "Verwaltungsgerichtshof"
+    },
+    {
+     "abk": "VwGVG",
+     "bedeutung": "Verwaltungsgerichtsverfahrensgesetz"
+    },
+    {
+     "abk": "VWA",
+     "bedeutung": "Vorwissenschaftliche Arbeit"
+    }
+   ],
+   "entscheidungsbaum": [
+    {
+     "frage": "Geht es um eine Schulangelegenheit in Ihrem Bundesland?",
+     "ja": "Zuständige Schulbehörde ist die Bildungsdirektion für das betreffende Land (§ 2 Abs. 2 BD-EG); Übersicht oben.",
+     "nein": "Dieses Buch behandelt nur das Schulrecht."
+    },
+    {
+     "frage": "Brauchen Sie eine Beurteilung Ihres konkreten Falls?",
+     "ja": "Siehe Kap. 14: Rechtsberatung im Einzelfall durch Rechtsanwältin oder Rechtsanwalt.",
+     "nein": "Allgemeine Information: passendes Kapitel und Glossar nutzen."
+    }
+   ]
+  }
+ },
+ {
   "id": "k16",
   "quelle": "Kap16_Handyverbot_2026-12-12_final_app.json",
   "daten": {
@@ -9294,6 +10881,177 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ]
   }
+ },
+ {
+  "id": "k9",
+  "quelle": "Kap9_Schulpartnerschaft_2026-12-12_final_app.json",
+  "daten": {
+   "nr": "9",
+   "datei": "Kap9_Schulpartnerschaft",
+   "titel": "Schulpartnerschaft",
+   "kurztitel": "Schulpartnerschaft",
+   "untertitel": "Elternverein, Klassen- und Schulforum, Schulgemeinschaftsausschuss (Stand 12.12.2026)",
+   "kernnormen": "§§ 58, 59, 61 bis 64 SchUG",
+   "querverweise": "Kap. 3 (schulfreie Tage), Kap. 8 (schulbezogene Veranstaltungen), Kap. 16 (Hausordnung), Kap. 17 (Kinderschutzkonzept)",
+   "einleitung": [
+    "Schule wird von Lehrkräften, Schülerinnen und Schülern sowie Erziehungsberechtigten gemeinsam getragen. Das SchUG gibt allen drei Gruppen Mitwirkungsrechte (§ 58 Abs. 1, § 61 Abs. 1 SchUG). [B]",
+    "Welches Gremium entscheidet, hängt von der Schulart ab: Klassen- und Schulforum an Volks-, Mittel- und Sonderschulen (§ 63a Abs. 1 SchUG), Schulgemeinschaftsausschuss (SGA) an Polytechnischen Schulen, Berufsschulen sowie mittleren und höheren Schulen, also auch an HAK und HLW (§ 64 Abs. 1 SchUG). [B]"
+   ],
+   "merksaetze": [
+    "Erziehungsberechtigte haben das Recht und die Pflicht, die Arbeit der Schule zu unterstützen (§ 61 Abs. 1 SchUG). [B]",
+    "Die Schulleitung fördert Elternvereine und bespricht deren Vorbringen mit ihnen (§ 63 Abs. 1 und 2 SchUG). [B]",
+    "Im SGA sitzen die Schulleitung und je drei Vertreter der Lehrer, Schüler und Erziehungsberechtigten (§ 64 Abs. 3 SchUG). [B]",
+    "Die Schulleitung hat im SGA keine beschließende Stimme; Stimmenthaltung ist unzulässig (§ 64 Abs. 10 SchUG). [B]",
+    "Beschlussfähig: zwei Drittel der Stimmberechtigten und mindestens je ein Mitglied jeder Gruppe (§ 64 Abs. 11 SchUG). [B]",
+    "Schülervertreter haben u. a. das Recht auf Anhörung, Information und Stellungnahme (§ 58 Abs. 2 Z 1 SchUG). [B]"
+   ],
+   "normen": [
+    {
+     "fundstelle": "§ 61 Abs. 1 SchUG",
+     "kurz": "Rechte und Pflichten der Erziehungsberechtigten (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=61&FassungVom=2026-12-12",
+     "wortlaut": "Die Erziehungsberechtigten haben das Recht und die Pflicht, die Unterrichts- und Erziehungsarbeit der Schule zu unterstützen. Sie haben das Recht auf Anhörung sowie auf Abgabe von Vorschlägen und Stellungnahmen.",
+     "quelle": "SchUG_61"
+    },
+    {
+     "fundstelle": "§ 63 Abs. 2 SchUG",
+     "kurz": "Elternverein.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=63&FassungVom=2026-12-12",
+     "wortlaut": "Die Organe des Elternvereines können dem Schulleiter und dem Klassenvorstand Vorschläge, Wünsche und Beschwerden mitteilen; der Schulleiter hat das Vorbringen des Elternvereines zu prüfen und mit den Organen des Elternvereines zu besprechen.",
+     "quelle": "SchUG_63"
+    },
+    {
+     "fundstelle": "§ 64 Abs. 3 SchUG",
+     "kurz": "Zusammensetzung des SGA (Auszug).",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=64&FassungVom=2026-12-12",
+     "wortlaut": "Dem Schulgemeinschaftsausschuß gehören der Schulleiter und je drei Vertreter der Lehrer, der Schüler und der Erziehungsberechtigten an.",
+     "quelle": "SchUG_64"
+    },
+    {
+     "fundstelle": "§ 64 Abs. 10 SchUG",
+     "kurz": "Stimmrecht im SGA.",
+     "link": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009600&Paragraf=64&FassungVom=2026-12-12",
+     "wortlaut": "Jedem Mitglied der im Schulgemeinschaftsausschuß vertretenen Gruppen (Lehrer, Schüler, Erziehungsberechtigte) kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Der Schulleiter hat keine beschließende Stimme.",
+     "quelle": "SchUG_64"
+    }
+   ],
+   "tab_titel": "Was entscheidet der SGA? (Auszug)",
+   "tab_head": [
+    "Thema",
+    "Entscheidung",
+    "Quelle"
+   ],
+   "tab": [
+    [
+     "Mehrtägige Schulveranstaltungen",
+     "SGA entscheidet",
+     "§ 64 Abs. 2 Z 1 lit. a SchUG [B]"
+    ],
+    [
+     "Schulbezogene Veranstaltung",
+     "SGA erklärt",
+     "§ 64 Abs. 2 Z 1 lit. b SchUG [B]"
+    ],
+    [
+     "Elternsprechtage (auch Termin)",
+     "SGA entscheidet",
+     "§ 64 Abs. 2 Z 1 lit. d SchUG [B]"
+    ],
+    [
+     "Hausordnung",
+     "SGA entscheidet",
+     "§ 64 Abs. 2 Z 1 lit. g SchUG [B]"
+    ],
+    [
+     "Sammlungen",
+     "SGA bewilligt",
+     "§ 64 Abs. 2 Z 1 lit. h SchUG [B]"
+    ],
+    [
+     "Schulautonome Lehrplanbestimmungen",
+     "SGA erlässt",
+     "§ 64 Abs. 2 Z 1 lit. j SchUG [B]"
+    ]
+   ],
+   "faelle": [],
+   "faelle_hinweis": "Keine Fälle aufgenommen: Rechtsprechung zur Schulpartnerschaft wurde für dieses Kapitel nicht ausgewertet (nicht belegt).",
+   "laender": [],
+   "laender_hinweis": "Länderkasten Wien entfällt: Die Schulpartnerschaft ist im SchUG (Bundesrecht) geregelt; Wiener Besonderheiten nicht geprüft.",
+   "praxis": [
+    "Tagesordnung, Anwesenheit und Beschlüsse des SGA schriftlich festhalten. [E]",
+    "Vor jeder Abstimmung die Beschlussfähigkeit prüfen (§ 64 Abs. 11 SchUG). [B]",
+    "Anliegen einzelner Eltern zuerst im Gespräch klären; Einzelaussprachen sieht § 62 Abs. 1 SchUG vor. [B]"
+   ],
+   "szene": {
+    "titel": "Fallbeispiel (erfunden): Die Skiwoche",
+    "text": [
+     "An einer HLW möchte Direktorin Hermine T. die Skiwoche für den 2. Jahrgang allein festlegen. Elternvertreterin Walburga S. meint, das sei Sache des Schulgemeinschaftsausschusses.",
+     "Frage: Wer hat recht?"
+    ],
+    "loesung": "Walburga S. Über mehrtägige Schulveranstaltungen entscheidet an einer höheren Schule der SGA (§ 64 Abs. 1 und Abs. 2 Z 1 lit. a SchUG). Die Direktorin leitet mit, hat dort aber keine beschließende Stimme (§ 64 Abs. 10 SchUG). [B]"
+   },
+   "glossar": [
+    [
+     "Schulgemeinschaftsausschuss (SGA)",
+     "Gremium an mittleren und höheren Schulen, PTS und Berufsschulen (§ 64 SchUG)."
+    ],
+    [
+     "Klassen- und Schulforum",
+     "Gremien an Volks-, Mittel- und Sonderschulen (§ 63a SchUG)."
+    ],
+    [
+     "Elternverein",
+     "Verein der Erziehungsberechtigten einer Schule (§ 63 SchUG)."
+    ],
+    [
+     "Schülervertreter",
+     "Klassen- bzw. Jahrgangssprecher, Schulsprecher (§ 59 SchUG)."
+    ]
+   ],
+   "offen": [
+    "Keine Fälle aufgenommen (Rechtsprechung zur Schulpartnerschaft nicht ausgewertet).",
+    "Wahlen (§ 59a, § 64 Abs. 4 bis 6 SchUG) nur erwähnt, nicht ausgeführt.",
+    "Kein Länderkasten."
+   ],
+   "kapitel": "9",
+   "rechtsstand": "12.12.2026",
+   "version": "final",
+   "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
+   "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 12.12.2026. Keine Rechtsberatung im Einzelfall.",
+   "beratungsstellen": [
+    {
+     "name": "Bildungsdirektion (Schulbehörde)",
+     "text": "Zuständige Behörde für Schulangelegenheiten im Land. [B] § 3 Abs. 1 BD-EG"
+    },
+    {
+     "name": "Schulpsychologie",
+     "text": "Psychosoziale Beratung sowie Schüler- und Bildungsberatung. Keine Rechtsberatung."
+    }
+   ],
+   "offene_punkte": [
+    "Keine Fälle aufgenommen (Rechtsprechung zur Schulpartnerschaft nicht ausgewertet).",
+    "Wahlen (§ 59a, § 64 Abs. 4 bis 6 SchUG) nur erwähnt, nicht ausgeführt.",
+    "Kein Länderkasten."
+   ],
+   "dateien": {
+    "docx": "Kap9_Schulpartnerschaft_2026-12-12_final.docx",
+    "pdf": "Kap9_Schulpartnerschaft_2026-12-12_final.pdf",
+    "json": "Kap9_Schulpartnerschaft_2026-12-12_final.json"
+   },
+   "app_hinweis": "Nur Information und allgemeiner Entscheidungsbaum; kein Freitext, kein KI-Chat. Lokal, nicht veröffentlicht.",
+   "entscheidungsbaum": [
+    {
+     "frage": "Ist die Schule eine mittlere oder höhere Schule, Polytechnische Schule oder Berufsschule?",
+     "ja": "Zuständig ist der Schulgemeinschaftsausschuss (§ 64 Abs. 1 SchUG).",
+     "nein": "An Volks-, Mittel- und Sonderschulen sind Klassen- und Schulforum zuständig (§ 63a Abs. 1 SchUG)."
+    },
+    {
+     "frage": "Steht die Angelegenheit in § 64 Abs. 2 SchUG (z. B. Hausordnung, mehrtägige Schulveranstaltung)?",
+     "ja": "Der SGA entscheidet; die Schulleitung hat keine beschließende Stimme (§ 64 Abs. 10 SchUG).",
+     "nein": "Kein SGA-Beschluss vorgesehen; Mitwirkungsrechte wie Anhörung und Information gelten trotzdem (§ 58 Abs. 2, § 61 Abs. 2 SchUG)."
+    }
+   ]
+  }
  }
 ];
 window.SCHULRECHT_KAPITEL = window.SCHULRECHT_KAPITEL_LISTE[0].daten;
@@ -9309,6 +11067,7 @@ function normKapitel(d){
   if(!d||typeof d.kapitel!=='string'||!/^\d+$/.test(d.kapitel)||d.kapitel_nr!=null)return d;
   var n=JSON.parse(JSON.stringify(d));
   n.kapitel_nr=parseInt(d.kapitel,10);n.kapitel=d.titel||d.kapitel;
+  if(!n.disclaimer_allgemein&&d.disclaimer)n.disclaimer_allgemein=d.disclaimer;
   n.rechtsstand_datum=d.rechtsstand_datum||String(d.rechtsstand||'').replace(/^Rechtsstand:\s*/,'');
   if(Array.isArray(d.einleitung))n.einleitung={titel:d.titel,untertitel:d.untertitel,text:d.einleitung,rechtsstand:n.rechtsstand_datum};
   n.faelle=(d.faelle||[]).map(function(f){
@@ -9337,9 +11096,9 @@ function kapDaten(id){for(var i=0;i<LISTE.length;i++)if(LISTE[i].id===id)return 
 function kapInfo(id){for(var i=0;i<D.kapitelListe.length;i++)if(D.kapitelListe[i].id===id)return D.kapitelListe[i];return {id:id,icon:'📘',titel:(kapDaten(id)||{}).kapitel||id,kurz:(kapDaten(id)||{}).faelle.length+' echte Entscheidungen von Gerichten'}}
 /* Kapitelnummer für Anzeige und Sortierung: eigene Nummer aus der Kapitelliste (z. B. 5.1), sonst kapitel_nr aus dem JSON. */
 function kapNr(id){var i=kapInfo(id);if(i&&i.nr!=null)return String(i.nr);var d=kapDaten(id);return d&&d.kapitel_nr!=null?String(d.kapitel_nr):''}
-function kapLabel(id,titel){var n=kapNr(id);return (n?'Kapitel '+n+': ':'')+titel}
+function kapLabel(id,titel){if(id==='k15')return 'Anhang';var n=kapNr(id);return (n?'Kapitel '+n+': ':'')+titel}
 function nrTeile(n){return String(n||'').split('.').map(function(x){var v=parseInt(x,10);return isNaN(v)?null:v})}
-function nrVergleich(a,b){var x=nrTeile(kapNr(a)),y=nrTeile(kapNr(b));for(var i=0;i<Math.max(x.length,y.length);i++){var p=i<x.length?x[i]:-1,q=i<y.length?y[i]:-1;if(p==null)p=9999;if(q==null)q=9999;if(p!==q)return p-q}return 0}
+function nrVergleich(a,b){if(a==='k15'||b==='k15')return a===b?0:(a==='k15'?1:-1);var x=nrTeile(kapNr(a)),y=nrTeile(kapNr(b));for(var i=0;i<Math.max(x.length,y.length);i++){var p=i<x.length?x[i]:-1,q=i<y.length?y[i]:-1;if(p==null)p=9999;if(q==null)q=9999;if(p!==q)return p-q}return 0}
 function listeSortiert(){return LISTE.slice().sort(function(a,b){return nrVergleich(a.id,b.id)})}
 function kapitelWahl(){var ids=D.kapitelListe.map(function(k){return k.id});LISTE.forEach(function(L){if(ids.indexOf(L.id)<0)ids.push(L.id)});return ids.map(kapInfo).sort(function(a,b){return nrVergleich(a.id,b.id)})}
 function themenVon(id){if(id==='lb')return D.themen;var ki=kapInfo(id);if(ki&&ki.direkt)return [];var t=D['themen'+id.toUpperCase()];if(t)return t;var kd=kapDaten(id);return kd?[{id:'alle',icon:'⚖️',kachel:'Welche Entscheidungen gibt es?',kurz:'Alle Fälle dieses Kapitels',faelle:kd.faelle.map(function(f){return f.id}),weiter:[]}]:[]}
@@ -9568,13 +11327,13 @@ function datenschutzBeratung(){
     el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''))})));
 }
 
-function grundlagenSeite(){return !(K.faelle&&K.faelle.length)}
+function grundlagenSeite(){return KAP!=='k15'&&!(K.faelle&&K.faelle.length)}
 function grundlagenInhalt(){
   var out=[];
   if(grundlagenSeite()&&K.einleitung&&K.einleitung.text)K.einleitung.text.forEach(function(x){out.push(pK(x))});
   if(K.kernnormen)out.push(el('p',{'class':'klein'},el('b',{text:'Wichtigste Regeln: '}),txt(K.kernnormen)));
   if(K.tab&&K.tab.length){
-    out.push(el('h2',{text:K.tab_titel||'Überblick'}));
+    out.push(el('h2',null,txt(kzChips(K.tab_titel||'Überblick').length?ohneKz(K.tab_titel||'Überblick'):(K.tab_titel||'Überblick')),' ',kzChips(K.tab_titel||'')));
     out.push(el('div',{'class':'tabwrap'},el('table',{'class':'gtab'},
       K.tab_head?el('thead',null,el('tr',null,K.tab_head.map(function(h){return el('th',{scope:'col'},txt(h))}))):null,
       el('tbody',null,K.tab.map(function(r){return el('tr',null,r.map(function(c,i){return i===0?el('th',{scope:'row'},pK(c)):el('td',null,pK(c))}))})))));
@@ -9589,6 +11348,55 @@ function grundlagenInhalt(){
   if(K.querverweise)out.push(el('p',null,el('b',{text:'Siehe auch: '}),txt(K.querverweise)));
   return out;
 }
+
+/* Anhang (Kap. 15): Bundesländer-Übersicht, Verweis auf die zentrale Beratungsliste, Glossar aus allen Kapiteln, Fallverzeichnis mit Links, Abkürzungen. */
+function nrZuId(n){n=String(n).trim();if(n==='5.1')return 'lb';if(n==='5.2')return 'k5';return 'k'+n}
+function anhangInhalt(){
+  var out=[];
+  if(K.bundeslaender&&K.bundeslaender.length){
+    out.push(el('h2',{text:'Bundesländer: Bildungsdirektion, Verwaltungsgericht, Landesgesetz'}));
+    out.push(el('ul',{'class':'laenderliste'},K.bundeslaender.map(function(l){
+      return el('li',{'class':'landkarte'},el('h3',{text:l.land}),
+        el('p',null,el('b',{text:'Bildungsdirektion: '}),txt(l.bildungsdirektion),l.bildungsdirektion_quelle?' ('+l.bildungsdirektion_quelle+')':''),
+        l.bildungsdirektion_website?el('p',null,ext(l.bildungsdirektion_website,'Website: '+l.bildungsdirektion)):null,
+        el('p',null,el('b',{text:'Verwaltungsgericht: '}),txt(l.verwaltungsgericht)),
+        l.verwaltungsgericht_gesetz?el('p',{'class':'klein'},'Grundlage: ',l.verwaltungsgericht_gesetz_link?ext(l.verwaltungsgericht_gesetz_link,l.verwaltungsgericht_gesetz):txt(l.verwaltungsgericht_gesetz)):null,
+        l.verwaltungsgericht_website?el('p',null,ext(l.verwaltungsgericht_website,'Website: '+l.verwaltungsgericht)):null,
+        el('p',null,el('b',{text:'Landesgesetz für Pflichtschulen: '}),l.landes_schulgesetz_link?ext(l.landes_schulgesetz_link,l.landes_schulgesetz):txt(l.landes_schulgesetz),l.landes_schulgesetz_stammfassung?' ('+l.landes_schulgesetz_stammfassung+')':''),
+        l.geprueft_am?el('p',{'class':'klein'},'Geprüft am '+l.geprueft_am):null);
+    })));
+  }
+  out.push(el('h2',{text:'Beratungsstellen'}),el('p',null,el('a',{'class':'lb-btn zweit',href:'#beratung'},'Zu den Beratungsstellen')));
+  out.push(el('h2',{text:'Glossar'}),el('p',null,el('a',{'class':'lb-btn zweit',href:P('begriffe')},'Wörter einfach erklärt: alle Begriffe')));
+  if(K.fallverzeichnis&&K.fallverzeichnis.length){
+    out.push(el('h2',{text:'Fallverzeichnis'}));
+    out.push(el('ul',{'class':'fallverz'},K.fallverzeichnis.map(function(f){
+      var ks=String(f.kapitel).split(',').map(function(x){return x.trim()}), fs=String(f.fall).split(',').map(function(x){return x.trim()});
+      var links=ks.map(function(k,i){var id=nrZuId(k), fid=fs[i]||fs[0], kd=kapDaten(id);var c=kd&&(kd.faelle||[]).filter(function(x){return x.id===fid})[0];
+        return el('a',{'class':'kapverweis',href:'#k/'+id+'/fall/'+fid},'Kapitel '+k+', Fall '+fid+(c?': '+c.titel:''))});
+      return el('li',null,links.map(function(a,i){return el('span',null,i?', ':'',a)}),el('span',{'class':'klein'},' · '+f.gericht+' · '+f.datum+' · GZ '+f.gz),f.link?el('span',{'class':'klein'},' · ',ext(f.link,'Im RIS lesen: '+f.gz)):null);
+    })));
+  }
+  if(K.abkuerzungen&&K.abkuerzungen.length){
+    out.push(el('h2',{text:'Abkürzungen'}));
+    out.push(el('dl',{'class':'begriffe'},K.abkuerzungen.reduce(function(a,x){a.push(el('dt',{text:x.abk}),el('dd',null,txt(x.bedeutung)));return a},[])));
+  }
+  return out;
+}
+function glossarAlle(){
+  var seen={}, out=[];
+  listeSortiert().forEach(function(L){
+    var d=L.daten, liste=(d.glossar_einfach&&d.glossar_einfach.length)?d.glossar_einfach:(d.glossar||[]);
+    liste.forEach(function(g,i){
+      var b=Array.isArray(g)?g[0]:g.begriff; if(!b)return;
+      var key=b.trim().toLowerCase(); if(seen[key])return; seen[key]=1;
+      var e=Array.isArray(g)?g[1]:(g.erklaerung_einfach||g.erklaerung);
+      var fach=(!Array.isArray(g)&&d.glossar_einfach&&d.glossar&&d.glossar[i]&&d.glossar[i].begriff===b)?d.glossar[i]:null;
+      out.push({b:b,e:e,fach:fach,kap:L.id});
+    });
+  });
+  return out.sort(function(a,b){return a.b.localeCompare(b.b,'de')});
+}
 function kapitelSeite(){
   var gl=grundlagenSeite();
   var kl=gl?[]:[['entscheidungen','⚖️','Echte Entscheidungen von Gerichten']];
@@ -9600,11 +11408,11 @@ function kapitelSeite(){
   if(K.checkliste_schueler||K.checkliste_pflicht||K.checkliste_empfehlung||K.checkliste)kl.push(['checkliste','✅',anzeige(KAP).ohneSchuelerCheckliste?'Checkliste für '+(anzeige(KAP).zielgruppe||K.zielgruppe||'Lehrkräfte'):'Checkliste für Schülerinnen, Schüler und Eltern'],['beratung','🤝','Hier bekommst du Hilfe']);
   return [
     zurueck('#start','← Alle Kapitel'),
-    el('h1',{text:gl?'Grundlagen':kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
-    el('p',{'class':'lead'},el('b',{text:kapLabel(KAP,K.kapitel)})),
+    el('h1',{text:KAP==='k15'?'Anhang':gl?'Grundlagen':kapInfo(KAP).direkt?'Fälle und Inhalte':'Was ist los?'}),
+    KAP==='k15'?null:el('p',{'class':'lead'},el('b',{text:kapLabel(KAP,K.kapitel)})),
     kapInfo(KAP).fuer?el('p',{'class':'chips'},chip(kapInfo(KAP).fuer)):null,
-    gl?el('p',{'class':'lead',text:K.untertitel||''}):kapInfo(KAP).direkt?el('p',{'class':'lead',text:'Hier stehen die Fälle und Inhalte dieses Kapitels.'}):    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
-    gl?grundlagenInhalt():kapInfo(KAP).direkt?null:el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
+    KAP==='k15'?null:gl?el('p',{'class':'lead',text:K.untertitel||''}):kapInfo(KAP).direkt?el('p',{'class':'lead',text:'Hier stehen die Fälle und Inhalte dieses Kapitels.'}):    el('p',{'class':'lead',text:themenVon(KAP).some(function(t){return t.geregelt})?'Such dir aus, worum es geht. Du bekommst eine kurze Erklärung, wie es im Gesetz steht, und echte Entscheidungen von Gerichten dazu.':'Such dir aus, worum es geht. Du bekommst echte Entscheidungen von Gerichten dazu, zuerst kurz und einfach erklärt.'}),
+    KAP==='k15'?anhangInhalt():gl?grundlagenInhalt():kapInfo(KAP).direkt?null:el('ul',{'class':'kacheln'},themenVon(KAP).map(function(t){
       return el('li',null,el('a',{'class':'kachel',href:P('t/'+t.id)},
         el('span',{'class':'sym','aria-hidden':'true',text:t.icon}),
         el('span',null,el('b',{text:t.kachel}),el('span',{'class':'kurz',text:t.kurz}))));
@@ -9867,6 +11675,8 @@ function beratungSeite(){
 }
 
 function begriffeSeite(){
+  if(KAP==='k15')return [zurueck(),el('h1',{text:'Wörter einfach erklärt'}),el('p',{'class':'lead',text:'Alle Begriffe aus den Kapiteln, alphabetisch.'}),
+    el('dl',{'class':'begriffe'},glossarAlle().reduce(function(a,g){a.push(el('dt',{text:g.b}),el('dd',null,pK(g.e),g.fach?el('details',{'class':'ausg fach'},el('summary',{text:'Fachfassung: '+g.b}),pK(g.fach.erklaerung)):null,el('p',{'class':'klein'},el('a',{'class':'kapverweis',href:'#k/'+g.kap+'/begriffe'},'Aus '+kapLabel(g.kap,(kapDaten(g.kap)||{}).kapitel||'')))));return a},[])),fussblock()];
   if(!K.glossar_einfach)return [zurueck(),el('h1',{text:'Wörter einfach erklärt'}),
     el('dl',{'class':'begriffe'},(K.glossar||[]).reduce(function(a,b){a.push(el('dt',{text:b.begriff}),el('dd',null,pK(b.erklaerung)));return a},[])),fussblock()];
   return [zurueck(),el('h1',{text:'Wörter einfach erklärt'}),
