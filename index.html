@@ -204,6 +204,8 @@ button.baumknopf{min-height:48px;min-width:7rem;font-size:1.1rem}
 .landkarte p{margin:.25rem 0}
 .fallverz li{padding:.35rem 0;border-bottom:1px solid #e2e8f0}
 
+.abschnittziel{scroll-margin-top:1rem}.abschnittziel:focus{outline:3px solid currentColor;outline-offset:3px}
+
 </style>
 </head>
 <body>
@@ -9552,7 +9554,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
  },
  {
   "id": "k17",
-  "quelle": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v5_app.json",
+  "quelle": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v6_app.json",
   "daten": {
    "nr": "17",
    "datei": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung",
@@ -9565,9 +9567,31 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Montagmorgen, 2. Klasse einer Mittelschule. Der Klassenvorstand Tobias R. sieht bei der Schülerin Marlene S. blaue Flecken am Oberarm. Marlene sagt nur: „Das war mein Papa.“ Tobias R. weiß nicht, ob er selbst die Kinder- und Jugendhilfe verständigen muss oder ob das die Direktion macht."
     ],
     "fragen": [
-     "Was darf und was muss die Lehrkraft sofort tun? → Abschnitt 1 und 2",
-     "Wann muss die Schule die Kinder- und Jugendhilfe verständigen? → Abschnitt 2",
-     "Muss die Schule auch die Polizei verständigen? → Abschnitt 2 und 4"
+     "Was darf und was muss die Lehrkraft sofort tun? → 17.1 und 17.2",
+     "Wann muss die Schule die Kinder- und Jugendhilfe verständigen? → 17.2",
+     "Muss die Schule auch die Polizei verständigen? → 17.2 und 17.4"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Was darf und was muss die Lehrkraft sofort tun? → 17.1 und 17.2",
+      "ziel": [
+       "17.1",
+       "17.2"
+      ]
+     },
+     {
+      "text": "Wann muss die Schule die Kinder- und Jugendhilfe verständigen? → 17.2",
+      "ziel": [
+       "17.2"
+      ]
+     },
+     {
+      "text": "Muss die Schule auch die Polizei verständigen? → 17.2 und 17.4",
+      "ziel": [
+       "17.2",
+       "17.4"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -9737,7 +9761,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v5",
+   "version": "v6",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -9758,9 +9782,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v5.docx",
-    "pdf": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v5.pdf",
-    "json": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v5_app.json"
+    "docx": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v6.docx",
+    "pdf": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v6.pdf",
+    "json": "Kap17_Verdacht_Gewalt_Kindeswohlgefaehrdung_2026-12-13_v6_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -9772,12 +9796,16 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise „→ Abschnitt N“ auf Abschnitts-IDs des Kapitels umgestellt (z. B. → 17.2); _app.json: ziel je Verweis."
    }
   }
  },
  {
   "id": "k18",
-  "quelle": "Kap18_Medikamente_Schule_2026-12-13_v4_app.json",
+  "quelle": "Kap18_Medikamente_Schule_2026-12-13_v5_app.json",
   "daten": {
    "nr": "18",
    "datei": "Kap18_Medikamente_Schule",
@@ -9790,9 +9818,30 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Der Schüler Florian H. (9 Jahre) braucht wegen einer chronischen Erkrankung jeden Tag um 12 Uhr eine Tablette. Seine Mutter bittet die Klassenlehrerin Nora W., ihm die Tablette zu geben. Nora W. fragt sich, ob sie das darf und ob sie es tun muss."
     ],
     "fragen": [
-     "Darf eine Lehrkraft einem Kind ein Medikament geben? → Abschnitt 1 und 2",
-     "Kann die Direktion das anordnen? → Abschnitt 2",
-     "Wessen Einwilligung ist nötig? → Abschnitt 2"
+     "Darf eine Lehrkraft einem Kind ein Medikament geben? → 18.1 und 18.2",
+     "Kann die Direktion das anordnen? → 18.2",
+     "Wessen Einwilligung ist nötig? → 18.2"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Darf eine Lehrkraft einem Kind ein Medikament geben? → 18.1 und 18.2",
+      "ziel": [
+       "18.1",
+       "18.2"
+      ]
+     },
+     {
+      "text": "Kann die Direktion das anordnen? → 18.2",
+      "ziel": [
+       "18.2"
+      ]
+     },
+     {
+      "text": "Wessen Einwilligung ist nötig? → 18.2",
+      "ziel": [
+       "18.2"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -9932,7 +9981,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v4",
+   "version": "v5",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -9953,9 +10002,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap18_Medikamente_Schule_2026-12-13_v4.docx",
-    "pdf": "Kap18_Medikamente_Schule_2026-12-13_v4.pdf",
-    "json": "Kap18_Medikamente_Schule_2026-12-13_v4_app.json"
+    "docx": "Kap18_Medikamente_Schule_2026-12-13_v5.docx",
+    "pdf": "Kap18_Medikamente_Schule_2026-12-13_v5.pdf",
+    "json": "Kap18_Medikamente_Schule_2026-12-13_v5_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -9968,12 +10017,16 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise „→ Abschnitt N“ auf Abschnitts-IDs des Kapitels umgestellt (z. B. → 17.2); _app.json: ziel je Verweis."
    }
   }
  },
  {
   "id": "k19",
-  "quelle": "Kap19_Getrennte_Eltern_2026-12-13_v3_app.json",
+  "quelle": "Kap19_Getrennte_Eltern_2026-12-13_v4_app.json",
   "daten": {
    "nr": "19",
    "datei": "Kap19_Getrennte_Eltern",
@@ -9986,9 +10039,30 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Die Eltern von Jonas P. (4. Klasse Volksschule) leben getrennt. Der Vater meldet Jonas schriftlich für den Schulstufenwechsel an. Zwei Tage später schreibt die Mutter der Direktion, sie ziehe diesen Antrag zurück. Die Schulkonferenz fragt sich, welcher Wunsch gilt."
     ],
     "fragen": [
-     "Wer ist erziehungsberechtigt? → Abschnitt 2",
-     "Gilt die Erklärung eines Elternteils auch für den anderen? → Abschnitt 2",
-     "Was tun, wenn Eltern einander widersprechen? → Abschnitt 3 und 4"
+     "Wer ist erziehungsberechtigt? → 19.2",
+     "Gilt die Erklärung eines Elternteils auch für den anderen? → 19.2",
+     "Was tun, wenn Eltern einander widersprechen? → 19.3 und 19.4"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Wer ist erziehungsberechtigt? → 19.2",
+      "ziel": [
+       "19.2"
+      ]
+     },
+     {
+      "text": "Gilt die Erklärung eines Elternteils auch für den anderen? → 19.2",
+      "ziel": [
+       "19.2"
+      ]
+     },
+     {
+      "text": "Was tun, wenn Eltern einander widersprechen? → 19.3 und 19.4",
+      "ziel": [
+       "19.3",
+       "19.4"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -10158,7 +10232,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v3",
+   "version": "v4",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -10179,9 +10253,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap19_Getrennte_Eltern_2026-12-13_v3.docx",
-    "pdf": "Kap19_Getrennte_Eltern_2026-12-13_v3.pdf",
-    "json": "Kap19_Getrennte_Eltern_2026-12-13_v3_app.json"
+    "docx": "Kap19_Getrennte_Eltern_2026-12-13_v4.docx",
+    "pdf": "Kap19_Getrennte_Eltern_2026-12-13_v4.pdf",
+    "json": "Kap19_Getrennte_Eltern_2026-12-13_v4_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -10193,6 +10267,10 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise „→ Abschnitt N“ auf Abschnitts-IDs des Kapitels umgestellt (z. B. → 17.2); _app.json: ziel je Verweis."
    }
   }
  },
@@ -10410,7 +10488,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
  },
  {
   "id": "k20",
-  "quelle": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v4_app.json",
+  "quelle": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v7_app.json",
   "daten": {
    "nr": "20",
    "datei": "Kap20_Volljaehrige_Schueler_9_Schulstufe",
@@ -10423,9 +10501,29 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Fabio M. ist 16 und besucht die 10. Schulstufe. Er ist mit der Entscheidung nicht einverstanden, dass er nicht aufsteigen darf, und bringt selbst einen Widerspruch ein. Seine Eltern wissen davon nichts. Die Schule fragt, ob der Widerspruch zulässig ist."
     ],
     "fragen": [
-     "Wer vertritt minderjährige Schülerinnen und Schüler? → Abschnitt 2",
-     "Wann dürfen sie selbst handeln? → Abschnitt 2",
-     "Wem wird eine Entscheidung zugestellt? → Abschnitt 2"
+     "Wer vertritt minderjährige Schülerinnen und Schüler? → 20.2",
+     "Wann dürfen sie selbst handeln? → 20.2",
+     "Wem wird eine Entscheidung zugestellt? → 20.2"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Wer vertritt minderjährige Schülerinnen und Schüler? → 20.2",
+      "ziel": [
+       "20.2"
+      ]
+     },
+     {
+      "text": "Wann dürfen sie selbst handeln? → 20.2",
+      "ziel": [
+       "20.2"
+      ]
+     },
+     {
+      "text": "Wem wird eine Entscheidung zugestellt? → 20.2",
+      "ziel": [
+       "20.2"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -10524,14 +10622,15 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "datum": "05.09.2025",
      "gz": "W277 2317256-1",
      "link": "https://www.ris.bka.gv.at/Dokumente/Bvwg/BVWGT_20250905_W277_2317256_1_00/BVWGT_20250905_W277_2317256_1_00.html",
-     "rechtskraft": "Revision zugelassen; Ausgang beim VwGH nicht geprüft [E]",
+     "rechtskraft": "Revision zugelassen; Ausgang/Rechtskraft nicht belegt [E]",
      "sachverhalt": "Eine minderjährige Schülerin einer höheren Schule brachte selbst Widerspruch gegen die Entscheidung ein, dass sie nicht aufsteigen darf. Die Behörde wies den Widerspruch zurück, weil sie nicht volljährig war.",
      "rechtsfrage": "Darf die Behörde den Widerspruch zurückweisen, und heilt die spätere Volljährigkeit den Mangel?",
      "entscheidung": "[B] Der Widerspruch gegen das Nichtaufsteigen ist von § 68 nicht umfasst. Die Behörde hätte aber zunächst Gelegenheit geben müssen, die Genehmigung der Erziehungsberechtigten einzuholen. Da die Schülerin inzwischen volljährig war, war das nicht mehr nötig; der Widerspruch war inhaltlich zu behandeln. Der Bescheid wurde aufgehoben.",
      "praxis": [
       "[E] Bringt eine minderjährige Person selbst einen Widerspruch ein, nicht vorschnell zurückweisen; die Schulleitung bzw. Schulaufsicht klärt die Vertretung.",
       "[E] Die Revision ist zugelassen: vor Verwendung prüfen, ob der VwGH entschieden hat."
-     ]
+     ],
+     "rechtskraft_pruefung_r26": "RIS 13.12.2026: BVwG 05.09.2025, W277 2317256-1, Spruch B: Revision gemäß Art. 133 Abs. 4 B-VG zulässig. Suche im RIS (VwGH, VfGH) nach der GZ ohne Treffer; Ausgang und Rechtskraft daher nicht belegt."
     }
    ],
    "checkliste": [
@@ -10590,7 +10689,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v4",
+   "version": "v7",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -10611,9 +10710,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v4.docx",
-    "pdf": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v4.pdf",
-    "json": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v4_app.json"
+    "docx": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v7.docx",
+    "pdf": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v7.pdf",
+    "json": "Kap20_Volljaehrige_Schueler_9_Schulstufe_2026-12-13_v7_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -10625,12 +10724,16 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise auf Abschnitts-IDs umgestellt; Kap. 20 F2 Rechtskraft-Formulierung vereinheitlicht."
    }
   }
  },
  {
   "id": "k21",
-  "quelle": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v4_app.json",
+  "quelle": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v5_app.json",
   "daten": {
    "nr": "21",
    "datei": "Kap21_Schulveranstaltungen_Kosten",
@@ -10643,9 +10746,29 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Für die Schiwoche der 3. Klasse einer Mittelschule verlangt die Schule einen Kostenbeitrag für Bus, Quartier, Liftkarte und einen Beitrag „für Organisation“. Die Mutter von Selina B. fragt, ob ihre Tochter mitfahren muss und welche Kosten sie zahlen muss."
     ],
     "fragen": [
-     "Müssen Schülerinnen und Schüler an einer Schulveranstaltung teilnehmen? → Abschnitt 2",
-     "Welche Kosten dürfen verlangt werden? → Abschnitt 2",
-     "Wer entscheidet über die Kosten mehrtägiger Veranstaltungen? → Abschnitt 2"
+     "Müssen Schülerinnen und Schüler an einer Schulveranstaltung teilnehmen? → 21.2",
+     "Welche Kosten dürfen verlangt werden? → 21.2",
+     "Wer entscheidet über die Kosten mehrtägiger Veranstaltungen? → 21.2"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Müssen Schülerinnen und Schüler an einer Schulveranstaltung teilnehmen? → 21.2",
+      "ziel": [
+       "21.2"
+      ]
+     },
+     {
+      "text": "Welche Kosten dürfen verlangt werden? → 21.2",
+      "ziel": [
+       "21.2"
+      ]
+     },
+     {
+      "text": "Wer entscheidet über die Kosten mehrtägiger Veranstaltungen? → 21.2",
+      "ziel": [
+       "21.2"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -10795,7 +10918,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v4",
+   "version": "v5",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -10816,9 +10939,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v4.docx",
-    "pdf": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v4.pdf",
-    "json": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v4_app.json"
+    "docx": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v5.docx",
+    "pdf": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v5.pdf",
+    "json": "Kap21_Schulveranstaltungen_Kosten_2026-12-13_v5_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -10830,12 +10953,16 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise „→ Abschnitt N“ auf Abschnitts-IDs des Kapitels umgestellt (z. B. → 17.2); _app.json: ziel je Verweis."
    }
   }
  },
  {
   "id": "k22",
-  "quelle": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v3_app.json",
+  "quelle": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v4_app.json",
   "daten": {
    "nr": "22",
    "datei": "Kap22_Fotos_Videos_Elternchats",
@@ -10848,9 +10975,30 @@ window.SCHULRECHT_KAPITEL_LISTE = [
      "Nach dem Wandertag stellt ein Vater das Klassenfoto in die Eltern-Chatgruppe. Einige Kinder sind gut erkennbar. Die Klassenvorständin Amira T. wird gefragt, ob die Schule das Foto selbst in die Gruppe stellen darf und was sie Eltern sagen soll."
     ],
     "fragen": [
-     "Was schützt das Bild einer Person? → Abschnitt 2",
-     "Wann braucht die Schule eine gesetzliche Grundlage? → Abschnitt 2 und 3",
-     "Was gilt für private Elternchats? → Abschnitt 4"
+     "Was schützt das Bild einer Person? → 22.2",
+     "Wann braucht die Schule eine gesetzliche Grundlage? → 22.2 und 22.3",
+     "Was gilt für private Elternchats? → 22.4"
+    ],
+    "fragen_verweise": [
+     {
+      "text": "Was schützt das Bild einer Person? → 22.2",
+      "ziel": [
+       "22.2"
+      ]
+     },
+     {
+      "text": "Wann braucht die Schule eine gesetzliche Grundlage? → 22.2 und 22.3",
+      "ziel": [
+       "22.2",
+       "22.3"
+      ]
+     },
+     {
+      "text": "Was gilt für private Elternchats? → 22.4",
+      "ziel": [
+       "22.4"
+      ]
+     }
     ]
    },
    "einleitung": [
@@ -11004,7 +11152,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    ],
    "kontaktwege": "Kontaktwege: Anhang 23",
    "rechtsstand": "13.12.2026",
-   "version": "v3",
+   "version": "v4",
    "kennzeichnung": "[B] = belegt (Norm oder Entscheidung im RIS bzw. auf EUR-Lex geöffnet); [E] = Einschätzung bzw. Empfehlung des Autors.",
    "disclaimer_allgemein": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "entscheidungsbaum": [
@@ -11025,9 +11173,9 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     }
    ],
    "dateien": {
-    "docx": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v3.docx",
-    "pdf": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v3.pdf",
-    "json": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v3_app.json"
+    "docx": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v4.docx",
+    "pdf": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v4.pdf",
+    "json": "Kap22_Fotos_Videos_Elternchats_2026-12-13_v4_app.json"
    },
    "app_hinweis": "Ja/Nein-Baum: jeder Nein-Zweig hat einen eigenen Text.",
    "renummerierung_r24": {
@@ -11039,16 +11187,20 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Verweise „→ Abschnitt N“ auf Abschnitts-IDs des Kapitels umgestellt (z. B. → 17.2); _app.json: ziel je Verweis."
    }
   }
  },
  {
   "id": "k23",
-  "quelle": "Kap23_Anhang_2026-12-12_final_v8_app.json",
+  "quelle": "Kap23_Anhang_2026-12-12_final_v9_app.json",
   "daten": {
    "kapitel": "23",
    "titel": "Anhang",
-   "version": "final_v8",
+   "version": "final_v9",
    "rechtsstand": "13.12.2026",
    "disclaimer": "Allgemeine Information zum Rechtsstand 13.12.2026. Keine Rechtsberatung im Einzelfall.",
    "kennzeichnung": "[B] = belegt (Norm im RIS geöffnet, Fassung vom 12.12.2026); [E] = Einschätzung/Praxishinweis des Autors; „nicht belegt“ = keine geprüfte Quelle.",
@@ -11886,7 +12038,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     },
     {
      "kapitel": "5.1, 5.2",
-     "fall": "F1, F1",
+     "fall": "5.1 F1; 5.2 F1",
      "gericht": "BVwG",
      "datum": "12.02.2026",
      "gz": "W128 2334538-1",
@@ -12119,7 +12271,7 @@ window.SCHULRECHT_KAPITEL_LISTE = [
     },
     {
      "kapitel": "7, 8",
-     "fall": "F7, F8",
+     "fall": "7 F7; 8 F8",
      "gericht": "Oberster Gerichtshof (OGH)",
      "datum": "04.11.2026",
      "gz": "1 Ob 126/26z",
@@ -13600,6 +13752,10 @@ window.SCHULRECHT_KAPITEL_LISTE = [
    "lektorat_r25": {
     "rechtsstand": "13.12.2026",
     "hinweis": "Titel vereinheitlicht (Überschriftstitel), Kopf-/Fußzeile auf neue Kapitelnummer."
+   },
+   "korrektur_r26": {
+    "rechtsstand": "13.12.2026",
+    "hinweis": "Fallverzeichnis: Sammeleinträge „F1, F1“ → „5.1 F1; 5.2 F1“, „F7, F8“ → „7 F7; 8 F8“."
    }
   }
  },
@@ -14180,7 +14336,7 @@ function fallTitel(f,zusatz){
   return f.titel+(z?' ('+z+')':'');
 }
 function kopf(e,sep){return e.gericht+(e.art?sep+e.art:'')+' vom '+e.datum+(e.gz?(sep===', '?', GZ ':' · GZ ')+e.gz:'')}
-function rkZusatz(f){return f.entscheidung&&typeof f.entscheidung.fundstelle_zusatz==='string'&&f.entscheidung.fundstelle_zusatz?f.entscheidung.fundstelle_zusatz:null}
+function rkZusatz(f){if(typeof f.rechtskraft==='string'&&/Rechtskraft nicht belegt/.test(f.rechtskraft))return f.rechtskraft;return f.entscheidung&&typeof f.entscheidung.fundstelle_zusatz==='string'&&f.entscheidung.fundstelle_zusatz?f.entscheidung.fundstelle_zusatz:null}
 function nichtRk(f){return typeof f.rechtskraft==='string'&&/^NICHT rechtskräftig/.test(f.rechtskraft)}
 function rkHinweis(f){if(!nichtRk(f)&&rkZusatz(f))return el('span',{'class':'rkwarn',role:'note'},el('b',{text:'Achtung: Rechtskraft. '}),txt(rkZusatz(f)));return nichtRk(f)?el('span',{'class':'rkwarn',role:'note'},el('b',{text:'Achtung: nicht rechtskräftig. '}),txt(f.rechtskraft.replace(/^NICHT rechtskräftig\s*/,''))):null}
 function fallKarte(f,zusatz){
@@ -14313,7 +14469,8 @@ function k11Zusatz(){
     var fb=K.fallbeispiel;
     out.push(el('h2',null,'Fallbeispiel: ',txt(fb.titel)));
     (fb.text||[]).forEach(function(x){out.push(pK(x))});
-    if(fb.fragen&&fb.fragen.length){out.push(el('p',null,el('b',{text:'Fragen dazu:'})));out.push(el('ul',{'class':'paragraphen'},fb.fragen.map(function(x){return liK(x)})))}
+    if(fb.fragen_verweise&&fb.fragen_verweise.length){out.push(el('p',null,el('b',{text:'Fragen dazu:'})));out.push(el('ul',{'class':'paragraphen'},fragenMitVerweisen(fb)))}
+    else if(fb.fragen&&fb.fragen.length){out.push(el('p',null,el('b',{text:'Fragen dazu:'})));out.push(el('ul',{'class':'paragraphen'},fb.fragen.map(function(x){return liK(x)})))}
     if(K.aufloesung&&K.aufloesung.length)out.push(el('details',{'class':'ausg fach'},el('summary',{text:'Auflösung zum Fallbeispiel'}),el('div',null,K.aufloesung.map(function(x){return pK(x)}))));
   }
   if(K.szene){
@@ -14335,6 +14492,23 @@ function datenschutzBeratung(){
     el('ul',{'class':'paragraphen'},bs.map(function(b){return el('li',null,el('b',null,txt(b.name)),': ',pK(b.beschreibung||b.text||''),b.link?[' ',ext(b.link,'Zur Seite')]:null)})));
 }
 
+/* Abschnitte der Kapitel 17–22 (wie im Buch): .1 Auf einen Blick, .2 Was sagt das Gesetz (Paragraphen), .3 Gerichte, .4 Was heißt das für mich (Checkliste) */
+var ABSCHNITT={1:'',2:'normen',3:'entscheidungen',4:'checkliste'};
+function abschnittZiel(z){var m=/^(\d+)\.(\d)$/.exec(String(z));if(!m||!(m[2] in ABSCHNITT))return null;var id=nrZuId(m[1]);if(!kapDaten(id))return null;var s=ABSCHNITT[m[2]];return '#k/'+id+(s?'/'+s:'')+'/abschnitt/'+z}
+function abschnittAnker(sub){var m=/^(\d+)\.(\d)$/.exec(sub||'');if(!m||!(m[2] in ABSCHNITT))return null;if(nrZuId(m[1])!==KAP)return null;return {nr:sub,teil:m[2]}}
+function markiereAbschnitt(a){if(!a)return;var ziel=null,hs=[].slice.call(app.querySelectorAll('h1,h2'));
+  if(a.teil==='1')ziel=hs.filter(function(h){return h.textContent.trim()==='Auf einen Blick'})[0];
+  if(!ziel)ziel=hs.filter(function(h){return h.tagName==='H1'})[0];
+  if(!ziel)return;ziel.id='abschnitt-'+a.nr.replace('.','-');ziel.setAttribute('tabindex','-1');ziel.classList.add('abschnittziel');
+  setTimeout(function(){ziel.scrollIntoView({block:'start'});ziel.focus({preventScroll:true})},0)}
+function fragenMitVerweisen(fb){
+  return (fb.fragen_verweise||[]).map(function(v){
+    var li=el('li'),t=String(v.text),pos=0,ziele=(v.ziel||[]).slice();
+    ziele.forEach(function(z){var i=t.indexOf(z,pos);if(i<0)return;if(i>pos)[].concat(txt(t.slice(pos,i))).forEach(function(n){li.appendChild(typeof n==="string"?document.createTextNode(n):n)});var h=abschnittZiel(z);
+      li.appendChild(h?el('a',{'class':'kapverweis abschnittlink',href:h,text:z}):document.createTextNode(z));pos=i+z.length});
+    if(pos<t.length)[].concat(txt(t.slice(pos))).forEach(function(n){li.appendChild(typeof n==="string"?document.createTextNode(n):n)});
+    return li})
+}
 function grundlagenSeite(){return KAP!==ANHANG&&!(K.faelle&&K.faelle.length)}
 function grundlagenInhalt(){
   var out=[];
@@ -14381,10 +14555,13 @@ function anhangInhalt(){
   if(K.fallverzeichnis&&K.fallverzeichnis.length){
     out.push(el('h2',{text:'Fallverzeichnis'}));
     out.push(el('ul',{'class':'fallverz'},K.fallverzeichnis.map(function(f){
-      var ks=String(f.kapitel).split(',').map(function(x){return x.trim()}), fs=String(f.fall).split(',').map(function(x){return x.trim()});
+      var sammeln=/;/.test(String(f.fall))&&String(f.fall).split(';').every(function(x){return /^\s*\d+(\.\d)?\s+F\d+\s*$/.test(x)});
+      var ks,fs,trenner=', ';
+      if(sammeln){var teile=String(f.fall).split(';').map(function(x){return x.trim().split(/\s+/)});ks=teile.map(function(t){return t[0]});fs=teile.map(function(t){return t[1]});trenner='; '}
+      else{ks=String(f.kapitel).split(',').map(function(x){return x.trim()});fs=String(f.fall).split(',').map(function(x){return x.trim()})}
       var links=ks.map(function(k,i){var id=nrZuId(k), fid=fs[i]||fs[0], kd=kapDaten(id);var c=kd&&(kd.faelle||[]).filter(function(x){return x.id===fid})[0];
-        return el('a',{'class':'kapverweis',href:'#k/'+id+'/fall/'+fid},'Kapitel '+k+', Fall '+fid+(c?': '+c.titel:''))});
-      return el('li',null,links.map(function(a,i){return el('span',null,i?', ':'',a)}),el('span',{'class':'klein'},' · '+f.gericht+' · '+f.datum+' · GZ '+f.gz),f.fundstelle_zusatz?el('span',{'class':'klein'},' · '+f.fundstelle_zusatz):null,f.link?el('span',{'class':'klein'},' · ',ext(f.link,'Im RIS lesen: '+f.gz)):null);
+        return el('a',{'class':'kapverweis',href:'#k/'+id+'/fall/'+fid},sammeln?k+' '+fid:'Kapitel '+k+', Fall '+fid,(!sammeln&&c)?': '+c.titel:'')});
+      return el('li',null,links.map(function(a,i){return el('span',null,i?trenner:'',a)}),sammeln?el('span',{'class':'klein'},' · '+links.map(function(a,i){var id=nrZuId(ks[i]),kd=kapDaten(id);var c=kd&&(kd.faelle||[]).filter(function(x){return x.id===fs[i]})[0];return (i?'; ':'')+'Kapitel '+ks[i]+(c?': '+c.titel:'')}).join('')):null,el('span',{'class':'klein'},' · '+f.gericht+' · '+f.datum+' · GZ '+f.gz),f.fundstelle_zusatz?el('span',{'class':'klein'},' · '+f.fundstelle_zusatz):null,f.link?el('span',{'class':'klein'},' · ',ext(f.link,'Im RIS lesen: '+f.gz)):null);
     })));
   }
   if(K.normenverzeichnis&&K.normenverzeichnis.length){
@@ -14776,7 +14953,8 @@ function zeige(erstes){
   var teile=h.split('/');
   if(teile[0]==='k'&&kapDaten(teile[1])){
     KAP=teile[1];K=kapDaten(KAP);
-    var rest=teile.slice(2).join('/');
+    var abs=null,rest=teile.slice(2).join('/');
+    if(teile[teile.length-2]==='abschnitt'&&teile.length>=4){abs=abschnittAnker(teile[teile.length-1]);rest=teile.slice(2,-2).join('/')}
     if(rest.indexOf('t/')===0){var t=themaPer(rest.slice(2));if(t){inhalt=themaSeite(t);titel=t.kachel;aktiv='start'}}
     else if(rest.indexOf('fall/')===0){var f=fallPer(rest.slice(5));if(f){inhalt=fallSeite(f);titel=f.titel;aktiv='start'}}
     else if(rest==='fristen'&&KAP==='lb'){inhalt=fristenSeite();titel='Fristen';aktiv='start'}
@@ -14797,6 +14975,7 @@ function zeige(erstes){
   document.title=titel+' – '+D.meta.appName;
   menue(aktiv);
   window.scrollTo(0,0);
+  if(abs)markiereAbschnitt(abs);
   if(!erstes){app.focus({preventScroll:true})}
 }
 
